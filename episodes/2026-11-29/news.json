@@ -1,0 +1,234 @@
+{
+ "date": "2026-11-29",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-11-29T13:01:09.952750+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "腾讯AI赛马：WorkBuddy已立",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513721.html",
+   "published": "2026-11-29T06:48:54+00:00",
+   "age_hours": 6.2,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513555.html",
+   "published": "2026-11-28T14:29:15+00:00",
+   "age_hours": 22.5,
+   "score": 7.0,
+   "summary": "这两天转投Gemini的有福了！"
+  },
+  {
+   "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513535.html",
+   "published": "2026-11-28T14:12:50+00:00",
+   "age_hours": 22.8,
+   "score": 7.0,
+   "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了"
+  },
+  {
+   "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/205.htm",
+   "published": "2026-11-29T11:31:19+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标志性的 Dust 2 地图，支持 5v5 机器人对战，具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。 同时，该项目于 11 月 26 日发布 1.1.0 版本，用户可从 GitHub 下载现成 ZIP 安装包。只需要在 64 位 Windows 系统上准备好 AutoCAD 2020-2027，就可以尝试运行。 "
+  },
+  {
+   "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/198.htm",
+   "published": "2026-11-29T10:57:42+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。 Artificial Analysis 的文生图榜单 AA-Image-T2I v2.1 显示， Ming-Image-0.2-Design 位列文生图总榜开放权重模型第一 。 据介绍，新版图层分解模型 Layer 分层"
+  },
+  {
+   "title": "奇瑞星途 EX6 广州车展全球首秀：搭载 1.5T 混动，支持城市 NOA",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/169.htm",
+   "published": "2026-11-29T09:06:43+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，11 月 27 日，星途 EX6 在 2026 第二十四届广州国际汽车展览会完成全球首秀，新车定位运动智混 SUV。 据官方公布信息，星途 EX6 的长宽高分别为 4830/1920/1680mm， 轴距为 2800mm ，属中型 SUV。官方称其采用长轴距、短前后悬的宽体布局，配溜背轮廓。外观上，该车以“X”为统一视觉原点，配备星际之门 X 型日行灯、星河之光璀璨矩阵大灯与星际巡航双层扰流板。官方称设计灵感取自海洋冰川。 座舱方面，星途 EX6 搭载 5nm 高通 8295P 芯片 与 Carmind Pro 大模型，支持模糊语义理解、多轮自然对话与一键规划"
+  },
+  {
+   "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/162.htm",
+   "published": "2026-11-29T09:03:05+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，VAIO 最近在日本市场更新 S13 和 Pro PG 系列笔记本电脑。新品均采用英特尔 Wildcat Lake 平台，配备 13.3 英寸屏幕， 重量不到 1kg 。 IT之家了解到，VAIO S13 提供酷睿 3 304、酷睿 5 320 和酷睿 7 350 处理器，最高可选配 32GB 板载 LPDDR5X 内存和 1TB SSD。面向商务市场的 Pro PG 采用酷睿 5 320 处理器、16GB 内存和 512GB SSD。 同时，这两款笔记本均搭载 13.3 英寸防眩光屏幕，分辨率为 1920*1200，最低重量仅 976g。据 JEITA 3."
+  },
+  {
+   "title": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/161.htm",
+   "published": "2026-11-29T08:58:21+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，据中央广播电视总台中国之声，我国核电领域首个自主可控的三维工厂设计软件 ——“核枢龙宸”今天（29 日）正式发布。 一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套软件， 标志着我国拥有了核电站设计的“源头工具” ，更在底层图形技术、专业设计效率、数据资产继承等多个维度实现关键突破。 据介绍，这次发布的三维工厂设计软件 打通了九大专业 （IT之家注：工艺管道、设备、建筑、结构、暖通、电气、仪控、通信、水工） 的全流程 ，过去靠图纸和人工反复核对，现在在电脑上就可以预先排查、把全流程先走一遍；软件生成的三维模型和设计数据"
+  },
+  {
+   "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/152.htm",
+   "published": "2026-11-29T08:19:49+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI 出现偏离预期的失控等威胁。 IT之家获悉， 处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业 。AI 使用者并不在处罚范围内，详细标准待后续敲定。 在具体的安全保障要求上，新法规定企业必须采取对策，使 AI 能够拒绝回答诸如网络攻击手法、生物武器制造等可能涉及恐怖活动的问题，同时防止 AI 出现意外入侵其他公司服务器等越界行"
+  },
+  {
+   "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/132.htm",
+   "published": "2026-11-29T07:23:45+00:00",
+   "age_hours": 5.6,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon "
+  },
+  {
+   "title": "江波龙：公司企业级存储产品已导入头部互联网企业供应链体系",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/128.htm",
+   "published": "2026-11-29T07:15:34+00:00",
+   "age_hours": 5.8,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，江波龙前天在深交所互动易平台透露，公司企业级存储产品已导入头部互联网企业的供应链体系中， 客户涵盖运营商、互联网企业、服务器厂商等 。 江波龙还表示，公司存储产品已广泛应用于端侧 AI 设备，并与多家知名智能终端企业达成长期合作。 IT之家注：江波龙是一家主营半导体存储应用产品的研发、设计、封装测试、生产制造与销售的股份有限公司。覆盖嵌入式存储、固态硬盘、移动存储及内存条四大产品线，旗下拥有 FORESEE 与 Lexar（雷克沙）品牌。"
+  },
+  {
+   "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/109.htm",
+   "published": "2026-11-29T07:03:47+00:00",
+   "age_hours": 6.0,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”。 直播中，多位鹅厂员工将现场挑战不用键盘工作的一天，写周报、做策划、写邮件、用 AI 编程…… 只靠一张嘴，究竟能完成多少工作？ 据IT之家此前报道，腾讯 Chatterfly 输入法在今年 9 月就已开启内测，支持 macOS 和 Windows 系统，后续又发布了安卓版本，iOS 版本目前仍显示为即将发布。 官网显示，Chatterfly 除了将语音变成文字外， 还能理解上下文 ，识别不同的意图和场景，还能听懂用户的需求， 帮用户"
+  },
+  {
+   "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/103.htm",
+   "published": "2026-11-29T07:01:59+00:00",
+   "age_hours": 6.0,
+   "score": 6.5,
+   "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 SpaceX 租用更多算力。但 SemiAnalysis 机构研究部门近期发布的一份简报，对这一说法提出了直接质疑。 面对外界质疑，马斯克不仅没有收回此前的说法，还进一步透露，谷歌同样有意增加从 SpaceX 租用的算力。他还借机 嘲讽其他超大规模云服务商动作迟缓 ，称他们与其叫作超大规模云服务商，不如称为“伪超大规模厂商”（hyposcalers）。 本月早些时候，Anthropic 高管在与卖方分析师的一次会议上直言，公司与 SpaceX 的"
+  },
+  {
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "published": "2026-11-28T22:28:01+00:00",
+   "age_hours": 14.6,
+   "score": 6.5,
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+  },
+  {
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "published": "2026-11-28T17:46:47+00:00",
+   "age_hours": 19.2,
+   "score": 6.5,
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  {
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "published": "2026-11-28T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 6.5,
+   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+  },
+  {
+   "title": "优必选发布全新一代工业人形机器人 Walker S3，供应链全链条国产化率超 93%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/100.htm",
+   "published": "2026-11-29T06:53:53+00:00",
+   "age_hours": 6.1,
+   "score": 6.0,
+   "summary": "IT之家 11 月 29 日消息，优必选今日发布全新一代工业人形机器人 Walker S3，号称“ 更轻、更快、更强壮、更聪明 ”。 据介绍，Walker S3 开箱即开工，部署效率提升 38%，自研拟人灵巧手运动精度提升 22%；身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。 Walker S3 算力提升 500%，达 2070 TOPS；由 VLA 大模型驱动，新任务适配效率提升超 50%；支持 9 目分布式全景矩阵，升级"
+  },
+  {
+   "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513695.html",
+   "published": "2026-11-29T06:37:47+00:00",
+   "age_hours": 6.4,
+   "score": 6.0,
+   "summary": ""
+  },
+  {
+   "title": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/095.htm",
+   "published": "2026-11-29T06:26:39+00:00",
+   "age_hours": 6.6,
+   "score": 6.0,
+   "summary": "IT之家 11 月 29 日消息，据银河航天官方，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将银河航天研制的 中科卫星 12 星、13 星 送入预定轨道，飞行试验任务取得圆满成功。 中科卫星 12 星、13 星为银河航天承担研制的智能 SAR 卫星，用户为中科卫星。 IT之家从官方介绍获悉，两颗卫星均为 X 波段 SAR（合成孔径雷达）卫星， 整星最高分辨率达到亚米级 ，具备重轨干涉测量的能力，可实现毫米级地质形变监测。 同时，单星搭载 超过 200TOPS 高性能星载异构算力单元 ，能实现 SAR 图像在轨预处理、智"
+  },
+  {
+   "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/034/088.htm",
+   "published": "2026-11-29T05:00:08+00:00",
+   "age_hours": 8.0,
+   "score": 6.0,
+   "summary": "IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。 这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。 早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。 知情人士介绍，周四这场演示在三星位于首尔的机器人研发中"
+  },
+  {
+   "title": "机器人也有“三折叠”了！明年量产进家庭",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513654.html",
+   "published": "2026-11-29T04:53:48+00:00",
+   "age_hours": 8.1,
+   "score": 6.0,
+   "summary": ""
+  },
+  {
+   "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513627.html",
+   "published": "2026-11-29T04:20:03+00:00",
+   "age_hours": 8.7,
+   "score": 6.0,
+   "summary": "怕是要被Claude给搅黄了"
+  },
+  {
+   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/11/513611.html",
+   "published": "2026-11-29T03:30:12+00:00",
+   "age_hours": 9.5,
+   "score": 6.0,
+   "summary": "马斯克：亟需反内鬼机制"
+  },
+  {
+   "title": "Almost every great Black Friday deal is still available",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+   "published": "2026-11-29T00:29:18+00:00",
+   "age_hours": 12.5,
+   "score": 6.0,
+   "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals fr"
+  },
+  {
+   "title": "A tech girlie’s Black Friday guide to fabulous nails",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+   "published": "2026-11-28T20:15:00+00:00",
+   "age_hours": 16.8,
+   "score": 6.0,
+   "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s v"
+  }
+ ]
+}

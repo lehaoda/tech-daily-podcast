@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:07:36 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:08:32 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-01 · 第28期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Anthropic's bombshell cryptography breakthrough is kind of fine, actually | MIT Technology Review <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic's bombshell cryptography breakthrough is kind of f</a></li><li>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位 <a href="https://www.qbitai.com/2026/12/514115.html">密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位</a></li><li>英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家 <a href="https://www.ithome.com/1/035/306.htm">英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家</a></li><li>英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家 <a href="https://www.ithome.com/1/035/216.htm">英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家</a></li><li>英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家 <a href="https://www.ithome.com/1/035/218.htm">英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家</a></li><li>把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位 <a href="https://www.qbitai.com/2026/12/514133.html">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位</a></li><li>GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位 <a href="https://www.qbitai.com/2026/12/514127.html">GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位</a></li><li>Valve cancels indie game showcase amid a deluge of AI slop | The Verge <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">Valve cancels indie game showcase amid a deluge of AI slop |</a></li><li>民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家 <a href="https://www.ithome.com/1/035/188.htm">民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家</a></li><li>消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家 <a href="https://www.ithome.com/1/035/201.htm">消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家</a></li><li>India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">India leads Soket's $27M round after VCs balked at its AI mo</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-01</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 07:08:32 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-01.m4a" type="audio/mp4" length="2453618"/>
+    <itunes:duration>283</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-11-30 · 第27期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则 | IT之家 <a href="https://www.ithome.com/1/034/712.htm">我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则 | IT之家</a></li><li>挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称"AI 原生" | IT之家 <a href="https://www.ithome.com/1/034/691.htm">挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称"AI 原生" | IT之家</a></li><li>OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？ | IT之家 <a href="https://www.ithome.com/1/034/651.htm">OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？ | IT之家</a></li><li>价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s | IT之家 <a href="https://www.ithome.com/1/034/656.htm">价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s | IT之家</a></li><li>消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求 | IT之家 <a href="https://www.ithome.com/1/034/585.htm">消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求 | IT之家</a></li><li>消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限 | IT之家 <a href="https://www.ithome.com/1/034/599.htm">消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限 | IT之家</a></li><li>小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持 | IT之家 <a href="https://www.ithome.com/1/034/580.htm">小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持 | IT之家</a></li><li>中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座 | 量子位 <a href="https://www.qbitai.com/2026/11/513872.html">中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座 | 量子位</a></li><li>The best Cyber Monday deals we've found so far | The Verge <a href="https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas">The best Cyber Monday deals we've found so far | The Verge</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Thu, 12 Nov 2026 07:12:04 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-12.m4a" type="audio/mp4" length="2311565"/>
     <itunes:duration>268</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-11 · 第8期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>AI 十年内攻克癌症？Anthropic CEO 阿莫迪预测引医学界质疑 | IT之家 <a href="https://www.ithome.com/1/025/617.htm">AI 十年内攻克癌症？Anthropic CEO 阿莫迪预测引医学界质疑 | IT之家</a></li><li>Anthropic Claude 仅用 3 天完成 AI 模型适配 AMD GPU，英伟达 CUDA 护城河遇挑战 | IT之家 <a href="https://www.ithome.com/1/025/736.htm">Anthropic Claude 仅用 3 天完成 AI 模型适配 AMD GPU，英伟达 CUDA 护城河遇挑战 | </a></li><li>All 7 Anthropic founders will each cash out about $250M in IPO | TechCrunch <a href="https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/">All 7 Anthropic founders will each cash out about $250M in I</a></li><li>消息称字节跳动发力智能体赛道，计划推出类似 Meta Muse 的 AI 助手 | IT之家 <a href="https://www.ithome.com/1/025/726.htm">消息称字节跳动发力智能体赛道，计划推出类似 Meta Muse 的 AI 助手 | IT之家</a></li><li>彭博测算：AI 贡献英国今年约四分之一经济增长 | IT之家 <a href="https://www.ithome.com/1/025/729.htm">彭博测算：AI 贡献英国今年约四分之一经济增长 | IT之家</a></li><li>欧盟拟出台《数字公平法案》：用户有权关闭易造成"网瘾"的功能 | IT之家 <a href="https://www.ithome.com/1/025/735.htm">欧盟拟出台《数字公平法案》：用户有权关闭易造成"网瘾"的功能 | IT之家</a></li><li>不能再随便用：高盛、思科等企业开始对员工 AI 使用设限 | IT之家 <a href="https://www.ithome.com/1/025/734.htm">不能再随便用：高盛、思科等企业开始对员工 AI 使用设限 | IT之家</a></li><li>ChatGPT Plus for veterans and servicemembers | OpenAI Blog <a href="https://openai.com/index/chatgpt-plus-for-veterans">ChatGPT Plus for veterans and servicemembers | OpenAI Blog</a></li><li>OpenAI acquires Odessia, travel startup created by Sonder founder | TechCrunch <a href="https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/">OpenAI acquires Odessia, travel startup created by Sonder fo</a></li><li>I asked every TV manufacturer 17 questions about how they spy on you | The Verge <a href="https://www.theverge.com/tech/1012372/tv-privacy-acr-questions">I asked every TV manufacturer 17 questions about how they sp</a></li><li>OpenAI, Anthropic face new oversight as New York's AI safety law takes effect | TechCrunch <a href="https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/">OpenAI, Anthropic face new oversight as New York's AI safety</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-11</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-11</guid>
-    <pubDate>Wed, 11 Nov 2026 07:06:35 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-11.m4a" type="audio/mp4" length="2563771"/>
-    <itunes:duration>297</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

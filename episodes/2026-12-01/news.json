@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-01",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-01T13:01:18.008681+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514239.html",
+   "published": "2026-12-01T10:30:08+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+  },
+  {
+   "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514133.html",
+   "published": "2026-12-01T09:25:58+00:00",
+   "age_hours": 3.6,
+   "score": 7.5,
+   "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+  },
+  {
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "published": "2026-12-01T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 7.0,
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t"
+  },
+  {
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "published": "2026-12-01T10:25:16+00:00",
+   "age_hours": 2.6,
+   "score": 7.0,
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encrypti"
+  },
+  {
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "published": "2026-12-01T08:30:00+00:00",
+   "age_hours": 4.5,
+   "score": 7.0,
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+  },
+  {
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "published": "2026-12-01T08:00:00+00:00",
+   "age_hours": 5.0,
+   "score": 7.0,
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+  },
+  {
+   "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514127.html",
+   "published": "2026-12-01T05:02:59+00:00",
+   "age_hours": 8.0,
+   "score": 7.0,
+   "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划"
+  },
+  {
+   "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514115.html",
+   "published": "2026-12-01T04:01:15+00:00",
+   "age_hours": 9.0,
+   "score": 7.0,
+   "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/nvidia/autofa",
+   "published": "2026-11-30T13:56:10+00:00",
+   "age_hours": 23.1,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "This car really sucks",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+   "published": "2026-12-01T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a \"multi-mode fan "
+  },
+  {
+   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "published": "2026-12-01T11:48:41+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an"
+  },
+  {
+   "title": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/306.htm",
+   "published": "2026-12-01T11:50:28+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。 英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试"
+  },
+  {
+   "title": "KDE Plasma 6.8.4 桌面环境发布，修复图形、HDR 和电源管理问题",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/294.htm",
+   "published": "2026-12-01T11:10:50+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，KDE Plasma 6.8.4 桌面环境现已发布，本次更新修复了多项与图形显示相关的错误、电源管理、显示器唤醒问题，以及关闭 HDR 后屏幕亮度无法正确恢复的问题。 IT之家从原报道获悉，本次更新修复了 KWin 的 GPU 重置处理机制，并在图形后端初始化失败时自动回退至软件渲染模式。 显示方面， 本次更新解决了显示器从睡眠状态唤醒时出现的异常 、 关闭 HDR 后亮度恢复不正确的问题 ，以及可变刷新率和画面撕裂相关问题。开发团队还修复了多个影响 Wayland 和 Xwayland 应用程序的窗口管理问题。 Plas"
+  },
+  {
+   "title": "《GTA6》更新文件出现 Win64 DX12 着色器，玩家猜测 PC 版 2027 年 Q1 发售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/292.htm",
+   "published": "2026-12-01T10:56:19+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，Pixel VI 的作者发现，《GTA6》最新 930.087.001 更新文件中出现了一个面向 Windows 平台的 DX12 着色器文件，以及名为 WIN64_RETAIL_Q1_2027 的参数。 这一变动引发玩家对 PC 版发售时间的猜测。相关字符串中的“Q1_2027”被认为可能指向 2027 年第一季度，但目前尚无明确证据能够证明这一点。 Pixel VI 作者称，玩家安装 930.087.001 更新后，在游戏文件中发现了上述内容。除此之外，配置文件中还出现了一个可能用于解除帧率限制的标记。 根据 Rockstar Games 于 11 月 30"
+  },
+  {
+   "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/216.htm",
+   "published": "2026-12-01T10:07:10+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合， 分解推理任务至最适芯片 。 Cerebras 的晶圆级芯片配备大容量 SRAM，非常适合 AI 推理中的解码（词元生成）任务；而 NVIDIA 的超级芯片则在 AI 推理预填充（提示处理）中拥有更高效率。 将两者部署在单一互联集群中 ， 可实现更快的整体推理表现 。 双方将首先构建 NVIDIA GB300 NVL72 + Cerebras CS-3 的系统，并在明年扩展到 NVIDIA Ve"
+  },
+  {
+   "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/218.htm",
+   "published": "2026-12-01T10:07:11+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达在 GTC 大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产，计划在当地生产价值最高 5,000 亿美元 （IT之家注：现汇率约合 3.33 万亿元人民币） 的先进计算基础设施，预计 2026 年美国数据中心投资可支持超过 30 万个美国制造业岗位。 英伟达宣布，正与多家合作伙伴扩大美国制造业产能，以满足加速计算需求，同时通过工业软件、AI 智能体和物理仿真技术，推动美国制造业生产流程升级。相关合作覆盖产品设计、工厂规划、生产运营和质量检测等环节，涉及半导体、光通信、汽车、工程机械等行业。 此次合作伙伴包括安靠（A"
+  },
+  {
+   "title": "英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/209.htm",
+   "published": "2026-12-01T10:06:58+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达宣布推出全新开源工具包 GeoNeMo，该工具包旨在帮助开发者构建地理空间基础模型和 AI 智能体，加快卫星数据分析速度，为野火监测、农作物管理及自然灾害应急响应等场景提供支持。 英伟达表示，现阶段全球卫星数据能够帮助社区监测野火、追踪农作物生长情况并应对自然灾害，但将卫星观测结果转化为实际可用的信息往往需要数小时甚至数天，可能延误应急响应，增加人员伤亡风险。英伟达 GeoNeMo 工具旨在缩短这一处理周期，让相关机构更快获得可用于决策的地理空间信息。 具体来看，GeoNeMo 主要整合了 AI 智能体技能与工具，以及用于加速地理空间和雷达数据处理的 NV"
+  },
+  {
+   "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/210.htm",
+   "published": "2026-12-01T10:07:03+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，英伟达宣布推出 Model Risk Bench 工具集。该项目基于英伟达与微软此前在风险管理和模型评估领域的联合研究成果，并吸纳了行业生态合作伙伴的贡献，旨在帮助开发者和企业识别 AI 模型潜在风险、评估风险缓解措施的实际效果。 英伟达表示，Model Risk Bench 汇集了统一的风险定义、评估方法以及针对性的后训练技术，为开发者提供了一套实用的模型风险管理方案，覆盖从发现模型弱点到衡量风险缓解措施效果的完整流程。 在风险检测与缓解方面，其中思科贡献了模型及配套工具，涉及代码安全、工具调用检测、个人信息保护、模型来源追溯以及内容安全等领域。Goodfir"
+  },
+  {
+   "title": "消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/201.htm",
+   "published": "2026-12-01T09:55:19+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，据韩媒报道，三星电子正开发面向端侧 AI 的下一代存储解决方案 zNAND-O，计划采用拥有 400 层以上堆叠结构的 V10 NAND 闪存。其中 ZDNet 援引业内人士称，此举旨在为 V10 NAND 开辟新的高附加值应用市场。 ▲ 图源：三星 据报道，三星正开发采用 4 层或 8 层 V10 NAND Die 堆叠的 zNAND-O 样品。与传统引线键合技术通过芯片边缘的连接线路传输数据不同，zNAND-O 将使用硅通孔（IT之家注：TSV）技术，在垂直方向上连接各个 Die。这种技术能缩短数据传输路径，提升传输速度与能效。 结合 The Bell 报道"
+  },
+  {
+   "title": "【IT之家开箱】机械革命翼龙 15 Air 图赏：“薄肌版”电竞本，颜值依旧在线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/196.htm",
+   "published": "2026-12-01T09:47:11+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "今年 8 月 30 日，继耀世 15 Air 发售一个半月之后，机械革命再次推出了主打轻薄便携和高颜值设计的翼龙 15 Air，IT之家最近拿到了这款机器，接下来就给大家带来它的开箱图赏。 翼龙 15 Air 依旧采用 15.3 英寸的小巧机身，IT之家拿到的是“云杉青”配色，浅绿色的涂装搭配 A 面的简约 MECHREVO Logo，视觉上非常清新。机身表面采用光滑涂层处理，边角整体都做了圆润倒角过渡，握持起来不会有丝毫硌手感。 尺寸和重量上，官方表示机身轻至 1.6kg，薄约 18.75mm，IT之家实测数据要更为轻薄一些，同尺寸便携性出色。 由于新的转轴结构设计，它的屏幕支持 180° "
+  },
+  {
+   "title": "机械革命翼龙 15 Air 上手体验：让“轻薄”与“性能”二者兼得",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/194.htm",
+   "published": "2026-12-01T09:43:44+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "机械革命今年推出了一款全新的 Air 系列轻薄电竞本，凭借小巧精致的机身、小清新配色以及不妥协的性能表现，巧妙地解决了“轻薄”与“性能”不可兼得的矛盾。 最新搭载 AMD 锐龙 7 H 449 的翼龙 15 Air，有着“薄肌”游戏本的体验。1.6kg 的航空级镁合金机身，薄至 18.75mm，却拥有 170W 性能释放和 15.3 英寸的小巧机身，这样一台“轻薄不妥协”的翼龙 15 Air 体验究竟如何，接下来就跟随IT之家一起来看看吧。 一、外观设计 翼龙 15 Air 延续了 Air 系列一贯小巧精致的简约美学设计，同耀世 15 Air 一样，它也拥有云涧白和云杉青 2 种配色。 IT之"
+  },
+  {
+   "title": "ISHO App 上线华为应用市场：今日宜休王来发文致谢鸿蒙团队，透露有派人现场支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/192.htm",
+   "published": "2026-12-01T09:43:13+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息， 今日宜休旗下应用程序 ISHO 已推出鸿蒙版 ，并在华为应用市场 App Gallery 上架。 IT之家注意到，今日宜休品牌与市场负责人王来发文向鸿蒙团队致谢，并透露团队拉了专门的沟通群， 并派人现场支持 。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道，今日宜休科技公司创始人王腾曾在微博表示， ISHO 鸿蒙版的适配进度落后，华为开发团队特意拉了小群来支持今日宜休 。当时，该应用程序"
+  },
+  {
+   "title": "民众抵制声浪持续，英国政府考虑限制智能眼镜销售",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/188.htm",
+   "published": "2026-12-01T09:37:37+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，据科技媒体 9To5Mac 昨天报道，英国政府正考虑是否限制智能眼镜销售。越来越多民众担心，这类设备可能会让有心之人在不知情的情况下拍摄自己。 Meta Ray-Ban 是首批引发广泛关注的智能眼镜产品之一，它集成了 AI 功能、音频通知，以及免提拍照和 POV 视频录制功能。后来一些厌女男性利用这类眼镜在街头偷拍女性，引发广泛争议。一些人开始在网络上，给这类智能眼镜起“变态眼镜”（IT之家注：Perv Glasses）绰号。 英国自由民主党呼吁政府趁现在限制智能眼镜销售，并认为这类设备对民众隐私权及妇女、儿童的人身安全造成威胁。 该党认为 ， 只有盲人或视力障"
+  },
+  {
+   "title": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/177.htm",
+   "published": "2026-12-01T09:30:57+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，谷歌 Antigravity 负责人 Varun Mohan 今日在 X 平台上宣布，Antigravity（简称 AGY）已为所有用户重置 Gemini 模型额度。 与此同时，Gemini 3.8 Flash 和 Argon 等模型将退出 Antigravity。Mohan 表示，此举旨在简化模型选择器中的选项，并将更多算力集中到用户使用较多的模型 Neon 上。 除模型调整外，Mohan 还宣布更新 Antigravity 服务条款。他表示，团队注意到此前的条款引发了一些用户困惑，因此对允许和禁止的使用方式作出更明确的说明，其中包括允许开发者从其他智能体框架"
+  },
+  {
+   "title": "联想推出来酷挂耳式 AI 耳机 FlowOpen：通过 QQ 音乐臻品音质认证、40 小时续航，599 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/172.htm",
+   "published": "2026-12-01T09:21:34+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 1 日消息，联想现已在京东上架来酷挂耳式 AI 耳机 FlowOpen，该产品将于 12 月 8 日发售， 定价为 599 元 。 京东 联想来酷 FlowOpen 耳挂式 AI 耳机 599 元 直达链接 该耳机采用开放式挂耳结构，配有亲肤液态硅胶耳挂、左右耳通用的可拆卸磁吸唛杆与 60° 可调转轴，单耳重约 12g。 该耳机搭载 11×18mm 跑道型开放式动圈，支持 SBC 与 AAC 音频解码，并通过 QQ 音乐臻品音质认证，同时内置 2×2 麦克风阵列，ENC 降噪深度可达 90dB。内置 AI 支持智能语音助手、会议录音一键转写及自动生成纪要摘要，耳机单耳续航约"
+  }
+ ]
+}

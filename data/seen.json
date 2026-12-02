@@ -21599,7 +21599,859 @@
    "source": "Hacker News (frontpage)",
    "published": "2026-11-30T18:56:37+00:00",
    "first_seen": "2026-12-01T13:01:18.008681+00:00"
+  },
+  "fa58f9055b11bb3f06e739ea81b14ce8a7cccc43": {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0c5394563fb3845824d3ef858d20e5ff168eafd2": {
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "source": "MIT Technology Review",
+   "published": "2026-12-02T10:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a129cee4597b27f52820bd631329884919bf8410": {
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "source": "量子位",
+   "published": "2026-12-02T06:22:10+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5e1428294cfcbd7ddc5cdfdf9aa130a1e278ec25": {
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "source": "量子位",
+   "published": "2026-12-02T06:04:44+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c8796b990ea095793944c1bf0f1000df7fc31316": {
+   "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+   "source": "量子位",
+   "published": "2026-12-02T00:05:16+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "36e70bd73ea114b7774f2f997f7e99696ebaf4a2": {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-01T15:56:55+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f6ef4f92b0023f3bf18954560eff6c0f9e6832dd": {
+   "title": "Spotify Wrapped 2026 ships you with your favorite artists",
+   "source": "The Verge",
+   "published": "2026-12-02T13:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "712368a92fedbbc09c7231f73ad2f779042fc87f": {
+   "title": "苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决",
+   "source": "IT之家",
+   "published": "2026-12-02T12:56:41+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4b9026da219849a1e9eb1dce91452e52142a7944": {
+   "title": "Lego will soon let you buy a single Smart Brick for $30",
+   "source": "The Verge",
+   "published": "2026-12-02T12:44:16+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a1451bd293f90779c3944c638c9211e25ec8ee53": {
+   "title": "高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片",
+   "source": "IT之家",
+   "published": "2026-12-02T12:31:26+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4ec18f385f2d08f4a18ca38c273faba1b4692a69": {
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "source": "The Verge",
+   "published": "2026-12-02T12:27:57+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5afb6cef3be22ff0101288330986fd6aaa89aea2": {
+   "title": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片",
+   "source": "IT之家",
+   "published": "2026-12-02T12:05:13+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "dbd5abf201524664a4c93c6fbddc3c2ae17d5d94": {
+   "title": "Will Congress hunt Jensen Huang for sport?",
+   "source": "The Verge",
+   "published": "2026-12-02T12:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4f31ea40012d3e4715635f21cce9a3d038528eef": {
+   "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+   "source": "IT之家",
+   "published": "2026-12-02T11:46:21+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "9bad0cfa1daf03c8b08a3e8f2a176458a1732b7f": {
+   "title": "5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务",
+   "source": "IT之家",
+   "published": "2026-12-02T11:07:25+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "2ce95139d2c6b9a774065f14f1440ea6792d9df8": {
+   "title": "华为余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+   "source": "IT之家",
+   "published": "2026-12-02T10:58:30+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "b6d90344e5499ee870581d886e7e420b4ce407b6": {
+   "title": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
+   "source": "IT之家",
+   "published": "2026-12-02T10:36:07+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "65c1975799bc00ab909e02ef8f81c7e4fd3e1d82": {
+   "title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
+   "source": "IT之家",
+   "published": "2026-12-02T10:10:04+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "08c04fe4d5335dcfa55e027be0ead41ccddb690c": {
+   "title": "首个在阿联酋落地高速 NOA：AITO 问界以迪拜为基地拓展中东市场，M9 当地起售价约合 80 万元",
+   "source": "IT之家",
+   "published": "2026-12-02T10:03:19+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a4113c5732e3d7279b2f87f465141c47a8c78bb9": {
+   "title": "阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成",
+   "source": "IT之家",
+   "published": "2026-12-02T09:57:28+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d1160a1e56e7310eae9c1de2098497d84bcc7222": {
+   "title": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损",
+   "source": "IT之家",
+   "published": "2026-12-02T09:51:19+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e7830edc67fe7296f55065392a93cdc6a98e93d7": {
+   "title": "《魔兽世界》执行制作人交棒，暴雪将设立经典游戏专属团队",
+   "source": "IT之家",
+   "published": "2026-12-02T09:44:35+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "815a196b688756a45fae00700bc629237979ad93": {
+   "title": "沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能",
+   "source": "IT之家",
+   "published": "2026-12-02T09:35:22+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e6207de9481e7c5ce4fdc603a3d79ee10f1c30da": {
+   "title": "撼讯为 AMD Radeon RX 7000 系列显卡推送新版固件，包含安全修复",
+   "source": "IT之家",
+   "published": "2026-12-02T09:30:34+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "8a3dc76998e79d06f70339c4fca16bc4c583ce4e": {
+   "title": "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
+   "source": "IT之家",
+   "published": "2026-12-02T09:16:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5a4c37f40d6a04d4617fe72a267db94a9b59a26e": {
+   "title": "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
+   "source": "IT之家",
+   "published": "2026-12-02T09:12:03+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "9d059dca02f402a33fb8df0c9d9a11e263356329": {
+   "title": "全新智己 LS9 更多信息公布，12 月 10 日亮相",
+   "source": "IT之家",
+   "published": "2026-12-02T08:59:58+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "bd50c69fd7e52d31e8eea8def871688fc3598ebc": {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:25:16+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "9cf6631d807abbfd0477ac3949522e6abed57c93": {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:21:29+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "7190ed9e7fb8f3149b800b4934e38e0171840f92": {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:16:23+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e20b6cc414ac065373bcc65ca2b2d73f2980597b": {
+   "title": "Meta’s Muse Charm is officially on sale",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:11:18+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "21f2b2eaf54e0c243f9f1b62c7982090bdd3f1ea": {
+   "title": "AI data startup Eon raises $250M at $7B valuation",
+   "source": "TechCrunch",
+   "published": "2026-12-01T19:38:52+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5a705b089b3504207b34fa1958cc7caa82cc7b3d": {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "source": "TechCrunch",
+   "published": "2026-12-01T18:59:25+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d8e0da17d7d251ea032851c2f7fd6e68bdb84a2a": {
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "source": "TechCrunch",
+   "published": "2026-12-01T17:45:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "bc7c689e3a8d1148ea4119ee45936bbecd748890": {
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "source": "TechCrunch",
+   "published": "2026-12-01T17:15:52+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "6d4e9b2040e13a71c9c768b472b1b313447d9a8c": {
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "source": "TechCrunch",
+   "published": "2026-12-01T16:15:38+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "bf7c44f33a68661907bedca4ee7963e0f6792a45": {
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "source": "TechCrunch",
+   "published": "2026-12-01T16:01:24+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0a7a107862f991fbf69a1357d778bdfd5c149dca": {
+   "title": "Motional goes driverless in Las Vegas",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "8976b156eebd4e390db39d875fa62a7d34a7b96f": {
+   "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+   "source": "量子位",
+   "published": "2026-12-02T03:17:08+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "379554e9a7daba7dc75ae62d87e6d8a62e11344e": {
+   "title": "Congress passed a giant infrastructure bill",
+   "source": "The Verge",
+   "published": "2026-12-01T22:59:01+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "7051590b99586baedb06d4e8045c34052a97f40a": {
+   "title": "Jensen Huang’s congressional gauntlet is just getting started",
+   "source": "The Verge",
+   "published": "2026-12-01T22:53:54+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "1597085ffd9325e6de086e3b91c17891a0f2b966": {
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "source": "The Verge",
+   "published": "2026-12-01T22:15:33+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "13271ba367715353d78c98aeaed0c0245e484fcb": {
+   "title": "Best Buy is selling physical movies in stores again",
+   "source": "The Verge",
+   "published": "2026-12-01T21:33:49+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "7d593776cc5f45ae0871b3645b77c017914ee957": {
+   "title": "German company sets its sights on super heavy rocket after historic launch",
+   "source": "Ars Technica",
+   "published": "2026-12-01T21:21:33+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0f6a53967ba3a26f5ef10486a97f4ebde76537b8": {
+   "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+   "source": "Ars Technica",
+   "published": "2026-12-01T19:00:41+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "981352587f3193fa65ca3e6d2243062d10689718": {
+   "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+   "source": "Ars Technica",
+   "published": "2026-12-01T18:30:04+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3baa483669c8a8bde9182712958c55406b3014ab": {
+   "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+   "source": "Ars Technica",
+   "published": "2026-12-01T18:07:21+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f2da35121b84a7bfd1fd08c75b12d9e802609519": {
+   "title": "Is accountability coming for Trump administration's war on science?",
+   "source": "Ars Technica",
+   "published": "2026-12-01T15:14:44+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e7388ec361f6113264dff1a225c959c42e936357": {
+   "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+   "source": "量子位",
+   "published": "2026-12-01T15:03:19+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "6ae9d83ced5cc2b4abbb9c7ea52dd725cfe5d594": {
+   "title": "The quick guide for protecting yourself against measles now that it's back",
+   "source": "Ars Technica",
+   "published": "2026-12-02T12:00:02+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4673e997531ff06665969dad5d87cf52abe500ea": {
+   "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T12:00:58+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "163745eaec6338b0b131e9fa24a7c2f3ba3fdf02": {
+   "title": "The Bitter Lesson Ate Your AI Factory",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T11:52:13+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f0a0e37437618bb94637a798b83e979f9d87224b": {
+   "title": "携程 CEO 孙洁：来自 AI 相关渠道的流量和预订量正快速增长",
+   "source": "IT之家",
+   "published": "2026-12-02T10:14:04+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "25a081f7c49424942bfc038537a1368606e837c1": {
+   "title": "The Download: AI’s impacts on cryptography and medicine",
+   "source": "MIT Technology Review",
+   "published": "2026-12-01T13:10:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "069b3f103b784fe60dd16325ab195969db9b0e99": {
+   "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0fdd5eeee7a3cda0a05bd82ed3c95b936d44a82d": {
+   "title": "以前修图靠手艺，现在还能靠小艺？",
+   "source": "爱范儿",
+   "published": "2026-12-02T10:06:36+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3dcf9da6790495cdfd50f4e0b894e480f7a88e2b": {
+   "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
+   "source": "爱范儿",
+   "published": "2026-12-02T09:44:03+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "049972643916fb0700ff27e9533d17e8d498914b": {
+   "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+   "source": "爱范儿",
+   "published": "2026-12-02T09:01:18+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "fed73d0ece250b4ff145439b98731d249fd52f1b": {
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "source": "TechCrunch",
+   "published": "2026-12-02T07:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "48e3c04a4c235f14aed19a12cd54f222337721df": {
+   "title": "Repository Is Maintained by the New Official Heretic Community",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T02:30:49+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "8855974f9ebb170c38ce0bf7291b1cc4d6a5d787": {
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T01:56:11+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3bf0e8353a106bb52c8461047b424ce92acc7349": {
+   "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T00:52:21+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "55d6e0d563a219930bb6be18c7739a49bd93848e": {
+   "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T21:20:01+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e14d82dc330678ac2383240acc77c5974a199382": {
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "source": "Ars Technica",
+   "published": "2026-12-01T19:17:08+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "b9c1aac104d6977f68b5851dec222e8b48d88fc5": {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T17:06:27+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "735ffd36207148c5b07b7a63b4e12c274f6b5aeb": {
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-01T15:50:26+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "7ee85ff58f1598c6e3d0c7d7e543743da1e124ab": {
+   "title": "埃森哲与印度信实集团 Jio 成立合资企业，初始投资各 2.4 亿美元",
+   "source": "IT之家",
+   "published": "2026-12-02T12:59:34+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "1d34719188582dd1becca7d8e7fae8fdf1362590": {
+   "title": "机械革命推出无界 16 SE 至尊版：酷睿 i5-13420H、16+512GB 存储售 4499 元",
+   "source": "IT之家",
+   "published": "2026-12-02T12:58:37+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a3b6bc45ee8f76b386fe93a558fc42de8ba21e49": {
+   "title": "全球第一！开源鸿蒙登顶《2026 全球开源发展报告》项目影响力榜",
+   "source": "IT之家",
+   "published": "2026-12-02T12:53:43+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "bcc60eaae4dba3213a01dd6c4766096dab5f2063": {
+   "title": "马斯克宣布 SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
+   "source": "IT之家",
+   "published": "2026-12-02T12:47:12+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "acc929e67e93defab64007cc0ef08c6811a02d94": {
+   "title": "传高通拟于 2027 年骁龙峰会发布下代骁龙 X PC 处理器，采用台积电 2nm 节点",
+   "source": "IT之家",
+   "published": "2026-12-02T12:43:44+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "b9e93b44340a4eb9c3ba608501e7ad38ca78f6fe": {
+   "title": "Home Assistant 调整第三方集成规则：开发者需转向内置 Marketplace",
+   "source": "IT之家",
+   "published": "2026-12-02T12:39:49+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "2d35507f0e42e4f8aad987d4e3efdaf7175a0d10": {
+   "title": "我国成功发射迪迩六号、迪迩十一号空间试验器组合体",
+   "source": "IT之家",
+   "published": "2026-12-02T12:34:49+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "ce89389a508c25577e91b4a61c2e28f170819e5e": {
+   "title": "散爆《少女前线：蓝蝶契约》开启首测招募，计划 2027 年登陆 PC 及移动端",
+   "source": "IT之家",
+   "published": "2026-12-02T12:32:03+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c75ac969924a5bf8746febf2b6ff99401a6cb95d": {
+   "title": "乘联分会：11 月全国新能源乘用车厂商批发销量预估达 185 万辆，同比增长 8%",
+   "source": "IT之家",
+   "published": "2026-12-02T12:29:40+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c9bb8c64115f988deca7559974fecbfdb19597bd": {
+   "title": "小米米家洗衣机“护衣洗 Pro 热泵洗烘 12kg”预售，6499 元",
+   "source": "IT之家",
+   "published": "2026-12-02T12:10:41+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a9fe18a17db678ef98fe627aa979cc9f61ed8861": {
+   "title": "比亚迪方程豹鲨鱼皮卡海外王者归来：21.68 万元，DMO 混动平台",
+   "source": "IT之家",
+   "published": "2026-12-02T11:54:17+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3cd2b73831f29c2624fb927c7ebbbc567607acc5": {
+   "title": "华为余承东：鸿蒙的破局，要感谢国家战略引领、所有的伙伴和开发者",
+   "source": "IT之家",
+   "published": "2026-12-02T11:33:07+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "83b57139ebdde6f5e5862cf93c472bb14cfb3fe6": {
+   "title": "Take-Two 持续打击《GTA 6》VIctory 第三方 PC 移植项目，约 3400 个 GitHub 仓库被禁",
+   "source": "IT之家",
+   "published": "2026-12-02T11:29:51+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c0347d6a74750f9329b0a61c23387a3307c035c6": {
+   "title": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+   "source": "IT之家",
+   "published": "2026-12-02T11:21:52+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "49791841ac79fde6459ff43a7067732c74c1cb16": {
+   "title": "华为余承东：操作系统是全球科技竞争的战略高地，美国制裁断供把我们逼上了梁山",
+   "source": "IT之家",
+   "published": "2026-12-02T11:20:10+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "aa7f483181b8d1e3da7442b753efc31121beb0a0": {
+   "title": "未落实年龄验证且拒绝提供调查信息，英国四家网站被罚 87.5 万英镑",
+   "source": "IT之家",
+   "published": "2026-12-02T11:13:14+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "660a9a679d6b267dfc0466c4597ba3e333b3a116": {
+   "title": "历史性突破：华为余承东晒鸿蒙最新“成绩单”，生态物联网设备规模已破 14.8 亿",
+   "source": "IT之家",
+   "published": "2026-12-02T11:01:21+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d67f8a0420a19aa94510da4a123100621ac83090": {
+   "title": "华为余承东在“鸿蒙生态集体大功连”表彰大会讲话公开：山花烂漫，万紫千红",
+   "source": "IT之家",
+   "published": "2026-12-02T10:46:50+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "2e7e207749109d67d64f25190bb382fa3c1163c2": {
+   "title": "5499 → 4499 元：苹果 iPad mini 8 国补京东直降，无需教育优惠 + 以旧换新",
+   "source": "IT之家",
+   "published": "2026-12-02T10:40:26+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "b0d8b97afe3327714b18018552d13a19ec3e1565": {
+   "title": "韩国 2026 年 11 月半导体出口额达 629.8 亿美元，首次突破 600 亿美元大关",
+   "source": "IT之家",
+   "published": "2026-12-02T10:32:30+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f1b746d9534ae356e827deaa7a5bf9d187af3979": {
+   "title": "全品类车型销冠：吉利星愿 11 月销量 82270 辆，打破哈弗 H6 保持十年的单月纪录",
+   "source": "IT之家",
+   "published": "2026-12-02T10:31:15+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "b077d6c1df790896a8af1bf39b0e29a4fc06815d": {
+   "title": "微信鸿蒙版 App 获 8.0.24.45 邀测升级，朋友圈图片灰度支持「问小微」功能等",
+   "source": "IT之家",
+   "published": "2026-12-02T10:26:34+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c0246cd7a2e9ddaa964f2ffcb6bff955b1ead9e3": {
+   "title": "富士发布 X-T6 相机与 XF 50-140mm F2.8 II 镜头，13390 / 10690 元",
+   "source": "IT之家",
+   "published": "2026-12-02T10:25:40+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5498d97c3189b507413a1b764420cdfaf031dd88": {
+   "title": "消息称腾讯、阿里巴巴、字节跳动将 2027 年用于英伟达芯片的部分采购预算转向国产芯片",
+   "source": "IT之家",
+   "published": "2026-12-02T10:07:19+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "2d8d064abdd834155b5c0464be81aba6767ab1d3": {
+   "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+   "source": "The Verge",
+   "published": "2026-12-02T10:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "cab70fe3941303bcaeba25580df6b6d47ed34715": {
+   "title": "春节前登场新机大曝光，华为 nova 17 系列、星芒 O1 待定",
+   "source": "IT之家",
+   "published": "2026-12-02T09:58:55+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0258727143ba1988d12740b815ce5b0c28fdc960": {
+   "title": "淘宝、京东、拼多多等平台客服回应“2027 年电脑数码国补取消”传闻：暂未接到相关通知",
+   "source": "IT之家",
+   "published": "2026-12-02T09:35:11+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d468dc5d4e5572201d81dde9270beda461fc01e7": {
+   "title": "破亿后的重奖：华为鸿蒙生态团队 61987 名员工获“大功连”，9356 名 OD 人员另发两月工资",
+   "source": "IT之家",
+   "published": "2026-12-02T09:33:29+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3be1321a3ea4c583ef9fc384c6bc2bca6c896a67": {
+   "title": "奇瑞汽车 2026 年 11 月细分销量公布，五大品牌合计 258,078 辆",
+   "source": "IT之家",
+   "published": "2026-12-02T09:26:55+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e2ecc0a470b72afc66e26840d72d6eac646f0259": {
+   "title": "广东立法：避免将手机或其他智能终端产品随意交由学龄前儿童使用",
+   "source": "IT之家",
+   "published": "2026-12-02T09:26:27+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a3c71da83dbd1a98f78fe291662143ce1eb62c99": {
+   "title": "不法分子冒名发布虚假召回短信，领克法务部发布声明提醒车主提高警惕",
+   "source": "IT之家",
+   "published": "2026-12-02T09:11:46+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c6079b7a4ccc8dba221633df2629e775723b7ca3": {
+   "title": "明基 PV2750U 显示器上市：3D LUT 硬件校色，内置音频 DAC，9999 元",
+   "source": "IT之家",
+   "published": "2026-12-02T09:09:48+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0c6c8c3909dca6f94b05cac2e31e8e0e7fa54318": {
+   "title": "【IT之家开箱】影石 Ace Pro 3 经典街拍套装图赏：8K 徕卡可换镜头，秒变“复古微单”",
+   "source": "IT之家",
+   "published": "2026-12-02T09:06:50+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "701cbd038918bc147ae80ac99f60efdb12c33827": {
+   "title": "股神巴菲特逝世，苹果美国官网首页全屏悼念",
+   "source": "IT之家",
+   "published": "2026-12-02T09:05:58+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "01bbf4bd634159d3a1f726a76c251004c96388b6": {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:45:58+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e708126df8f1ebc838613d9aa27eecbe431bf749": {
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "fcd262064b9a8fe1f2d5e875882562629fcaba7d": {
+   "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:34:28+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "db705f6b2514cf36a769d51bbeb2cd53d64632dc": {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:31:12+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "12d018bc7d29740998ca04ffd0c0513d4658116d": {
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:50:04+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "73d470900ba970f3e537bfb8dbe3f66c19b7acbe": {
+   "title": "Meta’s next social app, IRL, is designed to get people offline",
+   "source": "TechCrunch",
+   "published": "2026-12-01T17:15:28+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "320e3de2ef368dfec09c53c5f3ec9f23468fd5fd": {
+   "title": "Building the next cognitive network",
+   "source": "MIT Technology Review",
+   "published": "2026-12-01T15:00:00+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f024796ec57a1da0ea62d102b799d8fa4847454e": {
+   "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+   "source": "量子位",
+   "published": "2026-12-02T02:10:47+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f04b27e33e87df5b92384832d9a661248bdd67f7": {
+   "title": "Itch.io announces indie game festival after Steam cancellation",
+   "source": "The Verge",
+   "published": "2026-12-01T22:30:58+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "423bfa399b570965bb0dc531e4586c7503db2d07": {
+   "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+   "source": "Ars Technica",
+   "published": "2026-12-01T18:40:54+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d7310478394d9f54af8fe1d2ce33298e09f213a5": {
+   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T18:05:55+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "491d7d307947cef68236f1115d885867a50f7f88": {
+   "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+   "source": "Ars Technica",
+   "published": "2026-12-01T17:32:56+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "30292937c8a8efcf8b0bec5bce2e9510607c1ac3": {
+   "title": "Earth just spent a full week above 2° C of warming for the first time",
+   "source": "Ars Technica",
+   "published": "2026-12-01T14:15:12+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "f92006c50afeec5ff824213d735e2417a1caf3d6": {
+   "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+   "source": "量子位",
+   "published": "2026-12-01T13:33:08+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "dab6abe3260dbc0d8e30162179048cb6a2958411": {
+   "title": "比亚迪乘用车 11 月销量明细曝光：王朝元系列超 10 万辆，方程豹钛 7 破 3 万辆",
+   "source": "IT之家",
+   "published": "2026-12-02T12:23:11+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d5db82c43fa34401d8ee2ac8c20fa57f6d56fc90": {
+   "title": "消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20%",
+   "source": "IT之家",
+   "published": "2026-12-02T12:00:01+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "63b85d2397ac5e9639417f59468b83ea0926253f": {
+   "title": "4699 元起机械革命无界 16S 2026 新机上架：酷睿 U5 226V、U7 256V 版本可选",
+   "source": "IT之家",
+   "published": "2026-12-02T11:01:18+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4ff85013182a46a8b2515244b8ab732f3d05d037": {
+   "title": "AOC 24.5 英寸 1080P 1050Hz 显示器“AGP257FT”开售，7999 元",
+   "source": "IT之家",
+   "published": "2026-12-02T10:59:41+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "477bd20caedb597c108c120d61f583a7f7c6c205": {
+   "title": "《星之卡比：跃然世界》采用钥匙卡引玩家争议，消息人士暗示任天堂将做出改变",
+   "source": "IT之家",
+   "published": "2026-12-02T10:36:08+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "2c06774b5a85e85a9a4400db4683ff16ef30a869": {
+   "title": "503.17km/h 全球最快极速量产车：比亚迪仰望 U9X 官宣 12 月 10 日入驻游戏 Gran Turismo 7",
+   "source": "IT之家",
+   "published": "2026-12-02T09:41:06+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e4c04d87e306c213525f13e548a64d367f1734e4": {
+   "title": "美团“红灯停表”单均补时 63 秒登上热搜，已覆盖 1847 万笔订单",
+   "source": "IT之家",
+   "published": "2026-12-02T09:27:12+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3e60eb76c8f8980252cce159fde408228c5d97bb": {
+   "title": "中汽协：10 月汽车商品进出口总额 314.5 亿美元，同比增长 24.2%",
+   "source": "IT之家",
+   "published": "2026-12-02T09:11:48+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "09544cfbd07fcbf2dcc13d15b5fdbf82884d989c": {
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T08:41:23+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0d0a37b910c78ef2168efa5c743a86465c687e29": {
+   "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+   "source": "爱范儿",
+   "published": "2026-12-02T02:21:39+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "76363b31356bc441bbfc74a9d582ca45ca5b11c9": {
+   "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+   "source": "爱范儿",
+   "published": "2026-12-01T23:51:55+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a71230aa1f4bcefeaf3d4630a9a833e6e3f6c6b5": {
+   "title": "密码学要完了，你的密码也要完了｜附防范指南",
+   "source": "爱范儿",
+   "published": "2026-12-02T09:52:27+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "4abc84c432fa26c976c83e95f03f31b8e23cec03": {
+   "title": "TinyGo 0.45.0",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T03:49:59+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "c6f1e2dc81f466e55739c57c6100b039eb66afa1": {
+   "title": "OpenMono: The open-source mono font",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T02:50:06+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "d8d7083be14b3edfecf394148b4855f6d0f58c2f": {
+   "title": "Finding your ISP router's credentials",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T00:08:29+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3ab7da008d17f51a156c3e24a01f8ec0249a0e67": {
+   "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+   "source": "Ars Technica",
+   "published": "2026-12-01T22:51:08+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "0fc8d9dca79e0342c7d6f724313d7788c159ab7d": {
+   "title": "The Moat Is Sinking",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T22:15:36+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "e7cbbea9abd1c0bc6926c5c62a65a6c020e4c543": {
+   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T21:47:47+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "671d1de9eea621dd90a0afb7ec96792bf788da3a": {
+   "title": "Writing a primitive Forth in JavaScript (2024)",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T21:47:38+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "63f2639d2208b3294658f2dddcc147c1c301c0d2": {
+   "title": "The cost of a story, and how it’s gone since we removed the paywall",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T21:14:21+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a4887c1375e732374bf9f80f4d5ffe9dbee5f23b": {
+   "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+   "source": "Ars Technica",
+   "published": "2026-12-01T21:10:04+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "1ed157d626a1a8fac4d39f4403d0941a2b31533c": {
+   "title": "Making cement in seconds just needs a really big microwave",
+   "source": "Ars Technica",
+   "published": "2026-12-01T21:01:18+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "3d7018a1d32a4a2ff6dfc17022581e4d83d8470d": {
+   "title": "ATProto's private data protocol is now in beta",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T19:07:37+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "cc5c32e656d306e971b5981da2630ed001a72ca0": {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T17:52:30+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "cd91e4a78b8d7bcfa53e3569b0b67e80b2d9b922": {
+   "title": "Show HN: Code like a Viking (Hávamál programming language)",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-02T10:27:45+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "5ae0cf4f69ce0a2a6319ea614615fd5e29bd5ce4": {
+   "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+   "source": "爱范儿",
+   "published": "2026-12-02T04:12:28+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "a362b27e334d08bf303bfddf8bf4bf76ff8ddb81": {
+   "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+   "source": "爱范儿",
+   "published": "2026-12-02T01:50:37+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
+  },
+  "dc0c04bd4d1cb122621587806b0d22991089c2fb": {
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-01T20:39:45+00:00",
+   "first_seen": "2026-12-02T13:01:06.229560+00:00"
   }
  },
- "updated": "2026-12-01T13:01:18.008681+00:00"
+ "updated": "2026-12-02T13:01:06.229560+00:00"
 }

@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:08:32 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:07:10 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-02 · 第29期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决 | IT之家 <a href="https://www.ithome.com/1/035/985.htm">苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决 | IT之家</a></li><li>阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成 | IT之家 <a href="https://www.ithome.com/1/035/819.htm">阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成 | IT之家</a></li><li>腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿 | IT之家 <a href="https://www.ithome.com/1/035/914.htm">腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿 | IT之家</a></li><li>沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能 | IT之家 <a href="https://www.ithome.com/1/035/815.htm">沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能 | IT之家</a></li><li>小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1 | IT之家 <a href="https://www.ithome.com/1/035/837.htm">小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1 | IT之家</a></li><li>消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损 | IT之家 <a href="https://www.ithome.com/1/035/818.htm">消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损 | IT之家</a></li><li>高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片 | IT之家 <a href="https://www.ithome.com/1/035/977.htm">高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片 | IT之家</a></li><li>Lego will soon let you buy a single Smart Brick for $30 | The Verge <a href="https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator">Lego will soon let you buy a single Smart Brick for $30 | Th</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-02</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 07:07:10 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-02.m4a" type="audio/mp4" length="2394495"/>
+    <itunes:duration>274</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-01 · 第28期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Anthropic's bombshell cryptography breakthrough is kind of fine, actually | MIT Technology Review <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic's bombshell cryptography breakthrough is kind of f</a></li><li>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位 <a href="https://www.qbitai.com/2026/12/514115.html">密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位</a></li><li>英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家 <a href="https://www.ithome.com/1/035/306.htm">英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家</a></li><li>英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家 <a href="https://www.ithome.com/1/035/216.htm">英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家</a></li><li>英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家 <a href="https://www.ithome.com/1/035/218.htm">英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家</a></li><li>把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位 <a href="https://www.qbitai.com/2026/12/514133.html">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位</a></li><li>GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位 <a href="https://www.qbitai.com/2026/12/514127.html">GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位</a></li><li>Valve cancels indie game showcase amid a deluge of AI slop | The Verge <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">Valve cancels indie game showcase amid a deluge of AI slop |</a></li><li>民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家 <a href="https://www.ithome.com/1/035/188.htm">民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家</a></li><li>消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家 <a href="https://www.ithome.com/1/035/201.htm">消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家</a></li><li>India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">India leads Soket's $27M round after VCs balked at its AI mo</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Fri, 13 Nov 2026 07:07:04 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-13.m4a" type="audio/mp4" length="2572383"/>
     <itunes:duration>297</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-12 · 第9期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>出轨丑闻爆发前黄仁勋曾谈及接班安排:希望下一任 CEO 来自英伟达内部 | IT之家 <a href="https://www.ithome.com/1/026/381.htm">出轨丑闻爆发前黄仁勋曾谈及接班安排:希望下一任 CEO 来自英伟达内部 | IT之家</a></li><li>Epic CEO 斯威尼力挺黄仁勋:英伟达若罢免他,堪比当年苹果解雇乔布斯 | IT之家 <a href="https://www.ithome.com/1/026/363.htm">Epic CEO 斯威尼力挺黄仁勋:英伟达若罢免他,堪比当年苹果解雇乔布斯 | IT之家</a></li><li>西门子 CEO 博乐仁:无论黄仁勋是否离职,与英伟达的合作都不会受影响 | IT之家 <a href="https://www.ithome.com/1/026/374.htm">西门子 CEO 博乐仁:无论黄仁勋是否离职,与英伟达的合作都不会受影响 | IT之家</a></li><li>Anthropic启动IPO路演,认购数倍超额,有望成史上最大规模 IPO | 量子位 <a href="https://www.qbitai.com/2026/11/509381.html">Anthropic启动IPO路演,认购数倍超额,有望成史上最大规模 IPO | 量子位</a></li><li>迪拜富豪萨基瓦尼:光是投资 OpenAI、SpaceX 和 Anthropic,我们就赚了几十亿美元 | IT之家 <a href="https://www.ithome.com/1/026/286.htm">迪拜富豪萨基瓦尼:光是投资 OpenAI、SpaceX 和 Anthropic,我们就赚了几十亿美元 | IT之家</a></li><li>马斯克Grok泄露自家机密!SpaceX特斯拉工资绩效全曝光 | 量子位 <a href="https://www.qbitai.com/2026/11/509355.html">马斯克Grok泄露自家机密!SpaceX特斯拉工资绩效全曝光 | 量子位</a></li><li>多模态"源神"!MiniMax开源SOTA生图模型,原生4K,一张两毛 | 量子位 <a href="https://www.qbitai.com/2026/11/509440.html">多模态"源神"!MiniMax开源SOTA生图模型,原生4K,一张两毛 | 量子位</a></li><li>摩根大通:到 2030 年,美国人形机器人产量将达 30 万至 40 万台 | IT之家 <a href="https://www.ithome.com/1/026/334.htm">摩根大通:到 2030 年,美国人形机器人产量将达 30 万至 40 万台 | IT之家</a></li><li>Ring confirms its camera drone won't have manual controls after crashing on CBS News | The Verge <a href="https://www.theverge.com/tech/1031817/ring-drone-cam-manual-flight-controls">Ring confirms its camera drone won't have manual controls af</a></li><li>OpenAI CEO 奥尔特曼现身超跑聚会,身旁停着数百万美元柯尼塞格 | IT之家 <a href="https://www.ithome.com/1/026/355.htm">OpenAI CEO 奥尔特曼现身超跑聚会,身旁停着数百万美元柯尼塞格 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-12</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-12</guid>
-    <pubDate>Thu, 12 Nov 2026 07:12:04 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-12.m4a" type="audio/mp4" length="2311565"/>
-    <itunes:duration>268</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

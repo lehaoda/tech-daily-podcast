@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-02",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-02T13:01:06.229560+00:00",
+ "failed_feeds": [
+  "OpenAI Blog: fetch error: timeout: The read operation timed out"
+ ],
+ "candidates": [
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "published": "2026-12-02T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 7.0,
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+  },
+  {
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "published": "2026-12-02T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki"
+  },
+  {
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514404.html",
+   "published": "2026-12-02T06:22:10+00:00",
+   "age_hours": 6.6,
+   "score": 7.0,
+   "summary": "万亿参数，2200 Token/s"
+  },
+  {
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514400.html",
+   "published": "2026-12-02T06:04:44+00:00",
+   "age_hours": 6.9,
+   "score": 7.0,
+   "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+  },
+  {
+   "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514331.html",
+   "published": "2026-12-02T00:05:16+00:00",
+   "age_hours": 12.9,
+   "score": 7.0,
+   "summary": "明年要把72颗Rubin送进太空"
+  },
+  {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "published": "2026-12-01T15:56:55+00:00",
+   "age_hours": 21.1,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "Spotify Wrapped 2026 ships you with your favorite artists",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+   "published": "2026-12-02T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of t"
+  },
+  {
+   "title": "苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/985.htm",
+   "published": "2026-12-02T12:56:41+00:00",
+   "age_hours": 0.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，据路透社报道，苹果公司周三（2 日）在英国最高法院赢得胜诉，法院推翻了此前要求苹果向美国专利持有方 Optis 支付 5.02 亿美元 （现汇率约合 33.52 亿元人民币） 及相应利息作为专利许可费的判令。 该案的核心争议在于法院应如何确定专利许可的公平、合理且无歧视条款（FRAND, Fair, Reasonable and Non-Discriminatory）；由于英格兰法院有权裁定全球范围的许可条款，此案裁决可能会对当地的专利纠纷产生更广泛的影响。 IT之家注：FRAND 是全球通信、半导体和消费电子行业处理标准必要专利（SEP）许可的核心法律与商业准"
+  },
+  {
+   "title": "Lego will soon let you buy a single Smart Brick for $30",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+   "published": "2026-12-02T12:44:16+00:00",
+   "age_hours": 0.3,
+   "score": 6.5,
+   "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pokémon partnerships. Spare Smart Bricks wil"
+  },
+  {
+   "title": "高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/977.htm",
+   "published": "2026-12-02T12:31:26+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，Qualcomm（高通）总裁兼首席执行官 Cristiano Amon（克里斯蒂亚诺・安蒙）近日在出席瑞银大会时确认， 这家企业将在（明年）MWC 发布采用 HBC 架构的小尺寸芯片 。 安蒙称 这款待发布的芯片在其手中会显得相当之小 。其集成了 HBC 单元和主机 CPU，可作为智能手机或平板电脑的协处理器，也能服务于机器人和工业领域应用。 HBC 是一种分离式架构，由 HBC 堆栈、主 SoC、连接两者的标准 2D 有机基板互连组成。HBC 堆栈底部是近内存加速器单元，其上则以 TSV（硅通孔）技术堆叠 LPDDR DRAM Die。 IT之家了解到，HBC"
+  },
+  {
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "published": "2026-12-02T12:27:57+00:00",
+   "age_hours": 0.6,
+   "score": 6.5,
+   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, D"
+  },
+  {
+   "title": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/971.htm",
+   "published": "2026-12-02T12:05:13+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，华为官方今日在海外发布了鸿蒙 HarmonyOS 系统的宣传视频，标题为《 HarmonyOS: One As All, All As One 》，通过办公室的趣味互动，介绍了原生鸿蒙系统诸多新特性。 视频中展示了鸿蒙 HarmonyOS 系统的无缝协同功能，支持在手机、平板和电脑之间拖拽、投放、流转任务；原生人工智能，能支持预判下一步行动；方舟引擎性能，可提升应用启动速度、动画流畅度，以及续航表现；隐私保护能力，支持精细化的数据管控等。 华为还在这条视频下宣布，鸿蒙系统的设备数量突破 1 亿台。 据IT之家今日早些时候报道，华为常务董事、产品投资评审委员会主任"
+  },
+  {
+   "title": "Will Congress hunt Jensen Huang for sport?",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+   "published": "2026-12-02T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cot"
+  },
+  {
+   "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/957.htm",
+   "published": "2026-12-02T11:46:21+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，JetBrains 首席执行官基里尔 · 斯克里甘今日发布公开信，宣布推出自愿离职与支持计划， 符合条件的员工可接受离职补偿方案 ， 并自愿离开公司 。JetBrains 将缩减团队规模，在不同项目之间重新分配人员，以适应 AI 对软件开发行业带来的变化。 IT之家注意到，这名 CEO 表示，AI 正在改变软件开发方式，也在重塑客户对开发工具的需求。开发者已经开始在日常工作中使用 AI 智能体，相关工作逐渐延伸至 IDE、终端和云端环境。 JetBrains 认为，软件开发工具的竞争重点正在从代码生成转向完整的软件交付流程，开发团队不仅需要 AI 生成代码，还需"
+  },
+  {
+   "title": "5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/929.htm",
+   "published": "2026-12-02T11:07:25+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "努比亚 NaviX Ultra 手机今日正式发布，也就是大家俗称的第二代豆包手机。 售价 5999 元起，首发国补到手价 5499 元起。 今日京东直降千元，低至 4599 元即可入手： 京东 努比亚 NaviX Ultra 12 期免息 含上述赠品 国补后 4499 元起 直达链接 另外下单加赠： 399 元 1 年期 AI 手机百万安全保障服务（AI 手机使用过程中泄密 → 导致账户资金损失 → 至高赔偿 100 万元） PLUS 会员加赠 189 元 DOUBLE TUNE 耳夹式耳机 努比亚 NaviX Ultra 可选幻梦、蓝境、黑色、白色四款配色， 搭载第五代骁龙 8 至尊版移动平"
+  },
+  {
+   "title": "华为余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/925.htm",
+   "published": "2026-12-02T10:58:30+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，华为今日于东莞举办“鸿蒙生态集体大功连表彰大会”，表彰为鸿蒙发展作出贡献的 61987 名华为员工和 9356 名研发 OD 人员，并向长期支持鸿蒙生态建设的合作伙伴、开发者和用户致谢。 据新浪科技今天报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东今天在表彰大会上发表讲话。 余承东表示，鸿蒙操作系统及生态的突破， 是中国科技力量的一次集体冲锋 。他对国家的战略引领、所有伙伴和开发者、亿万用户以及华为员工表达了感谢。 他同时指出，鸿蒙生态建设是一场没有终点的马拉松，展望未来，华为会把安全、隐私作为长期能力构建。“在 AI 时代，我们用 AI "
+  },
+  {
+   "title": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/914.htm",
+   "published": "2026-12-02T10:36:07+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，腾讯混元今日宣布，Hy4 系列模型单日 Tokens 调用量 首次突破 100 万亿 （100T）， 刷新混元模型单日调用记录 。 官方表示，海外开发者也在加速使用。据 OpenCode 数据，11 月 16 日至 30 日两周内，Hy4 flash 在该平台累计处理 125 万亿 Tokens，试用该模型的独立用户达 16.48 万。 Hy4 和 Hy4 flash 分别于 11 月 4 日和 16 日发布。Hy4 首次引入视觉理解、支持电脑操作（Computer Use），主攻复杂任务。Hy4 flash 则面向日常高频场景，拥有极致性价比。 按内部评测集 "
+  },
+  {
+   "title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/837.htm",
+   "published": "2026-12-02T10:10:04+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，小米今日发布 Xiaomi-Robotics-U1 ：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。 官方表示，作为 具身领域首个通用多视角生成与编辑模型 ，Xiaomi-Robotics-U1 支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。 据介绍，从生成、编辑到真机学习，Xiaomi-Robotics-U1 带来三项核心进展： 一个模型，统一多视角生成与编辑。 输入机器人本体状态与场景描述，可以生成对应的多视角初始观测；输入已有观测与编辑指令，可以同步改变多个视"
+  },
+  {
+   "title": "首个在阿联酋落地高速 NOA：AITO 问界以迪拜为基地拓展中东市场，M9 当地起售价约合 80 万元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/822.htm",
+   "published": "2026-12-02T10:03:19+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，赛力斯集团宣布，旗下豪华智能电动汽车品牌 AITO 问界于当地时间 11 月 28 日在阿联酋迪拜举行品牌发布活动，并推出 AITO 9 和 AITO 5 两款车型。 其中，AITO 9 对应国内问界 M9 车型，AITO 5 对应国内问界 M5，两款车型同步开启客户交付。 这是问界首次以完整的销售、交付与售后体系落地中东市场，标志着其全球化布局进入系统化运营阶段。 价格方面，AITO 5 在阿联酋起售价为 26 万迪拉姆 （IT之家注：现汇率约合 47.3 万元人民币） ，AITO 9 起售价 44 万迪拉姆 （现汇率约合 80 万元人民币） 。作为参照，问界"
+  },
+  {
+   "title": "阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/819.htm",
+   "published": "2026-12-02T09:57:28+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，今日，阿里云主办的“码上 2027”在上海开幕。 据阿里控股研发基础设施负责人许晓斌介绍， 目前阿里部分团队九成以上的代码已由 AI 生成 ，但一个约 21 天的交付案例中，编码和本地验证耗时不到 1%， 主要时间仍花在联调、审批、灰度观察和合规检查上 。 因此，他认为组织应该把 AI Coding 的问题定义从“AI 能写多少代码”转向“ 团队能不能验证这些变更、安全地发布，并对结果负责 ”。 IT之家获悉，阿里已建设四层能力：用沙箱限制执行范围，复原应用及其依赖，把验收标准变成可执行的检查并保留证据，再由独立于代码生成的机制判断风险。 据介绍， 已有约 20"
+  },
+  {
+   "title": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/818.htm",
+   "published": "2026-12-02T09:51:19+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，据科技媒体 Sammobile 今天报道，三星当前的处境较为尴尬。一方面，受 AI 热潮影响内存销量大幅攀升，公司获得创纪录利润；另一方面，内存价格上涨也让曾经利润丰厚的智能手机业务陷入亏损。 据报道，三星正考虑收购更多 AI 基础设施和医疗健康企业。该公司去年收购了德国暖通空调（HVAC）企业 FläktGroup， 扩大其暖通空调业务布局 ， 并瞄准不断增长的数据中心冷却市场 。 三星目前正与美国工业冷却设备制造商 Modine Manufacturing 洽谈收购事宜，以进一步增强其 AI 基础设施业务。在此前收购美国数字医疗企业 Xealth 的基础上，"
+  },
+  {
+   "title": "《魔兽世界》执行制作人交棒，暴雪将设立经典游戏专属团队",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/817.htm",
+   "published": "2026-12-02T09:44:35+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，据 Blizzard Entertainment（暴雪娱乐）当地时间 12 月 1 日公告，《魔兽世界》执行制作人岗位迎来更迭：Ion Hazzikostas 升任这一职位，前任 Holly Longdale 则将在暴雪整体层面负责“特许经营开发与战略投资”。 根据公告介绍，“特许经营开发与战略投资”包括两大部分，即 负责经典游戏（《魔兽争霸》《星际争霸》《暗黑破坏神》旧作以及《风暴英雄》）的专属团队 、扩大游戏触及面的创新解决方案探索组织。 Holly Longdale 表示： 我们不断听到玩家们讲述这些经典游戏以及其它游戏对暴雪社区的意义，而近期新作的反响也"
+  },
+  {
+   "title": "沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/815.htm",
+   "published": "2026-12-02T09:35:22+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，沐曦股份联合创始人、首席技术官兼首席软件架构师杨建近日接受《福布斯中国》采访时表示， 国产 GPU 最终可能只能容纳三家大型厂商 ，未进入前三的企业将很难继续参与核心市场竞争。 在他看来，随着英伟达将产品迭代周期压缩至 16 至 17 个月，国产 GPU 厂商面临的研发投入和生态门槛同步抬升。未来竞争不再只看单卡性能，还包括推理响应速度、软件适配、集群建设和规模化交付能力。 技术进程方面，杨建预计，国产 GPU 将在 2026 年进一步补齐大模型 Decoding 能力，2027 年实现推理能力闭环，并在 2027 年至 2028 年间扩大训练场景应用。到 20"
+  },
+  {
+   "title": "撼讯为 AMD Radeon RX 7000 系列显卡推送新版固件，包含安全修复",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/809.htm",
+   "published": "2026-12-02T09:30:34+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，AMD AIB 合作伙伴 PowerColor（撼讯）本月 1 日宣布 为 AMD Radeon RX 7000 系列显卡提供包含安全修复的固件 (vBIOS) 更新 。蓝宝石、技嘉、华擎此前也宣布了类似更新。 此次更新覆盖撼讯旗下 RX 7900 XTX、RX 7900 GRE、RX 7900 XT、RX 7800 XT、RX 7700 XT、RX 7650 GRE、RX 7600 XT、RX 7600， 包含至少 37 个具体型号 。 IT之家注意到，撼讯表示用户在更新固件 (vBIOS) 前 需将 AMD Software: Adrenalin Editi"
+  },
+  {
+   "title": "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/035/803.htm",
+   "published": "2026-12-02T09:16:00+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 2 日消息，据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SDI 提供。 IT之家从原报道了解到， 该机器人或将使用 2170 圆柱电池 ，直径为 21 毫米，高度为 70 毫米，每组电池约包含 40 颗电芯。单颗电芯容量为 5000mAh，每组电池的能量约为 700 至 800Wh。安装两组电池后，机器人的总电池容量预计将达到 1.4 至 1.6kWh。 考虑到该人形机器人的续航时间约为 2 至 4 小时，采用双电池组设计，应该能够较好地胜任长时间工作需求。如果附近设有充电站，更换电池大约需要 10 分"
+  }
+ ]
+}

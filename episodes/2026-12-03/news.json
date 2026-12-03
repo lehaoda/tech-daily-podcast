@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-03",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-03T13:01:10.559263+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "The demand for frontier intelligence",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02T20:00:00+00:00",
+   "age_hours": 17.0,
+   "score": 7.5,
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/allenai/molmoweb2",
+   "published": "2026-12-02T15:59:23+00:00",
+   "age_hours": 21.0,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/514522.html",
+   "published": "2026-12-02T13:14:04+00:00",
+   "age_hours": 23.8,
+   "score": 7.0,
+   "summary": "人类不在，AI先替老马小播（ber）一会儿～"
+  },
+  {
+   "title": "小米预告 AI 眼镜旗舰新品，预计近期发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/594.htm",
+   "published": "2026-12-03T12:17:32+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，小米 AI 眼镜旗舰新品今日在官网开启 1 元预定，并推出好礼三选一活动，包括 Xiaomi Tag UWB、20 英寸米家多彩旅行箱、爱奇艺黄金 VIP 会员月卡。 此前有报道显示小米 AI 眼镜 2 代或将于 12 月中旬与小米 18 标准版手机同步发布，并于当天上市开售。据悉，小米 AI 眼镜 2 代包括 Q95 Pro、Q 95Pro 多色版本 (电致变色镜片版本，提供四档镜片调节)、Q95 显示版本。 IT之家注： 小米首款 AI 眼镜于去年 6 月发布 ，定价 1999 元起。 该产品重量 40g，可选三种镜框，支持线下和线上配镜。该眼镜支持第一人称"
+  },
+  {
+   "title": "WPS 官宣适配 PICO Space Pro 头显，支持全新「空间演讲」功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/591.htm",
+   "published": "2026-12-03T12:09:33+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，WPS 官方今日宣布适配 PICO Space Pro， 带来了全新「空间演讲」功能 。 据介绍，通过 XR 演讲者视图，用户可进入沉浸式演讲厅， 在空间中播放演示文稿、查看提词并完成彩排 。同时，结合 WPS AI 一键生成专业文档的能力，WPS 可将内容创作、演讲准备与沉浸式彩排连成一体。 据IT之家昨日报道， PICO 正式发布了 Space Pro 头显 。产品主打轻量化设计，头戴仅重 264g，拥有双眼 8K 级 Micro-OLED 屏幕， 16GB+256GB 版本售价 15,999 元 。 显示方面， 该头显的双眼 8K 级 Micro-OLED"
+  },
+  {
+   "title": "2026 showed that Windows cannot be Xbox",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+   "published": "2026-12-03T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that t"
+  },
+  {
+   "title": "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/580.htm",
+   "published": "2026-12-03T11:17:01+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，据科技媒体 Windows Latest 今天报道，微软 CEO 萨提亚 · 纳德拉近日在 Sources 播客节目表示，如今 Copilot 终于能够在 Excel 中构建复杂的多工作表商业模型，并允许用户进一步询问、分析和修改模型。这是因为微软有了足够强大的 AI 模型，能够胜任这些工作。 纳德拉表示，Copilot 过去一年企业付费订阅用户数已经超过 3000 万， 增长速度甚至超过了 Teams 。 不过他承认，Copilot 此前在 Excel 中的能力不足以处理复杂的业务模型，但商业客户还是得每个月为此支付了 30 美元 （IT之家注：现汇率约合 2"
+  },
+  {
+   "title": "谷歌 Antigravity 面向中国香港、澳门地区开放，Gemini 4 模型权限与套餐挂钩",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/558.htm",
+   "published": "2026-12-03T10:56:46+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，当地时间 12 月 3 日，谷歌更新了 FAQ 页面，其中 Google Antigravity 支持地区中新增了 Hong Kong（香港）和 Macau（澳门）两个地区。当然，中国台湾地区此前已提供支持。 据香港科技媒体《流动日报》今日报道，Antigravity 已能够在香港地区直连，用户不必更改账号地区即可访问 Antigravity（AGY）平台。香港《经济日报》及其他科技媒体也报道了此次地区开放消息。 模型支持方面，Gemini 4 Hydrogen 面向免费版及 Google AI Plus 等套餐开放；Gemini 4 Carbon 和 Gemi"
+  },
+  {
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "published": "2026-12-03T10:28:30+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudfl"
+  },
+  {
+   "title": "比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/535.htm",
+   "published": "2026-12-03T10:20:04+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，据界面新闻报道，Whale Alert 监测，1 个沉寂约 17 年的地址刚刚被激活，内含 50 枚 BTC。过去 15 分钟， 共有 7 个沉寂约 17 年的地址被激活，均内含 50 枚 BTC 。 加上此前的链上异动， 今日已共有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活 ，且一个内含 799 枚 BTC 的沉寂 10.7 年的地址被激活。 据IT之家今日早些时候报道，Anthropic 官网于当地时间 12 月 2 日发布公告， 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 共"
+  },
+  {
+   "title": "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/510.htm",
+   "published": "2026-12-03T10:03:46+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，当地时间 12 月 1 日，英特尔 CFO 戴夫 · 津斯纳（Dave Zinsner）出席第 30 届瑞银全球科技与人工智能大会，谈及数据中心 CPU 供应、AI 需求、先进制程、定制芯片业务及 PC 市场前景。 他表示，AI 推理和智能体（Agentic）等应用的快速发展，数据中心 CPU 需求正在快速增长，未来 AI 计算系统中的 CPU 与 GPU 配比有望进一步提高。 英特尔预计，随着相关需求增长，2027 年公司业务将实现增长，但增长将更多集中在下半年，原因在于公司当前面对的主要问题是供应不足，而不是需求疲软。 津斯纳指出，AI 工作负载正在从模型训"
+  },
+  {
+   "title": "微信 iOS 版 8.0.81 最新官方正式版下载发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/507.htm",
+   "published": "2026-12-03T10:02:12+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "12 月 3 日 18:37 更新：IT之家最新实测： 微信 8.0.81 版本全面适配 iPhone Duo，还支持液态玻璃效果 。 IT之家 12 月 3 日消息，微信 iOS 平台迎来了 8.0.81 正式版更新。 官方更新日志为： 本次更新： - 解决了一些已知问题。 大家在 IT之家微信号 回复“ 微信 ”两字，即可获取当前最新官方内部版微信下载。 本文由机器人发布，如果你发现了日志中未提及的更新点，欢迎发在评论区供大家参考 ~[微笑]"
+  },
+  {
+   "title": "599 元：动力火车推出 GE360 一体式水冷，自带 4 英寸磁吸屏幕",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/505.htm",
+   "published": "2026-12-03T10:00:49+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，动力火车（PowerTrain）现已推出 GE360 赛博星际一体式水冷散热器， 定价 599 元 。该产品自带 4 英寸 LCD 磁吸屏幕，支持 ARGB 全域灯效。 据介绍，这款产品配备 4.0 英寸 LCD 大屏幕，分辨率为 720*720，亮度可达 300nits，支持自定义图片、GIF、视频等。 同时，该产品搭载一体式联排 PWM 风扇，最大风压 3.3mm H2O，最大风扇转速可达 2500±10% RPM，支持神光同步。配备 20mm 加厚散热鳍片，AL3003 铝合金材质。 此外，该散热器预装专用水管理线夹，让机箱内部走线更整洁，兼容英特尔 LG"
+  },
+  {
+   "title": "猎豹移动傅盛入局 AI 智能轮椅：发布猎户星空 X1 雷达避障代步车，自己是第二个用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/498.htm",
+   "published": "2026-12-03T09:48:34+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，猎豹移动 CEO 傅盛今日发文，宣布推出一款智能代步车 —— 猎户星空 X1 雷达避障代步车 。 傅盛表示，今年大年初一他滑雪摔了一跤， 结果髋关节脱臼 。等救援的时候，他突然想起来，公司内部还有一个很小的实验项目，做的正是代步车。 团队把机器人的 自主导航和避障技术用到代步车上 ，做出了一台原型机，让一位患有先天性罕见病的同事试用，反馈还不错。 此外，团队发现机器人从导航到电机、电池的整套技术，完全可以应用在代步车上。 随后， 傅盛自己成为了原型机的第二个用户 ，从一开始的在家自由移动，到后续甚至可以坐着代步车独自出远门，从北京飞到香港，又从香港飞到新加坡。 "
+  },
+  {
+   "title": "SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/497.htm",
+   "published": "2026-12-03T09:46:52+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，半导体与 AI 行业研究机构 SemiAnalysis 今日发布最新报告称，按 API 标价折算，Claude Ultra 和谷歌 AI Ultra（20x）订阅计划，每月使用额度的等效价值均超过 1 万美元 （IT之家注：现汇率约合 66,750 元人民币） 。 假设用户每周用完全部额度，按 API 官方标价和典型的智能体编程 Token 构成计算。Claude Ultra 的使用额度（按 Claude Opus 5.5 算）价值 11726 美元，为月费的 58.6 倍。但如果将其换成 Claude Fable 5.2 后价值仅为 2460 美元，是月费的 "
+  },
+  {
+   "title": "AI 挑战工程机械特技：5 吨装载机双轮平衡、原地旋转，英特尔等机构参与研究",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/473.htm",
+   "published": "2026-12-03T09:26:08+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，瑞士苏黎世联邦理工学院（ETH Zurich）研究团队利用 AI 成功操控一台重达 5 吨的滑移式装载机，完成双轮平衡、原地旋转、崎岖地面行驶等高难度特技动作。 这项研究由苏黎世联邦理工学院、英特尔、Gravis Robotics 和 Blue River Technology 等机构共同参与，相关论文已发表于《Science Robotics》。 据研究团队公布的信息，这台装载机为约翰迪尔 John Deere 332G 型号。研究人员利用强化学习（RL）训练 AI 控制系统，使其能够自主完成一系列复杂动作，包括通过前后摆动积累动量，将整台机器抬起至仅靠两个车"
+  },
+  {
+   "title": "Instagram 出手整治逼真 AI 内容：未标注将被限流",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/439.htm",
+   "published": "2026-12-03T09:12:11+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，社交媒体 Instagram 近日宣布， 未标注的逼真 AI 生成内容将不再获得平台推荐 。 Instagram 表示，未对 AI 生成内容进行标注的创作者将收到通知，告知其内容的传播范围已受到限制。若想重新获得平台推荐，需要主动声明内容由 AI 生成。如果认为平台判定有误，用户可以申请复审。对于反复发布未标注 AI 内容的创作者，Instagram 还可能取消其个人主页的推荐资格。 同时，用户如今在 Instagram 发布帖子或 Reels 短视频之前，系统会检测文件中的 AI 标识信息弹出通知，推荐用户加上 AI 生成标识。 IT之家注意到，Instagr"
+  },
+  {
+   "title": "均胜电子发布新一代工业灵巧手 TeleHand Pro P21：三维力触觉感知，21 自由度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/436.htm",
+   "published": "2026-12-03T09:11:32+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，均胜电子旗下均胜灵犀 12 月 2 日发布新一代掌内混合驱动工业灵巧手 —— TeleHand Pro P21 。 新产品在结构、驱动与感知能力上全面升级，带来更紧凑的设计、更轻量化的机身和更灵活的操作能力。 TeleHand Pro P21 整手长度缩短 6mm，微型执行器长度缩短 15%。优化结构与内部布局， 让整手尺寸更接近人手比例 ，更好适配工业作业空间与操作需求。 整手重量减轻 30g，降至约 590g ；进一步降低机械臂末端负载占用，为机器人执行更多作业任务预留空间。 TeleHand Pro P21 采用 16 主动 +5 被动自由度配置，新增拇指"
+  },
+  {
+   "title": "2199 → 1525 元：华为 Sound X5 智能音箱国补直降，全新悦彰音质 + 鸿蒙 AI 随时响应",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/428.htm",
+   "published": "2026-12-03T09:03:51+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "华为 Sound X 5 今年 5 月上市，定价 2199~2499 元。 今日京东国补后低至 1525 元，悦彰震撼听感 + 鸿蒙 AI 随时响应： 京东 华为 Sound X5 智能音箱 玄黑 云白 上市价 2199 元 国补后 1525 元 领 8.6 折券 京东 华为 Sound X5 智能音箱 鎏金 上市价 2499 元 国补后 1745 元 直达链接 购买音箱的小伙伴赠华为音乐 3 个月超级音乐 VIP，晒单后加赠 3 个月（共 6 个月，晒单详询客服）。 华为 Sound X5 一共有三款配色，包括鎏金、玄黑和云白。 这款音箱升级全新悦彰音质，采用八单元三分频设计，支持 36Hz"
+  },
+  {
+   "title": "升腾鸿蒙终端“升华 M270”笔记本完整配置公布：华为鸿蒙 HarmonyOS 系统、麒麟 X90 处理器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/407.htm",
+   "published": "2026-12-03T08:46:42+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，在今年 11 月举行的 2026 鸿蒙办公产业峰会上，升腾资讯宣布加入华为“擎云鸿途伙伴计划 2.0”并发布商用终端新品。 据IT之家了解，升腾资讯联合华为全球首发“双旗舰新品”—— 基于 HarmonyOS 打造的两款旗舰新品，包括升腾台式机“升华 P270”与升腾笔记本“升华 M270”。 升腾资讯这两款旗舰新品均搭载麒麟 X90 处理器及 HarmonyOS 操作系统 。 目前，福建升腾资讯有限公司已公开“升华 M270”笔记本的完整配置信息， 核心亮点包括系统级 AI 办公、全栈安全、2.8K OLED 高刷手写笔和 21 小时续航 。官方一图知如下： "
+  },
+  {
+   "title": "影石推出 Insta360 X6《哈利 · 波特》特别版全景相机：支持咒语语音控制，附赠魔杖自拍杆",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/403.htm",
+   "published": "2026-12-03T08:36:01+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，影石现已在海外市场推出 nsta360 X6《哈利 · 波特》特别版全景相机，售价 849.99 美元 （IT之家注：现汇率约合 5,674 元人民币） 。 据介绍，这款全景相机可使用咒语进行语音控制，例如说出“复制成双”（Geminio）可以开始录像，说出“冰冻咒”（Immobulus）可以拍照，说出“咒立停”（Finite）会停止录像。 外观方面，这款相机的机身采用蓝金配色，带有致敬巫师棋的棋盘格图案，以及代表霍格沃茨四大学院的动物徽章。初次开机时可选择四大学院，之后设备关机时便会显示对应学院的专属动画。系统还带有定制图标和充电动画。Insta360 手机应"
+  },
+  {
+   "title": "Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/036/400.htm",
+   "published": "2026-12-03T08:32:13+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 3 日消息，Steam 平台热门动态壁纸软件《Wallpaper Engine》（壁纸引擎）遭遇有组织的恶意软件攻击。 当地时间 12 月 2 日，开发团队发布公告称，攻击者利用 AI 辅助制作恶意内容，并通过 Steam 创意工坊批量上传伪装成普通动态壁纸的恶意项目，同时操纵用户评价和投票，试图提高相关内容的曝光度。 据介绍，此次攻击集中在短时间内发生。攻击者上传的恶意壁纸大多使用「4K 60FPS」等标题和标签伪装成普通场景壁纸，部分内容还通过刷好评、操纵投票等方式营造可信度。 开发团队表示，攻击者似乎专门选择团队通常休息的时段发动攻击，以争取更长的隐蔽时间。攻击者还利"
+  },
+  {
+   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+   "published": "2026-12-03T01:44:59+00:00",
+   "age_hours": 11.3,
+   "score": 6.5,
+   "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm."
+  },
+  {
+   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "published": "2026-12-02T22:44:41+00:00",
+   "age_hours": 14.3,
+   "score": 6.5,
+   "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market."
+  },
+  {
+   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "published": "2026-12-02T21:42:03+00:00",
+   "age_hours": 15.3,
+   "score": 6.5,
+   "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents."
+  }
+ ]
+}

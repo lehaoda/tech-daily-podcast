@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:07:10 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:08:10 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-03 · 第30期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上 | IT之家 <a href="https://www.ithome.com/1/036/497.htm">SemiAnalysis：Claude 和谷歌 AI Ultra 最高订阅额度价值均超 1 万美元，为 ChatGPT </a></li><li>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">Anthropic, OpenAI, and others push for urgent upgrade to adv</a></li><li>The demand for frontier intelligence | OpenAI Blog <a href="https://openai.com/index/the-demand-for-frontier-intelligence">The demand for frontier intelligence | OpenAI Blog</a></li><li>英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍 | IT之家 <a href="https://www.ithome.com/1/036/510.htm">英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产</a></li><li>刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！ | 量子位 <a href="https://www.qbitai.com/2026/12/514522.html">刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！ | 量子位</a></li><li>小米预告 AI 眼镜旗舰新品，预计近期发布 | IT之家 <a href="https://www.ithome.com/1/036/594.htm">小米预告 AI 眼镜旗舰新品，预计近期发布 | IT之家</a></li><li>Instagram 出手整治逼真 AI 内容：未标注将被限流 | IT之家 <a href="https://www.ithome.com/1/036/439.htm">Instagram 出手整治逼真 AI 内容：未标注将被限流 | IT之家</a></li><li>Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率 | IT之家 <a href="https://www.ithome.com/1/036/400.htm">Steam《壁纸引擎》遭 AI 投毒：攻击者刷好评、操纵投票提高曝光率 | IT之家</a></li><li>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed | TechCrunch <a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/">Jeff Dean’s new startup Discovery Loop raises whopping $1.2B</a></li><li>微信 iOS 版 8.0.81 最新官方正式版下载发布 | IT之家 <a href="https://www.ithome.com/1/036/507.htm">微信 iOS 版 8.0.81 最新官方正式版下载发布 | IT之家</a></li><li>Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores | TechCrunch <a href="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/">Apple’s rocky iPhone Duo rollout continues with screen short</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-03</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 07:08:10 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-03.m4a" type="audio/mp4" length="2563355"/>
+    <itunes:duration>293</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-02 · 第29期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决 | IT之家 <a href="https://www.ithome.com/1/035/985.htm">苹果胜诉，英国最高法院推翻了对 Optis 的 5.02 亿美元专利许可裁决 | IT之家</a></li><li>阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成 | IT之家 <a href="https://www.ithome.com/1/035/819.htm">阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成 | IT之家</a></li><li>腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿 | IT之家 <a href="https://www.ithome.com/1/035/914.htm">腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿 | IT之家</a></li><li>沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能 | IT之家 <a href="https://www.ithome.com/1/035/815.htm">沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能 | IT之家</a></li><li>小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1 | IT之家 <a href="https://www.ithome.com/1/035/837.htm">小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1 | IT之家</a></li><li>消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损 | IT之家 <a href="https://www.ithome.com/1/035/818.htm">消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损 | IT之家</a></li><li>高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片 | IT之家 <a href="https://www.ithome.com/1/035/977.htm">高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片 | IT之家</a></li><li>Lego will soon let you buy a single Smart Brick for $30 | The Verge <a href="https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator">Lego will soon let you buy a single Smart Brick for $30 | Th</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sat, 14 Nov 2026 07:07:41 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-14.m4a" type="audio/mp4" length="2392178"/>
     <itunes:duration>284</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-13 · 第10期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>韩国有关部门:黄仁勋离任 CEO 不影响英伟达 26 万块 GPU 供应计划 | IT之家 <a href="https://www.ithome.com/1/026/927.htm">韩国有关部门:黄仁勋离任 CEO 不影响英伟达 26 万块 GPU 供应计划 | IT之家</a></li><li>Israel's VCs see opportunity for challengers in Nvidia's turmoil | TechCrunch <a href="https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/">Israel's VCs see opportunity for challengers in Nvidia's tur</a></li><li>马斯克转发《气垫传奇》电影片段致敬黄仁勋:有些事物是永恒的 | IT之家 <a href="https://www.ithome.com/1/026/944.htm">马斯克转发《气垫传奇》电影片段致敬黄仁勋:有些事物是永恒的 | IT之家</a></li><li>Let's talk about Jensen Huang's many affairs! | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow">Let's talk about Jensen Huang's many affairs! | The Verge</a></li><li>Democrats launch Nvidia investigation, write scathing letter on Huang's 'scheme' with Trump | TechCrunch <a href="https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/">Democrats launch Nvidia investigation, write scathing letter</a></li><li>亚马逊秘密构想曝光:欲打造"世界商品图谱",包揽全网商品数据 | IT之家 <a href="https://www.ithome.com/1/026/945.htm">亚马逊秘密构想曝光:欲打造"世界商品图谱",包揽全网商品数据 | IT之家</a></li><li>腾讯混元发布实时语音模型 Hy Realtime:能说会唱、还能调用工具,已在元宝语音通话、腾讯客服等上线 | IT之家 <a href="https://www.ithome.com/1/026/825.htm">腾讯混元发布实时语音模型 Hy Realtime:能说会唱、还能调用工具,已在元宝语音通话、腾讯客服等上线 | IT之家</a></li><li>消息称字节跳动规划新一轮股票回购,4000 亿美元估值较去年增长两成 | IT之家 <a href="https://www.ithome.com/1/026/803.htm">消息称字节跳动规划新一轮股票回购,4000 亿美元估值较去年增长两成 | IT之家</a></li><li>Gentle Monster / Warby Parker 将于下月推出 Android XR 智能眼镜:均搭载高通 AR1 芯片,接入谷歌 Gemini | IT之家 <a href="https://www.ithome.com/1/026/931.htm">Gentle Monster / Warby Parker 将于下月推出 Android XR 智能眼镜:均搭载高通 A</a></li><li>Microsoft's massive Outlook outage continues | The Verge <a href="https://www.theverge.com/tech/1032862/microsoft-outlook-down-outage">Microsoft's massive Outlook outage continues | The Verge</a></li><li>演示时连续 2 次撞墙:亚马逊 Ring 安防无人机取消手动控制,让 AI 全权接管 | IT之家 <a href="https://www.ithome.com/1/026/791.htm">演示时连续 2 次撞墙:亚马逊 Ring 安防无人机取消手动控制,让 AI 全权接管 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-13</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-13</guid>
-    <pubDate>Fri, 13 Nov 2026 07:07:04 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-13.m4a" type="audio/mp4" length="2572383"/>
-    <itunes:duration>297</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-04",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-04T13:01:09.001301+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+   "published": "2026-12-04T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the "
+  },
+  {
+   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+   "published": "2026-12-04T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi"
+  },
+  {
+   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "published": "2026-12-04T08:50:43+00:00",
+   "age_hours": 4.2,
+   "score": 7.0,
+   "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up."
+  },
+  {
+   "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/267.htm",
+   "published": "2026-12-04T12:15:29+00:00",
+   "age_hours": 0.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，安克今日宣布推出睡眠耳机 Sleep 4，现已开始预约，新品首发价 1699 元， 首发补贴价 1299 元 。 这款耳机提供白色、蓝色、粉色三种配色；充电盒升级为 3 麦融合阵列，支持 360° 鼾声拾音监测，可精准识别鼾声音量与类型，耳机端 AI 实时分析并自适应调整播放的掩蔽音频，盖过鼾声起伏。 降噪方面，Sleep 4 针对睡眠环境中常见的家电嗡鸣、车流轰鸣、邻里人声等中低频噪音做了专项优化，平均降噪深度较上一代提升 3-5dB。 佩戴结构上，Sleep 4 采用全新错层分压结构，机身轮廓缩小 20%，耳机轮廓贴着耳形走、避开耳朵压痛区；单耳约 3g，搭"
+  },
+  {
+   "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/265.htm",
+   "published": "2026-12-04T12:05:06+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，根据 Reddit 英伟达板块上的一篇热门文章，英伟达入门级显卡 RTX 5050 所采用的 GPU 芯片成本约为 39 美元，远超 2017 年旗舰卡 GTX 1080 Ti 的 24 美元。由于当下显卡价格居高不下，该话题迅速引发网友热议。 从规格来看，GTX 1080 Ti 采用 GP102 核心，基于台积电 16nm 工艺制造，芯片面积为 471mm²，晶体管数量约 120 亿个。 RTX 5050 采用 GB207 核心，使用台积电 4N 工艺，芯片面积为 149mm²，晶体管数量约 169 亿个。也就是说，RTX 5050 的芯片面积不到 GTX 1"
+  },
+  {
+   "title": "Reframing reality",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "published": "2026-12-04T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid"
+  },
+  {
+   "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+   "published": "2026-12-04T12:00:10+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Help yourself to prizes by helping us raise money for good causes."
+  },
+  {
+   "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/259.htm",
+   "published": "2026-12-04T11:22:50+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。 IT之家注：符合条件的用户可以在 AI Mode 的模型选择菜单中手动切换至 Gemini 4 Neon，用于处理更复杂、需要多步骤推理的问题。 谷歌表示，Gemini 4 Neon 能够为复杂问题提供快速响应，尤其适合需要理解细微语境、进行多步骤分析的查询。此次更新将该模型的使用场景从 Gemini 应用和开发者平台进一步扩展至谷歌搜索。 据谷歌此前于 11 月 18 日发布的官方介绍，"
+  },
+  {
+   "title": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/258.htm",
+   "published": "2026-12-04T11:15:21+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。 该 CLI 工具允许用户将抖音账号接入 AI Agent，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供 AI 分身 CLI，支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。 抖音表示，用户可以按照官方安装指南，将相关工具和 Skill 安装到支持命令行操作的 AI Agent 中，再通过抖音 App 扫描二维码完成账号授权。 目前，官方优先支持 Codex、豆包等 AI Agent 平台，其他支持执行命令行"
+  },
+  {
+   "title": "Googlebooks now let you remap Caps Lock",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+   "published": "2026-12-04T11:02:49+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead requir"
+  },
+  {
+   "title": "迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/237.htm",
+   "published": "2026-12-04T10:41:55+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，欧洲空间局（ESA）于当地时间 12 月 2 日发布了盖亚（Gaia）空间望远镜第四批观测数据（DR4），首次集中公开该任务的主体观测成果。 这批数据历时 66 个月收集，总量超过 400TB，包含约 1.5 万亿次观测记录，涉及银河系内外约 28 亿颗恒星及其他天体，为迄今规模最大的银河系及周边宇宙观测数据集之一。 ESA 表示，盖亚 DR4 是该任务首次正式发布主体观测成果，此前公布的几批数据主要属于阶段性数据发布。此次公开的数据涵盖盖亚整个 11 年任务周期内约一半的观测成果，为研究银河系结构、恒星运动及其他天体提供了大量新资料。 本次数据发布的一项重要成"
+  },
+  {
+   "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/236.htm",
+   "published": "2026-12-04T10:38:31+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售， 售价 12999 元 ，国补到手价 11499 元。 这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit GDDR7 显存；采用三风扇旗舰级进风配置、多维贯穿式风道与内导流聚风鳍片，整机至高 215W 性能释放。 IT之家获悉，这款笔记本电脑标配 16GB 4800MT/s DDR5 内存与 1TB PCIe 4"
+  },
+  {
+   "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515055.html",
+   "published": "2026-12-04T10:29:44+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "全日制博士生可获18万/年助学金"
+  },
+  {
+   "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/209.htm",
+   "published": "2026-12-04T10:15:17+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起， 扣子将正式升级为 TRAE 轻量版 ，网页、客户端和 App 将同步启用全新名称与品牌标识。 官方表示，此次品牌焕新， 扣子将纳入 TRAE 的产品与生态体系 ，打通更强大的 AI 能力与技术资源。用户原有的产品功能、已获权益、工作区数据不变，无需重新适应。 品牌升级期间，官方准备了以下专属福利，IT之家附相关服务与规则说明如下： 一、登录积分限时翻倍 为了回馈新老用户，每日登录积分限时翻倍。 2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可"
+  },
+  {
+   "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/190.htm",
+   "published": "2026-12-04T10:07:24+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统， 为全球科学家提供服务 ，推动跨学科知识融合，加速科学发现与创新进程。 官方表示，基于千问大模型，百慕大科研大模型系统 将科研人员置于研究的主导地位 ，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。 据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的"
+  },
+  {
+   "title": "华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/126.htm",
+   "published": "2026-12-04T09:37:30+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 今天 10:08 正式发售，售价 2499 元起（国补后 2124.2 元起）。 博主 @数码闲聊站 透露，华为超薄表卖爆了！ WATCH Air 首销半日破 3 万台 ，创华为全新手表系列的首销新纪录： 数据截至 14:00， 3 万台是华为手表新系列中首销成绩最猛的一款 ，同时也是华为手表全新系列开局最强的一次，成功拿下首销销量 TOP1，平均每 1.56 秒卖出一台， 销量远超预期 。 IT之家注：华为WATCH Air 采用方形表盘和圆润弧面机身设计，整机厚度压缩至 6.9 毫米，重量约 27 克；首次在华为"
+  },
+  {
+   "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/120.htm",
+   "published": "2026-12-04T09:16:44+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。 IT之家附 AI 助手版本 v13.2.0 更新日志： 新增工作模式 ，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。 新增录音转写功能 ，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。 新增支持以网页形式分享对话内容 ，更直观的查看与 AI 助手的对话过程与产物效果。 完善多项手机状态控制能力 ，如关机 / 重启、调节屏幕亮度、设备音量等。 完善"
+  },
+  {
+   "title": "吉利银河 M8 将于 12 月 9 日上市，预售价 19.98 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/117.htm",
+   "published": "2026-12-04T09:14:29+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，据易车消息，吉利银河 M8 将于 12 月 9 日正式上市。 据IT之家此前报道，11 月 24 日， 吉利银河 M8 开启预售 ， 预售指导价 19.98 万元起 ： 360 两驱激光版 ：19.98 万元 360 两驱旗舰版 ：20.98 万元 330 三电机四驱旗舰+ 版 ：23.58 万元 新车尺寸为 5205×1999×1800mm、轴距 3030mm；提供沧海银蓝、云绒米、月瓷白、玄夜黑、鎏金棕五款车色，以及云贝米、栗木棕两种内饰色可选。 吉利银河 M8 搭载宁德时代电芯神盾电池 + 雷神 EM-P AI 电混系统，CLTC 纯电续航至高 360km"
+  },
+  {
+   "title": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/086.htm",
+   "published": "2026-12-04T09:00:16+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。 据介绍，作为一款全栈自主可控的新一代基础大模型，其采用 MoE 混合专家架构， 基于国产芯片和国产框架完成训练 ，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。 Xing4.1-Preview 由中国电信人工智能科技（北京）有限公司开发，模型采用 285B 总参数、17B 激活参数 的稀疏 MoE 架构，由 8,192 张昇腾 910C 芯片 + MindSpore 训练框架，联合支撑模型训练， 原生支持 1M 上下文长度 。 此次发布"
+  },
+  {
+   "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515034.html",
+   "published": "2026-12-04T08:56:51+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "终于放大招了"
+  },
+  {
+   "title": "中国电信柯瑞文：内部打造了 300 余个 AI 应用、12 类数字员工，今年以来降本增效超 30 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/083.htm",
+   "published": "2026-12-04T08:40:34+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，2026 数智科技生态大会主论坛于今日（12 月 4 日）在广州举行。中国电信董事长柯瑞文出席大会并发表题为《智云筑基智惠新程》的主旨演讲。 柯瑞文介绍，中国电信深入推进 AI 内部应用， 围绕重点领域打造 300 余个 AI 应用、12 类数字员工，今年以来促进降本提质增效超过 30 亿元 。 在客服领域，中国电信打造端到端智能客服系统，已在广东 10000 号全面上线，形成一支由数字员工接力服务的客服团队， AI 独立接话占比达到 80% ，实现用户诉求“听得懂、响应快”。 在渠道营销领域，中国电信构建渠道大脑 + 场景化的智能体协同体系，上线宽带、终端等 "
+  },
+  {
+   "title": "36.99 万元起：别克全新至境世家上市，首款搭载 Momenta R7 世界模型的 MPV",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/082.htm",
+   "published": "2026-12-04T08:35:51+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，别克全新至境世家今日上市，包含三款车型， 售价区间 36.99-46.99 万元 。 悦世版：36.99 万元 领世版：40.99 万元 2.0T 金标盛世版：46.99 万元 尺寸方面，新车长 5260mm、宽 2023mm、高 1835/1820mm，轴距 3160mm。有幻影黑、珍珠白、哑光灰三款外观色可选。 动力与续航方面，全新至境世家增加 2.0T 版本，发动机最大额定功率 160kW；全系搭载 67kWh 的时代上汽磷酸铁锂 6C 快充电池，全域 800V，30%-80% 快充时间 13min；纯电续航 CLTC 工况 410/402 km，综合续航"
+  },
+  {
+   "title": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/075.htm",
+   "published": "2026-12-04T08:30:22+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，今日，工业和信息化部印发《关于规范互联网数据中心业务计费管理工作的通知》，官方就相关内容解读进行解读。 据介绍，互联网数据中心业务（IT之家注：以下简称 IDC 业务）是支撑数字经济发展、赋能人工智能创新应用的重要底座。随着 云、算力、Token 等新兴业务快速演进，计费模式日趋多元复杂，计费管理的规范化水平直接关系广大用户切身利益及行业生态健康有序发展。 《通知》主要有六方面内容： 一是建立健全计费管理制度 。围绕提升 IDC 业务计费系统计费性能，构建形成系统完备、责任清晰、运转有序的企业内部制度闭环。 二是强化计费标准规范引领 。协调推进 IDC 业务计费"
+  },
+  {
+   "title": "腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/073.htm",
+   "published": "2026-12-04T08:29:37+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，腾讯混元团队今日发文，宣布开放 Hy4 大模型在数学研究任务中的原始思维链轨迹，并开源了用于数学证明的多智能体系统 HyProver，旨在让开源模型成为数学家的实用助手。 当前，前沿闭源模型虽能攻克部分数学难题，但因权重不公开，外界无从得知其思考过程与智能体集群运作机制。为此，腾讯从论文中筛选并结合专家意见，整理出 140 道尚未解决的数学开放问题，涵盖几何、分析、代数、数论等方向，用于评估模型解决开放问题的能力。 在此次评测中，腾讯 Hy4 在几何断层学领域一个拥有 65 年历史的重要问题上取得了突破。该问题由 Hammer 于 1961 年提出，探讨需要多少"
+  },
+  {
+   "title": "比尔 · 盖茨致信美国国会，呼吁将 AI 列为最高优先事项",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/037/068.htm",
+   "published": "2026-12-04T08:21:58+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 4 日消息，据美国 Politico 今天（4 日）下午报道，微软联合创始人比尔 · 盖茨呼吁美国国会采取行动应对人工智能，并向现任及即将履职的议员提出，AI 应当成为“最高优先事项”。 IT之家从报道中获悉，在明年 1 月新一届国会召开前，盖茨向国会议员发信警告称，若不及时应对 AI 带来的风险，后果可能十分严重， 甚至具有灾难性 。 盖茨在信中写道：“我们希望最大限度地发挥 AI 的优势，同时防止问题发生。遗憾的是，风险已经开始显现，未来几年可能造成重大危害…… 事关重大。” 盖茨列出了几项他认为议员们在履职最初 100 天内就应着手解决的 AI 议题。他建议在行政部门"
+  }
+ ]
+}

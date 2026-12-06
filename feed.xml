@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:04:37 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:04:00 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-06 · 第33期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍 | IT之家 <a href="https://www.ithome.com/1/037/720.htm">马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍 | IT之家</a></li><li>公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题 | IT之家 <a href="https://www.ithome.com/1/037/692.htm">公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题 | IT之家</a></li><li>小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质 | IT之家 <a href="https://www.ithome.com/1/037/713.htm">小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质 | IT之家</a></li><li>滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地 | IT之家 <a href="https://www.ithome.com/1/037/704.htm">滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地 | IT之家</a></li><li>麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况 | IT之家 <a href="https://www.ithome.com/1/037/753.htm">麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况 | IT之家</a></li><li>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness | 量子位 <a href="https://www.qbitai.com/2026/12/515599.html">MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness | 量子位</a></li><li>Jensen Huang does not recall | TechCrunch <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">Jensen Huang does not recall | TechCrunch</a></li><li>谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 | IT之家 <a href="https://www.ithome.com/1/037/679.htm">谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 | IT之家</a></li><li>第十六届中国航展明天开幕，太空人工智能系统航展首秀 | IT之家 <a href="https://www.ithome.com/1/037/697.htm">第十六届中国航展明天开幕，太空人工智能系统航展首秀 | IT之家</a></li><li>11000 阶：我国科研人员发布目前精度最高的“地球重力图” | IT之家 <a href="https://www.ithome.com/1/037/764.htm">11000 阶：我国科研人员发布目前精度最高的“地球重力图” | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-06</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 07:04:00 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-06.m4a" type="audio/mp4" length="2371214"/>
+    <itunes:duration>272</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-05 · 第32期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 | IT之家 <a href="https://www.ithome.com/1/037/501.htm">OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 | IT之家</a></li><li>首位破解苹果 iPhone 的传奇黑客乔治·霍兹自认编程能力不如 AI | IT之家 <a href="https://www.ithome.com/1/037/528.htm">首位破解苹果 iPhone 的传奇黑客乔治·霍兹自认编程能力不如 AI | IT之家</a></li><li>Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进 | IT之家 <a href="https://www.ithome.com/1/037/448.htm">Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖</a></li><li>Claude预训练loss曲线公开！烧掉的算力远低预期 | 量子位 <a href="https://www.qbitai.com/2026/12/515539.html">Claude预训练loss曲线公开！烧掉的算力远低预期 | 量子位</a></li><li>业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米 | IT之家 <a href="https://www.ithome.com/1/037/539.htm">业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米 | IT之家</a></li><li>英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架 | IT之家 <a href="https://www.ithome.com/1/037/449.htm">英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架 | IT之家</a></li><li>鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49% | IT之家 <a href="https://www.ithome.com/1/037/484.htm">鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49% | IT之家</a></li><li>消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷 | IT之家 <a href="https://www.ithome.com/1/037/537.htm">消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷 | IT之家</a></li><li>抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 | IT之家 <a href="https://www.ithome.com/1/037/527.htm">抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 | IT之家</a></li><li>国际首次：我国全无线脑机接口随"小鼠航天员"奔赴太空 | IT之家 <a href="https://www.ithome.com/1/037/521.htm">国际首次：我国全无线脑机接口随"小鼠航天员"奔赴太空 | IT之家</a></li><li>微软 Edge 浏览器计划下月上线"AI 维修师" | IT之家 <a href="https://www.ithome.com/1/037/445.htm">微软 Edge 浏览器计划下月上线"AI 维修师" | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Tue, 17 Nov 2026 07:08:01 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-17.m4a" type="audio/mp4" length="2563814"/>
     <itunes:duration>296</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-16 · 第13期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景 | 量子位 <a href="https://www.qbitai.com/2026/11/510486.html">阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景 | 量子位</a></li><li>国际货币基金组织总裁警告：全球经济过度依赖 AI，相关循环融资规模超 1 万亿美元 | IT之家 <a href="https://www.ithome.com/1/027/861.htm">国际货币基金组织总裁警告：全球经济过度依赖 AI，相关循环融资规模超 1 万亿美元 | IT之家</a></li><li>Zoox robotaxis are now on the Uber app in Las Vegas | TechCrunch <a href="https://techcrunch.com/2026/11/16/zoox-robotaxis-are-now-on-the-uber-app-in-las-vegas/">Zoox robotaxis are now on the Uber app in Las Vegas | TechCr</a></li><li>Senator slams Commerce Secretary for flow of Nvidia AI chips to China | The Verge <a href="https://www.theverge.com/policy/1034047/nvidia-us-commerce-department-cantwell-lutnick">Senator slams Commerce Secretary for flow of Nvidia AI chips</a></li><li>LVMH’s Media Division announces strategic partnership with OpenAI | OpenAI Blog <a href="https://openai.com/index/lvmh-media-division-partnership">LVMH’s Media Division announces strategic partnership with O</a></li><li>A step toward defining the Standard Model on a lattice | OpenAI Blog <a href="https://openai.com/index/step-toward-defining-the-standard-model">A step toward defining the Standard Model on a lattice | Ope</a></li><li>Our new blog for science | OpenAI Blog <a href="https://openai.com/index/our-new-blog-for-science">Our new blog for science | OpenAI Blog</a></li><li>百度 2026 财年第三财季归母净利润 13.95 亿元，同比扭亏为盈 | IT之家 <a href="https://www.ithome.com/1/027/864.htm">百度 2026 财年第三财季归母净利润 13.95 亿元，同比扭亏为盈 | IT之家</a></li><li>华为轮值董事长徐直军罕见在《时代》撰文，从 1993 年出发第一视角讲述华为 33 年创新之路 | IT之家 <a href="https://www.ithome.com/1/027/957.htm">华为轮值董事长徐直军罕见在《时代》撰文，从 1993 年出发第一视角讲述华为 33 年创新之路 | IT之家</a></li><li>“第二代豆包手机”努比亚 NaviX Ultra 星空典藏版全平台开售，6,999 元 | IT之家 <a href="https://www.ithome.com/1/027/836.htm">“第二代豆包手机”努比亚 NaviX Ultra 星空典藏版全平台开售，6,999 元 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-16</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-16</guid>
-    <pubDate>Mon, 16 Nov 2026 07:07:56 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-16.m4a" type="audio/mp4" length="2577131"/>
-    <itunes:duration>298</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

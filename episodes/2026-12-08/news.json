@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-08",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-08T13:01:28.428305+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "published": "2026-12-08T11:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 7.0,
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+  },
+  {
+   "title": "Why nostalgia and retro tech went mainstream this year",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+   "published": "2026-12-08T09:40:15+00:00",
+   "age_hours": 3.4,
+   "score": 7.0,
+   "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s"
+  },
+  {
+   "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515936.html",
+   "published": "2026-12-08T02:58:28+00:00",
+   "age_hours": 10.1,
+   "score": 7.0,
+   "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
+  },
+  {
+   "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515914.html",
+   "published": "2026-12-08T02:50:12+00:00",
+   "age_hours": 10.2,
+   "score": 7.0,
+   "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
+  },
+  {
+   "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/515891.html",
+   "published": "2026-12-08T01:01:02+00:00",
+   "age_hours": 12.0,
+   "score": 7.0,
+   "summary": "做出“影像云平台+大模型”长期运营新模式"
+  },
+  {
+   "title": "Laptops in 2026 are all about the haves and the have-nots",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+   "published": "2026-12-08T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised cost"
+  },
+  {
+   "title": "OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/863.htm",
+   "published": "2026-12-08T11:43:31+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，OpenAI 正在调整 ChatGPT 的回复方式，修复此前因“减少用户姓名使用频率”而出现的矫枉过正问题。 OpenAI 开发者 Justin Bleuel 今日在 X 上发文称，公司正在逐步推出一项修复，让 ChatGPT 能够在对话中重新自然地使用用户姓名。 今年 9 月，有部分用户抱怨，ChatGPT 几乎每次回复都会在开头称呼他们的名字，显得有些刻意。OpenAI 随后要求模型尽量避免使用用户姓名，但调整后的效果似乎走向了另一个极端。 11 月下旬 GPT-6.2 发布后，有 X 用户反映，即使 ChatGPT 已经记住自己的姓名和偏好设置，在连续进行"
+  },
+  {
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "published": "2026-12-08T11:35:34+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot "
+  },
+  {
+   "title": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/841.htm",
+   "published": "2026-12-08T11:27:06+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合， 分别由支颖、梁宇明和刘作涛负责 。AI 业务方面， 公司 CEO 梁汝波兼任大模型部门负责人 ， 「创造力服务平台」负责人谭待则向梁汝波汇报 。 具体来看，新成立的「产品战略」部门由支颖统筹各产品的业务规划。 抖音和 TikTok 产品团队仍分"
+  },
+  {
+   "title": "因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/838.htm",
+   "published": "2026-12-08T11:12:10+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，据 TechCrunch 报道，AI 氛围编程平台 Anything 现已向用户发送通知邮件，将于 12 月 11 日停止平台 AI 应用编辑 / 构建服务，并计划于 2027 年 1 月关闭托管服务。 Anything 此举与苹果持续收紧“氛围编程（Vibe Coding）”App Store 应用审核有关，虽然苹果并未明确禁止氛围编程应用上架 App Store，但对于能够下载或执行代码，从而引入新功能、改变自身或其他应用运行方式的软件，苹果一直持谨慎态度。苹果认为， 这类机制可能被滥用，让应用在通过 App Store 审核后改变自身行为 。 Anythi"
+  },
+  {
+   "title": "军事模拟游戏《战争雷霆》将于明年关闭旗下官方论坛，社区整体迁至 Discord",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/834.htm",
+   "published": "2026-12-08T10:53:14+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，知名军事模拟游戏《战争雷霆（War Thunder）》的开发商 Gaijin 宣布，自当地时间 12 月 28 日起，《战争雷霆》官方论坛将切换为只读模式，论坛将于 2027 年（明年）2 月 8 日后彻底关闭，所有帖子、评论和私信等数据都会在论坛正式关闭后一并清除。 事实上，过去五年间，《战争雷霆》论坛曾多次成为舆论焦点，玩家为了争论游戏内载具性能的真实性，先后约 20 次在论坛公开现实坦克、战机等军事装备的机密文件， 尽管开发商多次移除文件并严厉劝阻，但泄密行为屡禁不止，甚至为此在游戏中加入了调侃性的“机密文件”贴纸 。 不过，此次论坛关闭并不是因为相应论坛"
+  },
+  {
+   "title": "网传“美团上线酷跑”？美团官方发文辟谣，造谣者已被公安机关行政处罚",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/824.htm",
+   "published": "2026-12-08T10:12:17+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，针对“美团上线酷跑”传闻，美团官方账号今日发文， 称网传内容全部不实 。该海报系 AI 伪造，更不存在“酷跑”运力线，美团亦无相关上线计划。 美团官方表示，谣言源头已查明。IT之家附案情经过如下： 经过属地警方调查，谣言始发者韩某于 11 月 13 日在某聊天群中发布利用 AI 生成的酷跑假图引起注意，11 月 14 日开始多个短视频账号转发相关内容并持续发酵扩散，引发骑手群体误解，造成社会不良影响。 11 月 24 日，属地公安机关对涉嫌首发嫌疑人韩某进行抓捕。经审讯，韩某承认出于博眼球目的用 AI 生成假图，在群内传播。在发现假图被大量传播后，韩某做了主动澄"
+  },
+  {
+   "title": "国内首家：腾讯 WorkBuddy 宣布接入苹果 Keynote 讲演、Pages 文稿与 Numbers 表格",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/783.htm",
+   "published": "2026-12-08T09:57:37+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，腾讯 WorkBuddy 团队今日发文，宣布接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格三款办公应用，并称是国内首个接入这三款应用的办公智能体。 根据官方介绍，WorkBuddy 在 Mac 上通过苹果提供的 MCP（IT之家注：Model Context Protocol，即模型上下文协议，用于让 AI 模型与外部应用和数据源交互）连接这三款应用，可以读取和编辑已在应用中打开的文件。用户在对话中说明修改内容后，改动会直接显示在原应用窗口中。 连接后，WorkBuddy 可以找到用户已在应用中打开的文件。同时打开多份文件时，用户需要说"
+  },
+  {
+   "title": "研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/780.htm",
+   "published": "2026-12-08T09:54:07+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。 根据 Armel 发布的调查报告，攻击者于 11 月 22 日在不到 40 分钟内创建了 214 个 GitHub 账号。仅仅两天后，这些账号便创建了 215 个虚假软件仓库，并通过人为刷高 Star 数量，让仓库看起来更加可信。 事实上，这些虚假仓库并不包含其宣"
+  },
+  {
+   "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/774.htm",
+   "published": "2026-12-08T09:46:42+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。 他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。 马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元 （IT之家注：现汇率约合 6.68 万亿元人民币） ，也不意味着他的"
+  },
+  {
+   "title": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/767.htm",
+   "published": "2026-12-08T09:37:02+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，亚马逊今日发文称，正在得克萨斯州奥斯汀测试一款能够爬楼梯、跨越台阶的四足轮式配送机器人。 这款机器人可以从亚马逊配送车驶出，将包裹运送至客户家门口。不过，项目目前仍处于早期测试阶段，机器人运行需要工作人员密切监控和操控。 据亚马逊介绍，此次测试规模较小，由其配送服务合作伙伴参与开展。测试期间，亚马逊工作人员担任“安全大使”，负责监控机器人运行情况。 网上此前流传的视频显示，一台蓝色亚马逊机器人从配送车后门驶出，随后穿过住宅车道和草坪，越过树根并爬上台阶，将包裹送到住宅门前。视频中，一名身穿安全背心的工作人员使用手持控制器引导机器人。 亚马逊表示，机器人可以在司机"
+  },
+  {
+   "title": "千寻智能开源具身基础模型 Spirit v1.8：预训练 500 小时性能超上代 5000 小时版本",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/765.htm",
+   "published": "2026-12-08T09:33:37+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，千寻智能今日宣布开源新一代具身基础模型 Spirit v1.8。该模型通过协同优化数据质量、多样性与训练配比，改善 Scaling 学习曲线，让数据增长更有效地转化为机器人操作能力。 千寻智能表示，该模型在 500 小时数据预训练的情况下， 动作预测误差已低于使用 5,000 小时数据训练的 Spirit v1.5 。在真实家庭环境中，每项任务提供 100 条示范并进行统一微调后，单个模型能够完成制作沙拉、清理台面、电脑充电等六类复杂操作。 同时，该模型将 Scaling 曲线本身作为优化目标，从数据质量、多样性与训练配比三个方面协同改进：通过高精度采集、数据对"
+  },
+  {
+   "title": "消息称 AI 内容创作平台 Higgsfield 估值四个月翻两倍，已接近 150 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/759.htm",
+   "published": "2026-12-08T09:27:30+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，彭博社当地时间昨日报道称，AI 内容创作平台 Higgsfield 正接近完成一笔新融资。该企业 最新估值接近 150 亿美元 （IT之家注：现汇率约合 1,001.96 亿元人民币） ， 约为今年八月时的 54 亿美元的三倍 。 Higgsfield 通过八月融资筹集了 4 亿美元，投资方包括高盛、英特尔、NTT DOCOMO、英伟达、三星等知名企业。 消息人士透露，Higgsfield 计划将新融资定义为“B 轮的延长”，这意味着该企业将通过两部分的 B 轮融资 获得 超 15 亿美元 资金 。 IT之家注意到，Higgsfield 首席执行官 Alex M"
+  },
+  {
+   "title": "华为 Mate XTs 非凡大师等机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/038/741.htm",
+   "published": "2026-12-08T09:19:28+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 8 日消息，据华为官方团队“MateP 手机软件维护”披露，Mate XTs 非凡大师、Mate X7 系列、Mate 80 系列、Pura X Max 系列、Pura 90 系列机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等功能。 IT之家附新版本更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏 ，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索"
+  },
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "published": "2026-12-07T23:21:34+00:00",
+   "age_hours": 13.7,
+   "score": 6.5,
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+   "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "published": "2026-12-07T21:52:18+00:00",
+   "age_hours": 15.2,
+   "score": 6.5,
+   "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack."
+  },
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "published": "2026-12-07T21:23:35+00:00",
+   "age_hours": 15.6,
+   "score": 6.5,
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+   "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+   "published": "2026-12-07T18:39:09+00:00",
+   "age_hours": 18.4,
+   "score": 6.5,
+   "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
+  },
+  {
+   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "published": "2026-12-07T18:37:57+00:00",
+   "age_hours": 18.4,
+   "score": 6.5,
+   "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms."
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "published": "2026-12-07T18:28:21+00:00",
+   "age_hours": 18.6,
+   "score": 6.5,
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor"
+  }
+ ]
+}

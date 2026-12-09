@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:05:06 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:04:31 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-09 · 第36期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>汽车行业再遇“芯片寒冬”：有分析称 2027 年新车均价将因此上升 300 美元 | IT之家 <a href="https://www.ithome.com/1/039/332.htm">汽车行业再遇“芯片寒冬”：有分析称 2027 年新车均价将因此上升 300 美元 | IT之家</a></li><li>Oof, tech really got expensive this year | The Verge <a href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes">Oof, tech really got expensive this year | The Verge</a></li><li>欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控” | IT之家 <a href="https://www.ithome.com/1/039/486.htm">欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控” | IT之家</a></li><li>微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦 | IT之家 <a href="https://www.ithome.com/1/039/455.htm">微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦 | IT之家</a></li><li>浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕 | 量子位 <a href="https://www.qbitai.com/2026/12/516163.html">浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕 | 量子位</a></li><li>信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 | 量子位 <a href="https://www.qbitai.com/2026/12/516148.html">信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 | 量子位</a></li><li>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio | 量子位 <a href="https://www.qbitai.com/2026/12/516116.html">昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio | 量子位</a></li><li>小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常 | IT之家 <a href="https://www.ithome.com/1/039/502.htm">小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常 | IT之家</a></li><li>Fusion startup Realta clears a key heat threshold on the road to a power plant | TechCrunch <a href="https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/">Fusion startup Realta clears a key heat threshold on the roa</a></li><li>华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述 | IT之家 <a href="https://www.ithome.com/1/039/493.htm">华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-09</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 07:04:31 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-09.m4a" type="audio/mp4" length="2448435"/>
+    <itunes:duration>275</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-08 · 第35期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 | IT之家 <a href="https://www.ithome.com/1/038/841.htm">字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 | IT</a></li><li>New York Times sues Elon Musk's SpaceX over Grok copyright infringement | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">New York Times sues Elon Musk's SpaceX over Grok copyright i</a></li><li>OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题 | IT之家 <a href="https://www.ithome.com/1/038/863.htm">OpenAI 承认矫枉过正，修复 ChatGPT 不愿主动称呼用户姓名的问题 | IT之家</a></li><li>Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up | TechCrunch <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">Nvidia's secret deal with Beijing regulators helped Chinese </a></li><li>网传"美团上线酷跑"？美团官方发文辟谣，造谣者已被公安机关行政处罚 | IT之家 <a href="https://www.ithome.com/1/038/824.htm">网传"美团上线酷跑"？美团官方发文辟谣，造谣者已被公安机关行政处罚 | IT之家</a></li><li>亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口 | IT之家 <a href="https://www.ithome.com/1/038/767.htm">亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口 | IT之家</a></li><li>Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street | TechCrunch <a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/">Bezos' Blue Origin raises $10B from a who's who of Silicon V</a></li><li>消息称 AI 内容创作平台 Higgsfield 估值四个月翻两倍，已接近 150 亿美元 | IT之家 <a href="https://www.ithome.com/1/038/759.htm">消息称 AI 内容创作平台 Higgsfield 估值四个月翻两倍，已接近 150 亿美元 | IT之家</a></li><li>研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件 | IT之家 <a href="https://www.ithome.com/1/038/780.htm">研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Fri, 20 Nov 2026 07:08:32 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-20.m4a" type="audio/mp4" length="2685919"/>
     <itunes:duration>308</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-19 · 第16期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>A human liver has been kept alive outside the body for a record seven weeks | MIT Technology Review <a href="https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/">A human liver has been kept alive outside the body for a rec</a></li><li>马斯克:目前 SpaceX 每个月约新增 0.5GW 算力,明年底将提速至每月 1GW | IT之家 <a href="https://www.ithome.com/1/029/649.htm">马斯克:目前 SpaceX 每个月约新增 0.5GW 算力,明年底将提速至每月 1GW | IT之家</a></li><li>德国将网络威胁评估上调为"严峻至危急":AI 智能体降低攻击门槛 | IT之家 <a href="https://www.ithome.com/1/029/609.htm">德国将网络威胁评估上调为"严峻至危急":AI 智能体降低攻击门槛 | IT之家</a></li><li>史上最大 IPO 带来新一轮造富神话:Anthropic 上市或催生数千名百万富翁 | IT之家 <a href="https://www.ithome.com/1/029/509.htm">史上最大 IPO 带来新一轮造富神话:Anthropic 上市或催生数千名百万富翁 | IT之家</a></li><li>12 月 10 日上市,三星 AI 眼镜 Intelligent Eyewear 预售数小时便售罄 | IT之家 <a href="https://www.ithome.com/1/029/515.htm">12 月 10 日上市,三星 AI 眼镜 Intelligent Eyewear 预售数小时便售罄 | IT之家</a></li><li>I let Apple's always-listening AI summarize my life for two weeks | The Verge <a href="https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on">I let Apple's always-listening AI summarize my life for two </a></li><li>Canva adds an AI 'off' button | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button">Canva adds an AI 'off' button | The Verge</a></li><li>Gartner 预测:2027 年全球人工智能支出将突破 4 万亿美元 | IT之家 <a href="https://www.ithome.com/1/029/546.htm">Gartner 预测:2027 年全球人工智能支出将突破 4 万亿美元 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-19</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-19</guid>
-    <pubDate>Thu, 19 Nov 2026 07:09:36 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-19.m4a" type="audio/mp4" length="2380364"/>
-    <itunes:duration>272</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

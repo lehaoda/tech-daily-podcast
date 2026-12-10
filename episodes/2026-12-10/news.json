@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-10",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-10T13:01:25.830259+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error timed out>",
+  "量子位: fetch error: RemoteDisconnected: Remote end closed connection without response"
+ ],
+ "candidates": [
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 7.5,
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 7.5,
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "published": "2026-12-10T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 7.0,
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+  },
+  {
+   "title": "Uber launches EV charging features to get more drivers to go electric",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+   "published": "2026-12-10T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 7.0,
+   "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app."
+  },
+  {
+   "title": "The EV transition is coming. What happens to gas stations?",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+   "published": "2026-12-10T11:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 7.0,
+   "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’"
+  },
+  {
+   "title": "游戏延迟最高降低 74%，英伟达 Reflex 2 新技术可“提前展示”下一帧",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/138.htm",
+   "published": "2026-12-10T12:50:50+00:00",
+   "age_hours": 0.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，英伟达官方今日宣布，搭载 Frame Warp 技术的 NVIDIA Reflex 2 今日正式登陆 Embark Studios 旗下的《THE FINALS》游戏。 Frame Warp 与低延迟技术协同工作，GeForce RTX GPU 和 RTX Spark 上的 PC 延迟最高可降低 74% ，进一步提升 GeForce 玩家的多人游戏体验。 2020 年，英伟达发布了 NVIDIA Reflex 低延迟技术套件，将 PC 延迟最高降低 50%，使玩家操作在游戏中生效所需的时间缩短一半。 随着 NVIDIA Reflex 推出，英伟达着手通过直接集"
+  },
+  {
+   "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/134.htm",
+   "published": "2026-12-10T12:39:53+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布 首款 Flash 模型 ，目前已有体验版。这款 Flash 模型将能用国产芯片推理。 Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。 一位了解研发情况的人士透露，实际上，Kimi K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。K3 发布三天后，Kimi 发布公告称用户请求量接近"
+  },
+  {
+   "title": "华为终端校招视频“曝光”鸿蒙智行尊界 SUV 外观，余承东曾透露该车“非常非常高端”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/131.htm",
+   "published": "2026-12-10T12:37:45+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，“华为终端 BG 招聘”官方账号今日发布视频，意外“曝光”鸿蒙智行尊界 SUV 车型的外观。 需要注意的是，视频由 AI 生成，但从画面出现的车型来看，尊界这台车具备明显的 SUV 特征， 因此其原型大概率就是即将发布的尊界 SUV 车型 。 据IT之家此前报道，今年 9 月，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东现身合肥鸿蒙智行门店。门店工作人员随即向余承东询问尊界 SUV 有没有“小惊喜”。 余承东表示， 这台新车“快了”，明年年初可能就要陆续上市，大概在 2、3 月份 。他透露，尊界 SUV 非常非常高端，价格上也非常有诚意，会远"
+  },
+  {
+   "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/115.htm",
+   "published": "2026-12-10T11:52:49+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，建议零售价 2799 元，首发国补价 2379.15 元，以旧换新至高补贴 100 元，限时送 Xiaomi Tag BLE 版。 京东 小米 AI 眼镜 pro 智能眼镜 第一人称 Vlog 相机 4K 全场景录制 精准眼动追踪 AI 翻译 舒适佩戴 长续航 2379.15 元 直达链接 小米 AI 眼镜 Pro 采用全新双尺寸设计（D 型方框、半圆小框），大小框面贴合面部弧度，适合各种脸型；还有经典黑、钢琴黑、透明棕配色可选。 这款产品"
+  },
+  {
+   "title": "苹果发布最后通牒：证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/114.htm",
+   "published": "2026-12-10T11:48:09+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，据科技媒体 Wccftech 今天报道，苹果今日悄然更新政策，要求证书颁发机构（CA）在 95 天内停止使用 ECDSA P-256 密钥，否则相关证书将在 iPhone 和 Mac 上遭到拦截。 据报道，美国国家安全局（NSA）于 12 月 2 日发出警告，称部分前沿超级智能公司已私下披露了新的数学突破，可能威胁现有加密系统安全。 同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和甲骨文九家科技巨头联合签署承诺书，支持加快向后量子密码标准过渡。 尽管 NSA 的技术建议仍允许将 3072 位 RSA 作为临"
+  },
+  {
+   "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/101.htm",
+   "published": "2026-12-10T11:08:13+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。 该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份 SVG 文件中，再通过浏览器渲染和 JavaScript 解码，实现多模态内容生成。 通义千问团队表示，多模态智能面临的核心挑战之一是不同模态之间的语义对齐。语言通过符号承载显式语义，视觉依靠像素记录时空变化，音频则通过波形刻画声学动态。传统视觉和音频生成通常需要将数据映射至隐空间提取语义，但这类表征往往较为隐式，难以直接解释和编辑。 Qwen-SVG 希望"
+  },
+  {
+   "title": "全志科技：已经实现 12nm 产品量产并积极推进 6nm 平台开发",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/094.htm",
+   "published": "2026-12-10T10:42:56+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，珠海全志科技股份有限公司今日发布投资者关系活动记录表，有投资者提问公司在支撑端侧 AI 的产品平台上有什么布局。 全志科技官方回应称，公司正持续推进 12nm、6nm 等工艺平台产品的研发与落地。目前， 公司已经实现 12nm 产品的量产并积极推进 6nm 平台的开发 ，旨在为后续支撑目标客户群体在端侧 AI 产品开发方面的需求。 IT之家查询获悉，全志科技主营业务为系统级超大规模数模混合 SoC 及智能电源管理芯片的研发与设计， 主要产品为智能终端应用处理器芯片和智能电源管理芯片 ，可广泛适用于智能硬件、智能机器人、智能家电、智能物联网、智能汽车电子、平板电"
+  },
+  {
+   "title": "vivo、iQOO 手机终于支持第三方图标包，OriginOS 7 系统 12 月版本开推",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/063.htm",
+   "published": "2026-12-10T10:10:16+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，OriginOS 系统今日开启了 12 月版本推送（不同机型的推送时间不同）。据用户反馈， 新版本支持了第三方图标包的更换 —— 可将从第三方渠道下载的图标资源应用到桌面，打造个性化桌面。 IT之家注意到，OriginOS 7 系统更换图标的方法与其他品牌手机一致，只需安装图标包，设置里的「图标」就会多出一个「已下载」的选项，单击即可更换。 此外，新版本还带来了手电筒无极调节＆上岛、控制中心音乐控件更新、AI 搜索问答新增文件管理、更多动画等新特性。作为参考， 今年 9 月，OriginOS 7 正式发布 ，在 UI 设计、AI 智能、流畅体验等方面迎来升级，"
+  },
+  {
+   "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/057.htm",
+   "published": "2026-12-10T10:08:59+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，CD Projekt RED 首席财务官 Piotr Nielubowicz 近日接受路透社采访时表示，公司计划开发生成式 AI 工具，以提升工作效率。 IT之家了解到，CDPR 目前正在开发多款游戏，包括《巫师》和《赛博朋克》系列新作、内部代号为 Project Hadar 的全新 IP，以及《巫师 1》重制版。不过为了集中精力开发《巫师 4》，公司已在此前暂停《巫师 1》重制项目。 Piotr Nielubowicz 表示，CDPR 的 AI 工具不会用于创作面向消费者的内容。他说道：“玩家看到和体验到的几乎所有内容，包括故事情节、动画和音乐，都是由人类创"
+  },
+  {
+   "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+   "published": "2026-12-10T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvi"
+  },
+  {
+   "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/041.htm",
+   "published": "2026-12-10T10:03:48+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "北京时间 12 月 10 日，据路透社报道，两位知情人士称， DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。 DeepSeek 计划在 2 月 6 日前提交 IPO 申请 ，这一天恰逢中国最大年度假期春节的开始。如果 DeepSeek 能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍。 一位知情人士以及另外两位了解情况的人士称，DeepSeek 在 10 月结束的一轮融资中筹集了逾 1000 亿元人民币，投后估值超过 6000 亿元人民币 (约合 900 亿美元)。DeepSeek 获得了多家国"
+  },
+  {
+   "title": "Sensor Tower：苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/036.htm",
+   "published": "2026-12-10T09:42:28+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，数据分析机构 Sensor Tower 本周发布《数字世界的未来：2027 年预测报告》，对明年 AI、移动 App 和游戏领域的发展作出 7 项预测。 Sensor Tower 指出，仅 2026 年第四季度，移动应用开发者预计将发布超 100 万款应用，接近两年前同期总量的 5 倍。AI 降低了应用程序开发门槛，独立开发者和个人爱好者纷纷将自己的项目发布到应用商店。 如果单看苹果 iOS 领域，App Store 新应用发布数量近十年来的下滑趋势，正在发生逆转。2026 年第三季度，App Store 共有 39 万款新应用和游戏上架。第四季度预计将增至 "
+  },
+  {
+   "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/023.htm",
+   "published": "2026-12-10T09:33:41+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，小米创办人、董事长兼 CEO 雷军今日发布视频，介绍了小米 AI 眼镜 Pro 智能识别功能。 据雷军介绍，小米 AI 眼镜 Pro 可识别翻译菜单， 并提供金融级虹膜支付能力 。根据小米官方说明，这款眼镜搭载先进眼动追踪系统，小巧鼻托内藏有红外灯与微型高速镜头。观看 1 米距离物品，识别误差小于 1.5 度。 支付宝官方今日转发了雷军的视频， 并强调小米 AI 眼镜 Pro 支持支付宝 AI 付功能 。 IT之家注意到，小米 AI 眼镜 Pro 最核心的卖点之一是首发搭载第一人称 Vlog 相机。该产品配备 1/2.75 英寸大底传感器，官方称进光量提升达 "
+  },
+  {
+   "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/012.htm",
+   "published": "2026-12-10T09:28:09+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，大疆农业今日发布三款智能农机装备：旗舰农业无人飞机 T120、智能补给站和 SV 智能灌溉系统， 覆盖空中植保和田间灌溉 。其中，智能补给站与 SV 智能灌溉系统是大疆农业在无人机之外首次发布的两个新品类。 据介绍，T120 在喷洒、播撒、吊运三大作业场景的能力均有提升，算法、算力与安全系统同步升级；智能补给站在满足补给条件时，充电 3 分钟即可支撑满载循环作业；SV 智能灌溉系统支持轮灌预演与一键均压，大田作物在适用工况下可实现一个灌溉季免换电。 T120 这款农业无人机围绕喷洒、播撒、吊运三类任务升级飞行平台与作业系统，喷洒容量 87 公斤、播撒容量 15"
+  },
+  {
+   "title": "华为智能门锁 2 Pro 尊享版开售：AI 3D 人脸识别 3.0 + 掌静脉解锁，到手价 2720 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/009.htm",
+   "published": "2026-12-10T09:23:15+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，华为智能门锁 2 Pro 尊享版今日正式开售， 建议零售价 3199 元 ，当前享 479 元优惠， 到手价 2720 元 。 京东 华为（HUAWEI）智能门锁 2 Pro 尊享版 2720 元 直达链接 据介绍，华为智能门锁 2 Pro 尊享版支持 AI 3D 人脸识别 3.0 ，可实现 0.8 秒刷脸秒开，相比上一代华为智能门锁 Pro 解锁速度提升 50%。它采用 3D ToF 深感摄像头，可捕捉高达 307200 个人脸深度信息点，识别信息量是普通结构光方案的 10 倍，覆盖 1.2-2.0 米身高区间，支持 0-30° 侧脸识别。 该门锁搭载第二代"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10T09:18:08+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": ""
+  },
+  {
+   "title": "小米米家扫旋电动牙刷 Max 开售：首发 899 元，支持扫旋振三效清洁",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/004.htm",
+   "published": "2026-12-10T09:10:13+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 10 日消息，小米米家扫旋电动牙刷 Max 于今日正式开售，定价为 1299 元 ，首发价 899 元。 京东 米家扫旋电动牙刷 Max 专利 * 扫旋一体清洁 AI 智能齿面识别 3 种功效刷头独特分区按需刷牙生日礼物送男女友 899 元 直达链接 作为米家首款扫旋一体电动牙刷，该机集扫、旋、振三效清洁于一体。米家创新扫旋一体转轴重构动力结构，将轴动力一分为二，搭配高精度伺服电机，实现扫、旋、振一体协同输出。 扫通过大幅摆动精细化还原巴氏刷牙法的扫拂动作； 旋实现刷毛包裹式清洁，侧向贴合时也能沿牙龈沟方向旋转清洁； 振则让刷毛深入牙缝清扫附着残渣。 机身内置高灵敏六轴传感"
+  },
+  {
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "published": "2026-12-10T02:00:00+00:00",
+   "age_hours": 11.0,
+   "score": 6.5,
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+  },
+  {
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "published": "2026-12-09T22:26:39+00:00",
+   "age_hours": 14.6,
+   "score": 6.5,
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "published": "2026-12-09T22:19:32+00:00",
+   "age_hours": 14.7,
+   "score": 6.5,
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+  }
+ ]
+}

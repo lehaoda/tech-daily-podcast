@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:05:09 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:03:47 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-11 · 第38期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音 | IT之家 <a href="https://www.ithome.com/1/040/736.htm">SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音 | IT之家</a></li><li>消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan | IT之家 <a href="https://www.ithome.com/1/040/731.htm">消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan | IT之家</a></li><li>AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84% | IT之家 <a href="https://www.ithome.com/1/040/622.htm">AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84% | IT之家</a></li><li>微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 | IT之家 <a href="https://www.ithome.com/1/040/675.htm">微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 | IT之家</a></li><li>高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空 | IT之家 <a href="https://www.ithome.com/1/040/620.htm">高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空 | IT之家</a></li><li>尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露 | IT之家 <a href="https://www.ithome.com/1/040/612.htm">尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露 | IT之家</a></li><li>Google engineer resigns over 'reckless pace of AI development' | TechCrunch <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">Google engineer resigns over 'reckless pace of AI developmen</a></li><li>Elizabeth Warren is sharpening her knives for AI industry | The Verge <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang">Elizabeth Warren is sharpening her knives for AI industry | </a></li><li>After outcry, Chamberlain decides it doesn't own your data | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property">After outcry, Chamberlain decides it doesn't own your data |</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-11</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 07:03:47 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-11.m4a" type="audio/mp4" length="2452525"/>
+    <itunes:duration>278</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-10 · 第37期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>DeepSeek 被曝正寻求 2500 亿美元 IPO 估值:计划春节前递交上市申请,2027 年冲刺科创板 | IT之家 <a href="https://www.ithome.com/1/040/041.htm">DeepSeek 被曝正寻求 2500 亿美元 IPO 估值:计划春节前递交上市申请,2027 年冲刺科创板 | IT之</a></li><li>2799 元小米 AI 眼镜 Pro 发布:1/2.76″大底传感器、支持 4K 全场景录制 | IT之家 <a href="https://www.ithome.com/1/040/115.htm">2799 元小米 AI 眼镜 Pro 发布:1/2.76″大底传感器、支持 4K 全场景录制 | IT之家</a></li><li>雷军晒小米 AI 眼镜 Pro 智能识别能力:提供金融级虹膜支付,支付宝确认支持 AI 付功能 | IT之家 <a href="https://www.ithome.com/1/040/023.htm">雷军晒小米 AI 眼镜 Pro 智能识别能力:提供金融级虹膜支付,支付宝确认支持 AI 付功能 | IT之家</a></li><li>消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型,能用国产芯片推理 | IT之家 <a href="https://www.ithome.com/1/040/134.htm">消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型,能用国产芯片推理 | IT之家</a></li><li>苹果发布最后通牒:证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥 | IT之家 <a href="https://www.ithome.com/1/040/114.htm">苹果发布最后通牒:证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥 | IT之家</a></li><li>通义千问发布 Qwen-SVG:用纯 SVG 代码统一生成图像、视频、文字与音频 | IT之家 <a href="https://www.ithome.com/1/040/101.htm">通义千问发布 Qwen-SVG:用纯 SVG 代码统一生成图像、视频、文字与音频 | IT之家</a></li><li>游戏延迟最高降低 74%,英伟达 Reflex 2 新技术可"提前展示"下一帧 | IT之家 <a href="https://www.ithome.com/1/040/138.htm">游戏延迟最高降低 74%,英伟达 Reflex 2 新技术可"提前展示"下一帧 | IT之家</a></li><li>CDPR 确认 AI 工具可提升开发效率,《赛博朋克 2077》暂时不会有新 DLC | IT之家 <a href="https://www.ithome.com/1/040/057.htm">CDPR 确认 AI 工具可提升开发效率,《赛博朋克 2077》暂时不会有新 DLC | IT之家</a></li><li>Sensor Tower:苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用 | IT之家 <a href="https://www.ithome.com/1/040/036.htm">Sensor Tower:苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sun, 22 Nov 2026 07:13:32 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-22.m4a" type="audio/mp4" length="2673764"/>
     <itunes:duration>310</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-21 · 第18期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>"大空头"迈克尔 · 伯里谈 AI 股暴跌：我早就提醒过你们了 | IT之家 <a href="https://www.ithome.com/1/030/378.htm">"大空头"迈克尔 · 伯里谈 AI 股暴跌：我早就提醒过你们了 | IT之家</a></li><li>曝三星未来三年大部分存储芯片产能已被锁定，有客户希望供货保障至 2031 年 | IT之家 <a href="https://www.ithome.com/1/030/475.htm">曝三星未来三年大部分存储芯片产能已被锁定，有客户希望供货保障至 2031 年 | IT之家</a></li><li>Behind Jensen Huang's exit, questions about a management style reportedly built on fear | TechCrunch <a href="https://techcrunch.com/2026/11/20/behind-jensen-huangs-exit-questions-about-a-management-style-reportedly-built-on-fear/">Behind Jensen Huang's exit, questions about a management sty</a></li><li>California AG subpoenas Nvidia over worries about Huang's ties with China | TechCrunch <a href="https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/">California AG subpoenas Nvidia over worries about Huang's ti</a></li><li>AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too | TechCrunch <a href="https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/">AI claimed a solution to the 167-year-old Riemann hypothesis</a></li><li>The most misunderstood graph in AI just got a major update | MIT Technology Review <a href="https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/">The most misunderstood graph in AI just got a major update |</a></li><li>前英特尔 CEO 基辛格：随着 AI 需要"一万倍的效率飞跃"，渐进式芯片性能提升无法满足 | IT之家 <a href="https://www.ithome.com/1/030/464.htm">前英特尔 CEO 基辛格：随着 AI 需要"一万倍的效率飞跃"，渐进式芯片性能提升无法满足 | IT之家</a></li><li>美参议员痛批苹果、谷歌：放任 AI 脱衣应用"野蛮生长" | IT之家 <a href="https://www.ithome.com/1/030/421.htm">美参议员痛批苹果、谷歌：放任 AI 脱衣应用"野蛮生长" | IT之家</a></li><li>蔚来官宣 NWM 3.0 世界模型，11 月 25 日在 NIO IN 2026 蔚来创新科技日发布 | IT之家 <a href="https://www.ithome.com/1/030/410.htm">蔚来官宣 NWM 3.0 世界模型，11 月 25 日在 NIO IN 2026 蔚来创新科技日发布 | IT之家</a></li><li>谷歌为 Gemini 上线 GIF 动态图片生成功能，由 Omni 1.2 Flash 模型驱动 | IT之家 <a href="https://www.ithome.com/1/030/381.htm">谷歌为 Gemini 上线 GIF 动态图片生成功能，由 Omni 1.2 Flash 模型驱动 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-21</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-21</guid>
-    <pubDate>Sat, 21 Nov 2026 07:07:34 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-21.m4a" type="audio/mp4" length="2635531"/>
-    <itunes:duration>306</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

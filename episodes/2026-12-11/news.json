@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-11",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-11T13:01:25.371174+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "Honoring human rights defenders",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 7.5,
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+  },
+  {
+   "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+   "published": "2026-12-11T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI "
+  },
+  {
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published": "2026-12-11T07:41:20+00:00",
+   "age_hours": 5.3,
+   "score": 7.0,
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "published": "2026-12-10T15:05:52+00:00",
+   "age_hours": 21.9,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "published": "2026-12-11T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr"
+  },
+  {
+   "title": "2026 was a year for the film nerds",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1048359/film-2026",
+   "published": "2026-12-11T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not even aware of yet, could one day completely upend the way you experience movies. B"
+  },
+  {
+   "title": "SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/736.htm",
+   "published": "2026-12-11T11:47:47+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，据《华尔街日报》今日报道，SpaceX 旗下 AI 部门 SpaceXSI 计划在美国密西西比州南黑文市、为 Colossus 数据中心供电的发电厂周围建造高 64 英尺（约 19.5 米，约六层楼） 的隔音墙，以缓解周边居民的噪音投诉。 报道称，南黑文市市长 Darren Musselwhite 表示，这面墙可能是密西西比州德索托县有史以来最大的墙体，预计 2027 年 1 月底前投入使用。 除建墙外，公司还计划削减临时燃气轮机数量：11 月 30 日现场有 45 台，计划先降至 21 台，12 月底降至 12 台。据市长介绍，SpaceXSI 将从田纳西河"
+  },
+  {
+   "title": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/731.htm",
+   "published": "2026-12-11T11:20:31+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0， 而是先推出 Seedance 2.6 ，依旧提升了长视频生成能力，对标 HappyWan 主打的 45 秒单次生成。 IT之家注意到，AI 视频生成模型 HappyWan 支持单次原生生成 最长 45 秒 的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 0.3 元，按 45 秒计算一段成片仅需 13.5 元起。目前，HappyWan 已在官网、千问 AI 平台、千"
+  },
+  {
+   "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/691.htm",
+   "published": "2026-12-11T11:00:40+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315， 质量仅 887.5g ， 厚度仅 14.85mm 。 Epoch Air 14 SE 拥有淡金色 镁合金机身 ，板载 55Whr 电池，支持 22W 性能释放；集成 12GB LPDDR5X-7467 内存，拥有 512GB PCIe Gen3 ×4 存储；无线网卡为支持 Wi-Fi 6 (160MHz) 和 BT 5.2 的瑞昱 RTL8852BE。 比较可惜的是，其搭载的 14\" 1920×1200 60Hz 300"
+  },
+  {
+   "title": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/675.htm",
+   "published": "2026-12-11T10:00:06+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，腾讯微信视觉团队 12 月 9 日发布技术报告、10 日在 GitHub 与 Hugging Face 上线 WeMM-Embedding-Omni ，这是一套可以把文本、图片、视觉文档、音频、视频映射进同一向量空间的嵌入模型，共发布了从 0.9B 到 35B-A3B 共五个尺寸。 按官方说明，模型可以把一段视频连同音轨一起编码来同时处理，也接受文本与媒体交错排列的输入，最终映射到同一个向量空间，转化为可以相互比较多向量。供开发者构建跨模态搜索和内容匹配。 对普通用户来说，这意味着输入文字描述进行搜索后， 系统不仅会检索视频画面来尝试寻找匹配项，还可以根据视频"
+  },
+  {
+   "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/622.htm",
+   "published": "2026-12-11T09:36:51+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，AMD 在其当地时间本月 9 日发布的博客中展示了该企业与开源人工智能引擎 ComfyUI 的合作成果：通过双方以及开源社区的共同努力， Radeon AI PRO R9700 专业显卡在视频、图片、音乐生成上都实现了大幅提速 。 ComfyUI 在今年 9 月发布了 0.37.0 版本，11 月更新的 0.44.2 引入了 ComfyKitchen Attention 注意力后端， 受支持的工作流可受益于 AMD 的 INT8 GEMM 优化 。即使 ComfyUI 使用其默认注意力机制实现，这些优化也能带来显著的性能提升。 视频生成 ：对于 MiniMax"
+  },
+  {
+   "title": "高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/620.htm",
+   "published": "2026-12-11T09:35:17+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，高德地图 12 月 11 日宣布，联合北京天文馆发布 AI 星空地图，覆盖全部 88 个星座及近 3000 颗恒星，提供名称、亮度、距离等信息，并支持 全模态交互 。 高德称，这是 全球首个 全模态实时交互的 AI 星空地图。用户将手机举向天空并转动镜头，即可看到与实景结合的星座名称与连线，星图会随镜头转动实时更新。 在交互上，用户可以用自然语言提问，从“这颗星叫什么”到“中国人古时候怎么叫它”，AI 星空地图会结合当前视野接续回答。据高德介绍，该能力依托北斗定位与空间智能，通过空间计算和时空理解完成星图与实景的对齐。 北京天文馆科普专家、《天文爱好者》杂志社"
+  },
+  {
+   "title": "尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/612.htm",
+   "published": "2026-12-11T09:33:43+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，尼日利亚、埃塞俄比亚、加纳、斐济、斯里兰卡和赞比亚六个国家的边境管理系统曝出严重安全漏洞，导致全球数百万旅客的护照、签证及个人信息面临泄露风险。 受影响人员中包括 OpenAI CEO 萨姆 · 奥尔特曼（Sam Altman）、微软联合创始人比尔 · 盖茨、英国哈里王子、马克龙、莫迪等政商界人士。 据 WIRED 当地时间 12 月 10 日报道，独立网络安全研究员 Eaton Zveare 在调查中发现，上述国家的护照、签证及移民管理系统存在安全缺陷。攻击者无需注册账号或进行身份验证，就可能访问系统后台，获取大量旅客个人信息，部分系统甚至允许未经授权的用户"
+  },
+  {
+   "title": "消息称中国移动成立星地互联事业部，系三大运营商首个",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/589.htm",
+   "published": "2026-12-11T09:29:27+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，据 C114 通信网今日报道，继年初设立算力专项办公室、数智事业部之后，业内人士透露，中国移动近期在集团层面新设“星地互联事业部”，成为 三大运营商中首个 在集团总部专门设立的卫星互联网独立机构。 报道提到，新设立的星地互联事业部，定位是业务管理与统筹部门， 统一规划集团星地融合整体业务 ，相当于在集团总部补上了顶层统筹的一环。 中国移动在星地融合领域此前由多方分头推进：研究院负责技术预研，控股公司国电高科承担商业化运营，各省公司推动行业落地。新设事业部的用意，是把产品体系、行业方案与生态合作节奏收拢到集团层面统筹。 IT之家注意到，中国移动今年 7 月战略入"
+  },
+  {
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "published": "2026-12-11T09:07:13+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company"
+  },
+  {
+   "title": "关海涛回应“荣耀国内手机 W49 单周份额 13.8%”：依旧安卓第一，持续向优秀学习",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/535.htm",
+   "published": "2026-12-11T08:20:47+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 11 日消息，博主 @RD观测今日分享 2026 W49（11.30-12.6）国内手机市场份额，其中荣耀手机达到 13.8%。对此，荣耀全球首席营销官关海涛转发了内容，并写道：“依旧安卓第一，持续向优秀学习”。 IT之家援引 @RD观测 数据如下： 华为 26.4%（含 OSTA 0.1%） 苹果 21.1% 荣耀 13.8% OPPO 12.7%（含一加 2.2%，realme 0.2%） 小米 11.8% vivo 11.3%（含 iQOO 2.7%） 在此之前，关海涛曾在 12 月 4 日发文称，Magic9、WIN2 系列的上市，让荣耀品牌在旗舰争夺最激烈的 10"
+  },
+  {
+   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+   "published": "2026-12-11T06:13:00+00:00",
+   "age_hours": 6.8,
+   "score": 6.5,
+   "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up."
+  },
+  {
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "published": "2026-12-11T00:55:42+00:00",
+   "age_hours": 12.1,
+   "score": 6.5,
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  },
+  {
+   "title": "It shouldn’t be this easy to launch an online smear campaign",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+   "published": "2026-12-10T23:08:36+00:00",
+   "age_hours": 13.9,
+   "score": 6.5,
+   "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this."
+  },
+  {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "published": "2026-12-10T21:14:59+00:00",
+   "age_hours": 15.8,
+   "score": 6.5,
+   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+  },
+  {
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "published": "2026-12-10T21:09:57+00:00",
+   "age_hours": 15.9,
+   "score": 6.5,
+   "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst."
+  },
+  {
+   "title": "Allstate’s website is down again, while agents complain of continued outages",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+   "published": "2026-12-10T19:18:10+00:00",
+   "age_hours": 17.7,
+   "score": 6.5,
+   "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted."
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "published": "2026-12-10T16:39:55+00:00",
+   "age_hours": 20.4,
+   "score": 6.5,
+   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+  },
+  {
+   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+   "published": "2026-12-10T16:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 6.5,
+   "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage."
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "published": "2026-12-10T16:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 6.5,
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+  }
+ ]
+}

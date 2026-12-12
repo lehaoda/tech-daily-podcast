@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-12",
+ "weekday": "星期六",
+ "window_hours": 24,
+ "fetched_at": "2026-12-12T13:00:53.748748+00:00",
+ "failed_feeds": [
+  "量子位: fetch error: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "age_hours": 18.0,
+   "score": 7.5,
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/036.htm",
+   "published": "2026-12-12T12:31:45+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。 作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。 新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器，支持统一管理账号与授权、按需加载 MCP 工具，以及从 Codex 和 Claude Code 导入 MCP 服务器。 在"
+  },
+  {
+   "title": "海康威视：终止分拆控股子公司海康机器人上市",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/035.htm",
+   "published": "2026-12-12T12:26:56+00:00",
+   "age_hours": 0.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。 IT之家注意到， 海康威视筹划海康机器人分拆上市已久 。公告显示，2021 年 12 月， 海康威视董事会同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备工作 。2022 年， 海康威视董事会、股东大会审议通过相关分拆上市议案 。2023 年 3 月， 海康机器人向深交所创业板递交申请材料并获受理 。 公开资料显示"
+  },
+  {
+   "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/033.htm",
+   "published": "2026-12-12T12:15:12+00:00",
+   "age_hours": 0.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，惠普本周新推出了一款 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列处理器平台，最高可选锐龙 AI Max+ PRO 495 处理器，并提供最高 192GB LPDDR5X 统一内存，面向专业 3D 设计、渲染以及本地 AI 模型运行等工作负载。 这款新机预计将于 2027 年 2 月在惠普官网开售，目前官方尚未公布具体售价。 据惠普官方介绍，Z2 Mini G3a 机身尺寸为 8.55 × 16.8 × 20cm，体积约 2.87L，重约 2.3kg 起；内置 300W 电源，最高能效为 92%，支持有源功率因数校"
+  },
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "published": "2026-12-12T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod"
+  },
+  {
+   "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/023.htm",
+   "published": "2026-12-12T11:01:08+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 人同意赴约。 不过，这场实验也暴露出 AI 代聊的问题：有两名女性直接指出其聊天方式像 ChatGPT，还有一次 AI 搞混了两名匹配对象的聊天记录。 Sharma 表示，自己过去每天需要花费两到三个小时浏览交友软件资料、判断是否右滑，而他认为这类重复性工作适合交给 AI 处理。在"
+  },
+  {
+   "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/022.htm",
+   "published": "2026-12-12T10:56:31+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软， 称其正借“AI 安全计划”之名打压开放权重模型 。维洛索直言，微软之所以欢迎这类模型，前提仅仅是它们“永远强不到能与闭源模型竞争”。 IT之家注意到，这场风波的导火索，源于微软近期力推的 AI 安全议程及美国国会正在审议的一项相关法案。该法案要求像 Hugging Face 和微软旗下的 GitHub 等平台，必须对下载特定“开放权重”模型的人员进行登记注册； 而微"
+  },
+  {
+   "title": "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/020.htm",
+   "published": "2026-12-12T10:28:43+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪 CEO 戴维 · 戈克勒（David Goeckeler）在巴克莱银行第 24 届年度全球科技大会上表达了他对于市场走势的看法。 据称，过去两到三个月，消费电子设备市场需求略低于公司预期。受此影响，闪迪下调了对 2027 年消费级 NAND 闪存市场的需求预期，预计相关市场的闪存比特需求将持平或小幅下降。 戈克勒表示，AI 带来的存储需求仍然强劲，公司最大的超大规模云服务商客户仍在寻求增加存储容量。相比之下，消费电子市场表现有所走弱。此前，闪迪曾预计 2027 年消费级 NAND 市场将实现 EB（艾字节）级小幅增长，如今则"
+  },
+  {
+   "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/999.htm",
+   "published": "2026-12-12T10:06:13+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，据上海证券报，12 月 12 日，中国科学院院士、中国科学技术大学常务副校长潘建伟在 2026 量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。 潘建伟提到， 尽早部署向抗量子计算的密码体系迁移，到 2035 年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。 IT之家注意到，当地时间 12 月 5 日， Anthropic 和 OpenAI 共同发布声明 ，两家 AI 公司发现部分现有加密技术底层数学中长期存在的弱点。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 "
+  },
+  {
+   "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/991.htm",
+   "published": "2026-12-12T09:53:33+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。 团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到"
+  },
+  {
+   "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/988.htm",
+   "published": "2026-12-12T09:39:11+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，神牛现已推出糖果闪光灯 Rainbow Candy， 售价 168 元 。 这款产品采用通透糖果配色外壳，有活力粉、元气黄两种颜色可选；机身尺寸为 40.7 × 40.7 × 33mm，净重约 37g；采用单触点设计，适配大多数相机；提供五档功率调节（1/1、1/2、1/4、1/8、1/16）。 这款产品内置锂电池，支持 Type-C 充电，全功率闪光次数可达 500 次；回电时间约 2 秒，充电时间约 1 小时 10 分钟。 IT之家附这款新品主要参数： 京东 神牛糖果闪光灯 Rainbow Candy 168 元 直达链接"
+  },
+  {
+   "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/982.htm",
+   "published": "2026-12-12T09:16:35+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。 该模型是 ACE Music v1 专为本地推理训练 的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。 RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。 支持 Apple 芯片、英伟达、AMD、Vu"
+  },
+  {
+   "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/974.htm",
+   "published": "2026-12-12T08:56:04+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，广汽埃安昨日（11 日）宣布，2027 款 AION i60 激光雷达版上市三个月，累计交付突破 20,684 台。 据IT之家此前报道，9 月 15 日， 广汽埃安旗下 2027 款埃安 i60 上市 ，共推出 6 款车型， 限时焕新价 10.68 万元起 。 520 宁德版车型：指导价 11.48 万元，限时焕新价 10.68 万元 520 宁德 激光版 车型：指导价 12.68 万元，限时焕新价 11.88 万元 700 长续航版车型：指导价 12.98 万元，限时焕新价 12.18 万元 700 激光雷达版 车型：指导价 13.98 万元，限时焕新价 "
+  },
+  {
+   "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/972.htm",
+   "published": "2026-12-12T08:32:33+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，今日，OpenAI 核心产品与平台负责人蒂博・索蒂奥（Thibault Sottiaux）发文称，GPT-6.3 Astra 能够较好地响应用户提出的时间限制。 索蒂奥表示，用户可以通过“我需要在两分钟内拿到答案或“这件事不急，你可以花 20 分钟处理，我更看重最终质量”等指令， 调整模型的响应节奏和输出质量 。 据IT之家 12 月 12 日报道，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，即日起在 ChatGPT 和 Codex 中向 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API"
+  },
+  {
+   "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/966.htm",
+   "published": "2026-12-12T08:14:13+00:00",
+   "age_hours": 4.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，真我 realme 副总裁、全球营销总裁徐起于 12 月 9 日在 X 上公布了 realme 真我全新品牌 Slogan“ Own Your Game ”（掌控你的游戏）。 据徐起介绍，过去一年，realme 团队走访全球多国，开展了超 100 场调研、触达 3,000 多名年轻人（涵盖雅加达、开罗、巴塞罗那、里约热内卢等地），旨在倾听年轻一代对游戏与生活的真实需求。 realme 宣布将提高移动游戏体验的标准，同时持续探索影像与 AI 创新，并加大研发投入，依托 6 个专门的游戏研发中心和超过 1,000 名专注于移动游戏技术的工程师，共同提升游戏体验。 "
+  },
+  {
+   "title": "OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/962.htm",
+   "published": "2026-12-12T07:49:43+00:00",
+   "age_hours": 5.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，国家企业信用信息公示系统显示，OpenAI 在华落地的首家实体公司“奥链（上海）供应链管理有限公司”（下称“奥链”）于 2026 年 10 月 12 日成立，由美国 OAI International, Inc.控股，认缴资本为 50 万元，其法定代表人、财务负责人兼董事为 Stephen Anthony Bonovich，即 OpenAI 税务与贸易事务副总裁。 据路透社报道，一位 OpenAI 发言人表示，子公司“奥链”的设立是 为支持供应链运营 。 该发言人表示， OpenAI 需要从中国供应商处采购部分专用零部件 ，这与苹果、谷歌、Meta 和亚马逊等"
+  },
+  {
+   "title": "微软称 Visual Studio 不会消失，仍是最完善的集成开发环境",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/960.htm",
+   "published": "2026-12-12T07:41:52+00:00",
+   "age_hours": 5.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称微软工程师回应“集成开发环境（IDE）式微”， 称 Visual Studio 不会消失。 在今年 11 月的播客节目中，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示，在 Claude Code 问世后的六个月内， IDE 已“逐渐式微” 。不过他同时强调，这未必是永久性转变，IDE 也可能迎来“重生”。 在 Ignite 2026 活动中，微软 Windows Developer Platform 团队表示，正在 WinApp CLI 及其 VS Code"
+  },
+  {
+   "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/956.htm",
+   "published": "2026-12-12T07:30:00+00:00",
+   "age_hours": 5.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，科技媒体 Windows Latest 昨日（12 月 11 日）发布博文，报道称当地时间 12 月 7~8 日在美国旧金山举办的 Fortune Brainstorm AI 大会上，微软 Copilot 执行副总裁雅各布 · 安德烈欧（Jacob Andreou）表示： “Copilot 不需要成为 10 亿用户规模的消费产品”。 IT之家附上相关视频如下： 在本次活动中，安德烈欧表示不会把 Copilot 打造成为拥有十亿用户规模的消费级产品， 也不希望用户拿它来订外卖、叫网约车，或是查看社交平台上谁取消了关注。 安德烈欧指出 Copilot 面向消费者的"
+  },
+  {
+   "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/951.htm",
+   "published": "2026-12-12T07:09:56+00:00",
+   "age_hours": 5.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 12 日消息，Anthropic 研究院于 12 月 10 日发布报告，称 219 种推演情景全部表明 AI 能力正在加速提升， 最快 2028 年底前后超越顶尖人类专家。 该研究报告使用 AECI（Anthropic Epoch Capabilities Index）内部指数衡量 AI 的整体能力水平。历史数据显示，每增加约 5 点，AI 能以 50% 成功率完成的软件任务时长大约翻一番。 报告指出 2025 年 10 月之前，该指数每年约上升 15 点。此后，每年上升速度增至约 32 点，增幅超过一倍。目前该指数约为 186，两年前约为 133。 结果显示，所有推演的 "
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "published": "2026-12-11T20:57:05+00:00",
+   "age_hours": 16.1,
+   "score": 6.5,
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+  },
+  {
+   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "published": "2026-12-11T18:35:40+00:00",
+   "age_hours": 18.4,
+   "score": 6.5,
+   "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders."
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "published": "2026-12-11T16:10:27+00:00",
+   "age_hours": 20.8,
+   "score": 6.5,
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "published": "2026-12-11T16:05:06+00:00",
+   "age_hours": 20.9,
+   "score": 6.5,
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+  },
+  {
+   "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+   "published": "2026-12-11T13:10:00+00:00",
+   "age_hours": 23.8,
+   "score": 6.5,
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people "
+  },
+  {
+   "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/040/929.htm",
+   "published": "2026-12-12T06:40:32+00:00",
+   "age_hours": 6.3,
+   "score": 6.0,
+   "summary": "IT之家 12 月 12 日现场消息，在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atlas 950 SuperPOD LORA 的训练微调验证， 基于昇腾打通了训练、推理与系统优化的完整链路 。 Kimi K3.1 Pro 是 K3.1 系列的首个模型， 拥有 2.8 万亿参数 ，原生支持视觉理解，具备百万 token 上下文窗口。模型在 K3 基础上进一步扩大后训练规模，在代码开发、3D 创作、金融研究"
+  }
+ ]
+}

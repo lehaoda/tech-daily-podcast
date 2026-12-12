@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:03:47 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:04:21 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-12 · 第39期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Introducing GPT‑6.3 Astra | OpenAI Blog <a href="https://openai.com/index/introducing-gpt-6-3-astra">Introducing GPT‑6.3 Astra | OpenAI Blog</a></li><li>OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答 | IT之家 <a href="https://www.ithome.com/1/040/972.htm">OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答 | IT之家</a></li><li>219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家 | IT之家 <a href="https://www.ithome.com/1/040/951.htm">219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家 | IT之家</a></li><li>工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破 | IT之家 <a href="https://www.ithome.com/1/041/023.htm">工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破 | IT之家</a></li><li>潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系 | IT之家 <a href="https://www.ithome.com/1/040/999.htm">潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系 | IT之家</a></li><li>Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型 | IT之家 <a href="https://www.ithome.com/1/041/022.htm">Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型 | IT之家</a></li><li>OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营 | IT之家 <a href="https://www.ithome.com/1/040/962.htm">OpenAI 回应在华首家子公司“奥链”设立：为支持供应链运营 | IT之家</a></li><li>月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配 | IT之家 <a href="https://www.ithome.com/1/040/929.htm">月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配 | IT之家</a></li><li>Anthropic co-founder Tom Brown is giving kids a piece of the AI boom | TechCrunch <a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">Anthropic co-founder Tom Brown is giving kids a piece of the</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-12</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 07:04:21 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-12.m4a" type="audio/mp4" length="2645237"/>
+    <itunes:duration>299</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-11 · 第38期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音 | IT之家 <a href="https://www.ithome.com/1/040/736.htm">SpaceXSI 拟建约六层楼高隔音墙，缓解密西西比州数据中心电厂噪音 | IT之家</a></li><li>消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan | IT之家 <a href="https://www.ithome.com/1/040/731.htm">消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan | IT之家</a></li><li>AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84% | IT之家 <a href="https://www.ithome.com/1/040/622.htm">AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84% | IT之家</a></li><li>微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 | IT之家 <a href="https://www.ithome.com/1/040/675.htm">微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 | IT之家</a></li><li>高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空 | IT之家 <a href="https://www.ithome.com/1/040/620.htm">高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空 | IT之家</a></li><li>尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露 | IT之家 <a href="https://www.ithome.com/1/040/612.htm">尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露 | IT之家</a></li><li>Google engineer resigns over 'reckless pace of AI development' | TechCrunch <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/">Google engineer resigns over 'reckless pace of AI developmen</a></li><li>Elizabeth Warren is sharpening her knives for AI industry | The Verge <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang">Elizabeth Warren is sharpening her knives for AI industry | </a></li><li>After outcry, Chamberlain decides it doesn't own your data | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property">After outcry, Chamberlain decides it doesn't own your data |</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Mon, 23 Nov 2026 07:13:20 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-23.m4a" type="audio/mp4" length="2203834"/>
     <itunes:duration>254</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-22 · 第19期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>菲尔兹奖得主梅纳德谈"AI 攻克黎曼猜想"：相信证明正确，但成果被人理解、才可能得到认可 | IT之家 <a href="https://www.ithome.com/1/030/677.htm">菲尔兹奖得主梅纳德谈"AI 攻克黎曼猜想"：相信证明正确，但成果被人理解、才可能得到认可 | IT之家</a></li><li>A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿 | 量子位 <a href="https://www.qbitai.com/2026/11/511870.html">A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿 | 量子位</a></li><li>马斯克预警：AI 行业明年可能面临严重资金短缺，或需要数千亿美元额外投入 | IT之家 <a href="https://www.ithome.com/1/030/628.htm">马斯克预警：AI 行业明年可能面临严重资金短缺，或需要数千亿美元额外投入 | IT之家</a></li><li>郭明錤：谷歌削减 2027 年博通设计的 TPU 8i 系列出货量约 100 万颗 | IT之家 <a href="https://www.ithome.com/1/030/698.htm">郭明錤：谷歌削减 2027 年博通设计的 TPU 8i 系列出货量约 100 万颗 | IT之家</a></li><li>Can Anthropic afford to put safety first? | The Verge <a href="https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure">Can Anthropic afford to put safety first? | The Verge</a></li><li>闲鱼：2026 年第二季度日活增加 23%、订单增加 29%，AI 成核心增长动力 | IT之家 <a href="https://www.ithome.com/1/030/692.htm">闲鱼：2026 年第二季度日活增加 23%、订单增加 29%，AI 成核心增长动力 | IT之家</a></li><li>B站就"AI 大肥鱼"智能体账号泛滥发布调查问卷，征集治理意见 | IT之家 <a href="https://www.ithome.com/1/030/702.htm">B站就"AI 大肥鱼"智能体账号泛滥发布调查问卷，征集治理意见 | IT之家</a></li><li>日本零售业接连爆发数据泄露事件，塔唱片约 1020 万账户信息遭窃 | IT之家 <a href="https://www.ithome.com/1/030/704.htm">日本零售业接连爆发数据泄露事件，塔唱片约 1020 万账户信息遭窃 | IT之家</a></li><li>The UN fails to agree on rules regulating 'killer robots' | The Verge <a href="https://www.theverge.com/tech/1039554/un-regulations-killer-robots">The UN fails to agree on rules regulating 'killer robots' | </a></li><li>Chess.com's next move is a new hub for classic games, from mahjong to sudoku | The Verge <a href="https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai">Chess.com's next move is a new hub for classic games, from m</a></li><li>开发者将微型 Transformer 模型塞进软盘，让 486 老电脑也能用上 AI | IT之家 <a href="https://www.ithome.com/1/030/699.htm">开发者将微型 Transformer 模型塞进软盘，让 486 老电脑也能用上 AI | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-22</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-22</guid>
-    <pubDate>Sun, 22 Nov 2026 07:13:32 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-22.m4a" type="audio/mp4" length="2673764"/>
-    <itunes:duration>310</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

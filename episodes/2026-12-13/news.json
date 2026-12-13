@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-13",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-12-13T13:00:55.019380+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+   "published": "2026-12-13T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbe"
+  },
+  {
+   "title": "长城坦克 800 谍照曝光，或搭载 4.0T V8 发动机",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/236.htm",
+   "published": "2026-12-13T12:17:59+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，据汽车之家今天报道，长城“新款”坦克 800 的谍照近期曝光，该车外观并未进行大幅调整，内饰换装全新的家族式设计风格，同时结合此前消息，其动力或搭载坦克最新的 4.0T V8 发动机。 据介绍，新车外观依旧采用概念车的设计风格，大灯为外方内圆的设计，搭配矩形格栅展现豪华气场，尾部采用略有角度的尾窗以及竖向尾灯设计。 同时，该车内饰将更换坦克家族最新设计风格，大尺寸悬浮式格栅、物理按键、怀挡设计等均有配备，预计搭载 Coffee AIOS 4 新一代 AI 座舱系统。车辆后排看上去有着比较充裕的空间和丰富的音响扬声器，结合此前消息，该车有望推出 5/6/7 座版"
+  },
+  {
+   "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/190.htm",
+   "published": "2026-12-13T08:51:38+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。 据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉理解、空间推理和长程任务规划等方面不断突破，这一时刻似乎正在临近。 叶杨笙表示， 不必等待具身智能的“ChatGPT 时"
+  },
+  {
+   "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/185.htm",
+   "published": "2026-12-13T08:10:57+00:00",
+   "age_hours": 4.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售， 售价 699 元 。 倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小米澎湃有线秒充；搭载直流离心高速涡扇，实现 140W 满载输出 72 小时不降速，风扇开启 10 分钟可让温度直降 12℃。 倍思飓风 8 号自带 4 根 USB-C 伸缩线，采用 3 根 80cm 短线 + 1 根 120cm 长线的组合设计，另有 1C+1A 双接口，总共支持 6 口同时满载充电。 这款产品搭载 BaseusView 2.0 TFT 智能体感交互屏，可实时显示各口输出功率、分流状态与充电温度"
+  },
+  {
+   "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/182.htm",
+   "published": "2026-12-13T07:56:52+00:00",
+   "age_hours": 5.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，据 Businesskorea 报道，12 月 11 日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了 AI 泡沫担忧，预测 AI 与存储半导体需求均将保持强劲。 崔泰源认为，AI 智能体和人形机器人的兴起正从根本上使 IT 需求与人口数量脱钩，预示着存储需求爆发式增长时代的到来。 他同时承认，如何从巨额 AI 基础设施投资中 实现盈利仍是单独挑战 ，具体情况因行业和时机而异；但他强调，存储需求将保持强劲。崔泰源指出，过去 AI 需求由超大规模云服务商和消费者推动，而如今物理 AI、AI 智能体和人形机"
+  },
+  {
+   "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/175.htm",
+   "published": "2026-12-13T07:31:42+00:00",
+   "age_hours": 5.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元 （IT之家注：现汇率约合 15.08 亿元人民币） ，以获取该公司的股权。 据业内人士透露，三星电子近期正通过其美国法人，与 Rebellions 商讨投资事宜，目前市场讨论的投资金额约为 3,000 亿韩元 （现汇率约合 15.08 亿元人民币） 。据悉，此次投资可能将 Rebellions 的估值推到 5 万亿韩元 （现汇率约合 251.3 亿元人民币） ，但具体投资方式、金额等交易条件尚未最终确定。 Rebellions 成立"
+  },
+  {
+   "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/172.htm",
+   "published": "2026-12-13T07:25:42+00:00",
+   "age_hours": 5.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，2026 昇腾开源软件大会昨日（12 日）召开。软通动力联合华为发布 首个基于 MindAgent 的智能体一体机 —— 软通动力智能体一体机。 ▲ 华为边缘计算和一体机开发部长张俊怡（右）、软通动力副总裁于涛（左） IT之家注：MindAgent 是 华为推出的企业级 Agent 使能套件 ，基于 JiuwenAgentOS 构建 。 华为称 MindAgent 把通用能力提前做好，企业和伙伴无需耗费大量时间精力投入重复建设， 只需围绕真实业务流程做定制、对接和验证，就能快速赋能业务，实现 AI 提效落地 。 软通动力宣称，该一体机并非仅仅是一台“装了大模型"
+  },
+  {
+   "title": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/169.htm",
+   "published": "2026-12-13T07:17:33+00:00",
+   "age_hours": 5.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，12 月 12 日，2026 昇腾开源软件大会在北京中关村国际创新中心举办。本届大会以“AI 新时代共建新生态”为主题，汇集头部模型厂商、行业客户及主流开源社区参与者，围绕昇腾开源软件的技术实践与落地成果展开深度交流。大会当天上午主论坛结束后，华为昇腾相关发言人接受了多家媒体的采访，IT之家也参与了本次采访，现在不妨将采访过程中谈到的一些重点话题给大家做一个报道。 在采访的开始，有媒体问及当前头部大模型厂商在昇腾平台的应用进展，以及后续核心业务迁移的趋势。华为昇腾发言人表示，昇腾与 DeepSeek 的合作已经覆盖训练加速算子、通信算子到推理部署的全链路，双方"
+  },
+  {
+   "title": "全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/167.htm",
+   "published": "2026-12-13T07:12:52+00:00",
+   "age_hours": 5.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，日本全日空航空公司（All Nippon Airways Co.）当地时间周日表示，在检测到有人试图非法入侵其电脑系统后，公司已暂停包括在线预订在内的会员服务，但航班运营未受影响。 IT之家注意到，该公司呼吁 ANA 里程俱乐部（ANA Mileage Club）的会员在进行预订或使用其他服务时，不要使用会员信息登录。 全日空表示，乘客可以通过输入姓名和预订号码来使用在线值机服务。 据该航空公司称，会员网站的故障始于当地时间周六上午，导致已登录的用户无法进行预订或使用在线值机服务。 公司表示，目前没有迹象表明此次疑似网络攻击导致了数据泄露。"
+  },
+  {
+   "title": "20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/165.htm",
+   "published": "2026-12-13T07:06:11+00:00",
+   "age_hours": 5.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 13 日消息，昨日， OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 猎豹移动董事长兼 CEO 傅盛昨日在个人微信公众号发文，分享了自己上手 OpenAI 最新发布的 GPT-6.3 的体验。他透露，自己让刚发布的 GPT-6.3 做一个网页版的《王者荣耀》， 它只用了 5 分钟 ，而上个月自己让 Fable 5.2 忙活了整整一晚上，还前前后后还追着改了好几轮。 据傅盛介绍，使用 GPT-6.3 做出来的网页版《王者荣耀》五个英雄能选，5V5 人机对战，小地图、摇"
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "published": "2026-12-12T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 6.5,
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published": "2026-12-12T17:27:55+00:00",
+   "age_hours": 19.6,
+   "score": 6.5,
+   "summary": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  {
+   "title": "多项脑机接口诊疗首台（套）设备在天津发布，涉及意识障碍、重症脑损伤等领域",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/163.htm",
+   "published": "2026-12-13T06:54:43+00:00",
+   "age_hours": 6.1,
+   "score": 6.0,
+   "summary": "IT之家 12 月 13 日消息，12 月 12 日，全国首届神经重症脑机接口大会召开。本次大会由天津大学、教育部神经重症医药基础研究创新中心、先进医用材料与医疗器械全国重点实验室、脑机接口技术全国重点实验室共同主办。 作为本次大会的重要成果， 大会正式发布多款基于脑机接口技术的多项神经重症相关科研成果 ，为意识障碍、重症脑损伤、卒中后功能障碍等神经重症患者带来福音。 IT之家汇总如下： 在 多模态检测 方面： “神工-神海”脑积水快速诊断辅助系统 自动计算六大脑脊液（CSF）循环动力学参数，在 30 分钟内即可为分流手术疗效评估提供量化依据； “神工-神光”多参数重症监护仪 集成三项无创脑功"
+  },
+  {
+   "title": "消息称三星会长李在镕长女李元珠已入职谷歌，担任数据科学家",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/159.htm",
+   "published": "2026-12-13T06:34:01+00:00",
+   "age_hours": 6.4,
+   "score": 6.0,
+   "summary": "IT之家 12 月 13 日消息，据《Korea JoongAng Daily》报道，业界消息人士当地时间周六透露，三星电子执行会长李在镕的长女李元珠（Lee Won-ju）已入职谷歌，担任数据科学家。该职位主要负责分析海量数据，从中提取可用于商业决策或产品开发的洞察与信息。 据消息人士称，李元珠（英文名 Madison Lee）本周早些时候已在位于美国加利福尼亚州山景城的这家美国科技巨头总部开始工作。 李元珠在芝加哥全球西蒙斯中心实习期间的介绍 据IT之家了解，李元珠出生于 2004 年，曾就读于韩国首尔龙山国际学校以及美国知名私立学校乔特罗斯玛丽霍尔中学（Choate Rosemary H"
+  },
+  {
+   "title": "《控制：共振》免费试玩版上线 Steam，可体验训练竞技场及游戏独立剧情任务“天坑”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/152.htm",
+   "published": "2026-12-13T05:37:12+00:00",
+   "age_hours": 7.4,
+   "score": 6.0,
+   "summary": "IT之家 12 月 13 日消息，Remedy Entertainment 现已在 Steam 平台推出《控制：共振》免费试玩版，玩家可以体验这款动作角色扮演游戏的开篇内容，并在完成首个主线任务后，解锁特别设置的训练竞技场，以及颇受玩家好评的独立剧情任务“天坑”。 据介绍，试玩版提供两种难度选项，玩家可以选择便于专注体验剧情的“故事模式”，降低战斗难度，也可以选择提供标准战斗挑战的“普通模式”。完成首个主线任务“醒来”后，还能解锁两项额外内容。 其中，训练竞技场位于疏散区内，玩家可以在专用场地尝试不同装备搭配、挑战各类敌人，并体验游戏中的超自然能力。独立剧情任务“天坑”则融合了剧情叙事、激烈的"
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "published": "2026-12-12T19:13:02+00:00",
+   "age_hours": 17.8,
+   "score": 6.0,
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei"
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published": "2026-12-12T17:24:57+00:00",
+   "age_hours": 19.6,
+   "score": 6.0,
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl"
+  },
+  {
+   "title": "Boys Noize on his tech obsessions and investing in yourself",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+   "published": "2026-12-12T16:00:00+00:00",
+   "age_hours": 21.0,
+   "score": 6.0,
+   "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want"
+  },
+  {
+   "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/225.htm",
+   "published": "2026-12-13T10:27:40+00:00",
+   "age_hours": 2.6,
+   "score": 5.5,
+   "summary": "IT之家 12 月 13 日消息，据睿见 Economy 消息，第二十四届《中国企业家》影响力企业家年会于 12 月 11 日-13 日在北京举行，金山办公 CEO 章庆元出席并演讲。 IT之家从原报道获悉，章庆元表示，AI 其实已经发展了很多年，很多用户和企业也都开始在内部投入、使用 AI 产品。但他发现一个问题：员工个人用 AI 用得很开心，企业用下来，感觉却跟每个员工的个体体验不一样。 这名 CEO 认为，这种问题本质上是因为员工个体和企业的关注点不一样，员工可能关心的是少加班，而企业首先关心的是 AI 能不能帮它提效、增收、降本，还关心可控、可运营、安全等，以及是不是对业务真的有帮助。"
+  },
+  {
+   "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/194.htm",
+   "published": "2026-12-13T09:03:59+00:00",
+   "age_hours": 3.9,
+   "score": 5.5,
+   "summary": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。 IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼真的面部表情，减少机器人的恐怖谷效应。该产品仅通过软件控制，就能根据不同情境细致地调整面部表情，无需增加额外硬件组件。 ▲ 图源：LG Display 同时，该产品集成眼球追踪技术，使机器人的视线和面部表情能根据用户观看角度自然调整。即使用"
+  },
+  {
+   "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/191.htm",
+   "published": "2026-12-13T08:52:37+00:00",
+   "age_hours": 4.1,
+   "score": 5.5,
+   "summary": "IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储 1500 万张高清照片或 2 万部电影。搭载 RK3576 八核心 SoC，拥有 6TOPS NPU，配备 2.5G 网络接口。 同时，该产品提供本地 AI 相册管理、多媒体服务等功能。搭载全新 TOS 7 操作系统，桌面更加直观，满足用户个性化需求。拥有全场景 AI 自动化能力、跨终端无缝协同等功能。支持 TRAID 磁盘阵列、多重安全防御。 此外，该产"
+  },
+  {
+   "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/188.htm",
+   "published": "2026-12-13T08:34:13+00:00",
+   "age_hours": 4.4,
+   "score": 5.5,
+   "summary": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。 鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型 ，即日起，M Plan 订阅套餐除了自有模型， 也正式支持自部署的 DeepSeek Flash 模型 ，用户可在 MiniMax Code 及任何 Agent 工具中直接使用。 同时，我们会持续聚焦 M 系列模型训练迭代，追求智能上限的同时，也致力于为开发者提供最佳效率的综合体验。 据介绍，"
+  },
+  {
+   "title": "Ledger tells Taproot users to move funds",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "published": "2026-12-12T17:20:14+00:00",
+   "age_hours": 19.7,
+   "score": 5.0,
+   "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the who"
+  },
+  {
+   "title": "曝大众汽车拟借中国技术重振美国业务，评估北美生产中国研发的电动车型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/241.htm",
+   "published": "2026-12-13T12:49:40+00:00",
+   "age_hours": 0.2,
+   "score": 4.5,
+   "summary": "IT之家 12 月 13 日消息，据汽车媒体 WardsAuto 前天报道，大众汽车正在评估，其在中国研发的大尺寸电动车型是否适合在北美生产、销售，其中包含增程式动力系统车型。 IT之家从原报道获悉，在取消田纳西州工厂的 ID.4 生产计划后，大众汽车正重新评估美国电动汽车市场，并考虑如何将在中国研发的电子系统应用于西方市场。对大众而言，这种转变引人注目。过去 40 年，这家德国汽车制造商一直在中国引进外国技术， 如今却寻求“反向引进” 。 数据显示，大众汽车集团在华交付量从 2019 年的 423 万辆降至 2025 年的 269 万辆，降幅超过 36%。为应对中国本土车企的竞争，大众汽车大"
+  },
+  {
+   "title": "联想来酷 Lecoo Watch SE 智能手表开售，首发 299 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/239.htm",
+   "published": "2026-12-13T12:23:21+00:00",
+   "age_hours": 0.6,
+   "score": 4.5,
+   "summary": "IT之家 12 月 13 日消息，联想来酷 Lecoo Watch SE 智能手表现已开售，首发价 299 元，该产品于 12 月 7 日发布。 这款新品搭载 1.43 英寸 AMOLED 圆形屏幕，分辨率 466×466；采用锌合金真空镀面表壳与 2.5D 熊猫玻璃覆盖，提供风暴灰、香槟金两种配色可选； 支持支付宝、微信离线支付 。 该手表支持 心率、血氧、睡眠监测 ，内置 50 种运动模式；支持 3ATM 专业防水，约可承受 30 米静态水压；内置 350mAh 电池，官方标称续航 5.5-8 天，采用 2PIN 磁吸充电方式，约 1.5 小时可充满。 IT之家附产品参数如下： 京东 来酷"
+  }
+ ]
+}

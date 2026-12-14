@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-14",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-12-14T13:00:59.203661+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: RemoteDisconnected: Remote end closed connection without response"
+ ],
+ "candidates": [
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "published": "2026-12-14T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st"
+  },
+  {
+   "title": "2026年度AI十大趋势发布｜量子位智库",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/516918.html",
+   "published": "2026-12-13T14:40:54+00:00",
+   "age_hours": 22.3,
+   "score": 7.0,
+   "summary": "如何组织智能成为关键命题"
+  },
+  {
+   "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/516805.html",
+   "published": "2026-12-13T14:35:32+00:00",
+   "age_hours": 22.4,
+   "score": 7.0,
+   "summary": "量子计算将以“双指数规律”增长"
+  },
+  {
+   "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/766.htm",
+   "published": "2026-12-14T12:08:09+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细， 支持最高 4K 的几何分辨率和 8K 的纹理分辨率 ，同时 Seed3D 3.0 针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。 据介绍，本次升级主要体现在三个方面： 几何生成更精细，结构还原更完整 ：Seed3D 3.0 最高支持 4K 级几何分辨率，并提供五档几何生成精度供选择，兼顾快速预览与精细制作需求。模型支持输入 1–6 张多视角参考图，通过补充侧面、背面等视角信息，能更完整、准确地还原物体"
+  },
+  {
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "published": "2026-12-14T12:00:59+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+  },
+  {
+   "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/764.htm",
+   "published": "2026-12-14T11:49:22+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，DeepSeek 宣布 V4.1 Flash 1214 现已发布。 DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型， API 调用方式与价格保持不变 。 DeepSeek Flash 官方价格 百万 tokens 输入 （缓存命中） 空闲时段 0.02 元 高峰时段 0.04 元 百万 tokens 输入 （缓存未命中） 空闲时段 1 元 高峰时段 2 元 百万 tokens 输出 空闲时段 4 元 高峰"
+  },
+  {
+   "title": "FIA 解禁 GPU，F1 自 2028 年起允许将非 CPU 算力用于数字空气动力学开发",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/761.htm",
+   "published": "2026-12-14T11:28:36+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，国际汽车联合会 (FIA) 世界汽车运动理事会 (WMSC) 本月 10 日在中国上海举行的会员代表大会期间通过了系列决议，对多项赛车运动的规则进行了调整。 IT之家注意到，这一系列调整中包括 从 2028 年起允许世界一级方程式锦标赛 (F1) 参赛车队将 GPU 用于数字空气动力学 (DAD) 开发 。此前 F1 车队仅能将 CPU 用于计算流体力学 (CFD) 工作负载。 CPU 一度是 CFD 领域的霸主。但随着芯片的发展和演化，GPU 凭借其并行性可成倍加速 CFD 计算。即使对于 F1 赛车模拟这种要求高精度的场合，现代 HPC GPU 也有着良好"
+  },
+  {
+   "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/751.htm",
+   "published": "2026-12-14T11:19:30+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。 据介绍，该功能由德国电信企业 ElevenLabs 与 OpenAI 合作打造，用户可在通话中说出 Hey Magenta，激活该功能。功能启用后，电话另一头的人将收到通知，并有权拒绝使用。 同时，该功能支持阿拉伯语、捷克语、克罗地亚语、丹麦语、英语、芬兰语、法语、德语、希腊语、意大利语、挪威语、波兰语、俄语、西班牙语、瑞典语、土耳其语和乌克兰语共 17 种语言。通话结束后系统将通过推送通知发送聊天摘要，用户随后可在 MeinMagenta"
+  },
+  {
+   "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/750.htm",
+   "published": "2026-12-14T11:14:29+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。 Hy ASR 3.0 已经上线元宝、腾讯云（TokenHub / 腾讯云语音识别 / 腾讯实时音视频 TRTC / 腾讯云 WAND 等产品）、WorkBuddy、ima、腾讯音乐、腾讯客服等平台。 Hy ASR 3.0 支持 9 大汉语方言大区（含 8 个官话次片区）的方言识别 ，包括官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等汉语方言，其中官话包含西南官话、东北官话、胶辽官话、中原官话、冀鲁官话、江淮官话、北京"
+  },
+  {
+   "title": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/745.htm",
+   "published": "2026-12-14T10:47:19+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。 据介绍，深算四号支持多层次的算力需求， 拓展了显存容量与显存带宽 ，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。依托海光 Hygon System Link（HSL）总线协议等互联技术，深算四号支持与海光 CPU 一致性互联，配合海光第二代 Scale-u"
+  },
+  {
+   "title": "荣耀 Magic 9 Lite 手机海外通过多项认证，有望近期发布",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/743.htm",
+   "published": "2026-12-14T10:41:36+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，据科技媒体 XpertPick 今天报道，荣耀近期面向全球市场推出 Magic 9 Lite+ 手机，该机是国行版 X80 Pro Max 的小幅改款版本。目前看来， 荣耀还在筹备一款 Magic 9 Lite 手机 ，有望近期发布。 IT之家从原报道获悉，一款型号为 ODN-NX1M 的荣耀新机已通过 GCF（全球认证论坛）与德国莱茵 TÜV 认证。GCF 数据库信息显示， 该机将被命名为 Magic 9 Lite ，而 TÜV 认证信息则显示该机将支持 44W 快充。 作为参考，荣耀 Magic 9 Lite+ 采用 6.8 英寸 1.5K 分辨率 OLE"
+  },
+  {
+   "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+   "published": "2026-12-14T10:36:50+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically"
+  },
+  {
+   "title": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/684.htm",
+   "published": "2026-12-14T10:19:33+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息， 戴盟机器人今日宣布完成数亿元战略轮融资 。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。 IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。 结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资， 累计金额达 10 亿元 。"
+  },
+  {
+   "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/679.htm",
+   "published": "2026-12-14T10:04:59+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元， 涨幅达到 50% 。 Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美元和 7500 美元对应的都是 128GB 配置。 像 HyperAccel 这样的企业体量较小，在与上游供应商的谈判中处于较不利位置，更难以应对存储器“超级周期"
+  },
+  {
+   "title": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/672.htm",
+   "published": "2026-12-14T09:47:45+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，受内存价格高企、存储厂商产能优先倾斜 AI 与服务器应用影响，越来越多智能手机厂商开始采用翻新回收 DRAM 以控制物料成本、缓解供应风险。 Counterpoint Research 估算， 2026 年搭载回收内存的智能手机出货量约为 2000 万部，2027 年将增长至 5000 万部以上 ；在 2027 年全球智能手机整体出货量预计进一步下滑 6% 的背景下，这类设备的全球出货占比将从 2026 年的 1.9% 提升至 4.9%。 部分手机厂商早在 2026 年上半年就已开始导入回收内存芯片，2026 年第四季度，更多厂商要么在产品中采用回收内存，要么"
+  },
+  {
+   "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/665.htm",
+   "published": "2026-12-14T09:44:03+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。 据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型， 实现语音、口型、面部表情、眼神及头部动作的协调 ，呈现自然、细腻的情感表达。 这款产品采用高紧凑型驱动架构，将头围控制在 56 厘米内，并在头颈部共集成 30 个主动自由度。针对高自由度头部的运动控制需求，团队自主研发底层控制系统。通过软硬件协同， 单块驱动板最多可实现对 36 个微型伺服电机的统一调度 ，动作"
+  },
+  {
+   "title": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/645.htm",
+   "published": "2026-12-14T09:27:12+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，据谷歌 Gemini API 的文档与发布日志，2027 年 1 月 12 日起， Gemini 4 全系模型的缓存写入按所在服务档位基础输入价的 1.25 倍计费 ，覆盖 Neon、Carbon、Hydrogen 与 Argon 这四档模型。 缓存读取价格将维持不变，仍然可以享受基础输入价的 0.05 倍折扣。 Gemini 此前使用的隐式上下文缓存会复用重复发送的内容，例如系统指令、工具调用、文档和对话历史等。一旦后续请求命中缓存，用户就无需按照普通输入价格为这部分内容付费，只要用更低费率就能在不丢失上下文的基础上继续对话。目前 Gemini API 的自"
+  },
+  {
+   "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/643.htm",
+   "published": "2026-12-14T09:25:45+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2026) 上发布芯片新品。 从配图展示的芯片设计来看， 新品不太可能是 CPU ， 更应该是海光深度计算处理器 (DCU) 产品 。 ▲ 特写 相关阅读： 《 曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品 》"
+  },
+  {
+   "title": "长安汽车：全资子公司天枢科技拟公开挂牌增资扩股，增资金额不超过 80 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/639.htm",
+   "published": "2026-12-14T09:09:39+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，长安汽车今日公告，全资子公司天枢科技拟以公开挂牌方式增资扩股， 增资金额不超过 80 亿元 。 其中控股股东辰致集团、间接控股股东中国长安汽车拟分别增资 3 亿元、26 亿元；公司放弃优先认缴权。评估值 62.03 亿元，增值率 80.89%。交易尚需股东会批准。 IT之家注意到，今年 11 月，重庆长安科技有限责任公司发生工商变更，企业名称变更为天枢科技（重庆）有限责任公司。该公司成立于 2022 年 12 月，经营范围包括人工智能应用软件开发、智能车载设备制造、汽车零部件研发、汽车零部件及配件制造等。 据悉，在长安汽车的架构中，天枢科技是其智能化投入的落地"
+  },
+  {
+   "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/635.htm",
+   "published": "2026-12-14T08:54:54+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。 为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。 IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。 此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。 三星电子今年 5 月在全球首次向客户供应了将"
+  },
+  {
+   "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/634.htm",
+   "published": "2026-12-14T08:51:10+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。 据IT之家了解，《GTA6》会在玩家完成第二章“失乐园”的所有主线任务、前往罪恶城时，自动解锁“奶 *、屁股、毒资”成就。在默认设置下，XBOX 会自动将成就解锁记录发布至公开活动动态。 随后有部分恶意用户发现，只要举报这条活动动态就可以触发 XBOX 的 AI 审核，让被举报的玩家封号。随后开始有人专门搜索公开活动动态的玩家并一一点举报， 由于 AI 审核工具无法区分玩家主动发布的粗口言论与成就记录 ， 导致账号全部被误封 。 一名受影响的玩家透"
+  },
+  {
+   "title": "华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/599.htm",
+   "published": "2026-12-14T08:08:04+00:00",
+   "age_hours": 4.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，中国信通院今日发文，智能终端匿名标识符是移动互联网生态的重要基础，在数字经济发展中发挥了不可或缺的支撑作用， 有效应用于广告投放与效果监测、用户个性化内容推荐、安全风险防控、应用分析统计等场景 ，在兼顾产业商业需求、落实用户隐私保护方面发挥了积极作用。 为进一步强化智能终端匿名标识符数据安全管理，引导相关主体切实履行安全保护责任，在工业和信息化部网络安全管理局的指导下，中国信通院组织制定了《 智能终端匿名标识符数据安全管理自律公约 》（以下简称《公约》），得到相关单位的积极响应。 2026 年 12 月 2 日，《公约》发布仪式在 2026（第二届）“人工智能"
+  },
+  {
+   "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/580.htm",
+   "published": "2026-12-14T08:03:55+00:00",
+   "age_hours": 5.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，Arena（ arena.ai ）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。 本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4 日发布的 MiniMax M4 前端开发榜首秀 1733 分、直接杀入第 13 名，成为本期国产模型中最亮眼的新面孔。 IT之家注 ：本榜单基于 Arena（ a"
+  },
+  {
+   "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/573.htm",
+   "published": "2026-12-14T07:55:40+00:00",
+   "age_hours": 5.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，阿里云今日发布公告，大模型服务平台百炼将于北京时间 2026 年 12 月 18 日 00:00:00 起（以实际变更时间为准）对 DeepSeek 系列模型的闲忙时计费时段进行调整，扩大空闲时段（闲时）优惠覆盖范围， 使其对齐原厂策略 。 本次变更涉及以下模型： deepseek-v4.1-flash-1017 deepseek-v4.1-flash deepseek-v4-pro-0813 deepseek-v4-flash-0731 官方表示，本次仅扩充闲时覆盖时段， 上述 DeepSeek 模型的忙时、闲时单价均保持不变 。本次调整同时覆盖 API 按"
+  },
+  {
+   "title": "某厂子系 2nm 性能旗舰外围配置曝光，预计为小米 REDMI K100 系列",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/041/571.htm",
+   "published": "2026-12-14T07:52:42+00:00",
+   "age_hours": 5.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 14 日消息，博主 @数码闲聊站 今日曝光某厂子系 2nm 性能旗舰，预计归属小米 REDMI K100 系列。 据其爆料，该机除了搭载顶级屏，还配备双 1115 系对称式双扬声器 + 相对大尺寸马达，带来硬件级新联调， 疑似提供 AI 键 ，支持 3D 超声波指纹、IP68/IP69 防尘防水、USB 3.2 接口等等。该博主还在评论区进一步透露，该机搭载顶级 2K 超高刷四等边显示屏。 结合该博主此前的爆料习惯，该机预计为小米 REDMI 旗下，具体命名暂时未知，评论区有网友推测为 REDMI K100 系列。 12 月 3 日，该博主已经曝光某子系旗舰新机部分规格，称"
+  }
+ ]
+}

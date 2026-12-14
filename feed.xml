@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:03:49 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:04:52 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-14 · 第41期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封 | IT之家 <a href="https://www.ithome.com/1/041/634.htm">微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封 | IT之家</a></li><li>消息称三星电子将于明年 3 月全球首次量产 HBM4E | IT之家 <a href="https://www.ithome.com/1/041/635.htm">消息称三星电子将于明年 3 月全球首次量产 HBM4E | IT之家</a></li><li>内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50% | IT之家 <a href="https://www.ithome.com/1/041/679.htm">内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50% | IT之家</a></li><li>CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60% | IT之家 <a href="https://www.ithome.com/1/041/672.htm">CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60% |</a></li><li>字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率 | IT之家 <a href="https://www.ithome.com/1/041/766.htm">字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率 | IT之家</a></li><li>DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力 | IT之家 <a href="https://www.ithome.com/1/041/764.htm">DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力 | IT之家</a></li><li>Doctors are getting paid $500 an hour to create AI clones of themselves | MIT Technology Review <a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/">Doctors are getting paid $500 an hour to create AI clones of</a></li><li>德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月 | IT之家 <a href="https://www.ithome.com/1/041/751.htm">德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月 | IT之家</a></li><li>腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别 | IT之家 <a href="https://www.ithome.com/1/041/750.htm">腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别 | IT之家</a></li><li>华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐 | IT之家 <a href="https://www.ithome.com/1/041/599.htm">华为、小米、OPPO、vivo、荣耀、字节、腾讯、百度、淘天、快手等签署自律公约，用户可关闭个性化推荐 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-14</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 07:04:52 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-14.m4a" type="audio/mp4" length="2490649"/>
+    <itunes:duration>281</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-13 · 第40期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用 | IT之家 <a href="https://www.ithome.com/1/041/165.htm">20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用 | IT之</a></li><li>OpenAI reportedly sees major revenue slowdown | TechCrunch <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">OpenAI reportedly sees major revenue slowdown | TechCrunch</a></li><li>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to</a></li><li>全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响 | IT之家 <a href="https://www.ithome.com/1/041/167.htm">全日空遭疑似网络攻击后暂停网上会员服务，航班运营未受影响 | IT之家</a></li><li>三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面 | IT之家 <a href="https://www.ithome.com/1/041/175.htm">三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面 | IT</a></li><li>SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲 | IT之家 <a href="https://www.ithome.com/1/041/182.htm">SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲 | IT之家</a></li><li>多项脑机接口诊疗首台（套）设备在天津发布，涉及意识障碍、重症脑损伤等领域 | IT之家 <a href="https://www.ithome.com/1/041/163.htm">多项脑机接口诊疗首台（套）设备在天津发布，涉及意识障碍、重症脑损伤等领域 | IT之家</a></li><li>金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大 | IT之家 <a href="https://www.ithome.com/1/041/225.htm">金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大 | IT之家</a></li><li>曝大众汽车拟借中国技术重振美国业务，评估北美生产中国研发的电动车型 | IT之家 <a href="https://www.ithome.com/1/041/241.htm">曝大众汽车拟借中国技术重振美国业务，评估北美生产中国研发的电动车型 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Wed, 25 Nov 2026 07:11:08 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-25.m4a" type="audio/mp4" length="2348886"/>
     <itunes:duration>271</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-24 · 第21期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>黄仁勋重掌英伟达，亚洲供应链、AI 创企信心大振 | IT之家 <a href="https://www.ithome.com/1/031/820.htm">黄仁勋重掌英伟达，亚洲供应链、AI 创企信心大振 | IT之家</a></li><li>'Outrageous,' 'reckless,' 'wow': Here's what politicians are saying about Jensen Huang's return to Nvidia | TechCrunch <a href="https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/">'Outrageous,' 'reckless,' 'wow': Here's what politicians are</a></li><li>Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist | TechCrunch <a href="https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/">Megaspeed, the company at the center of the Jensen Huang sca</a></li><li>消息称 OpenAI 与 Anthropic 员工警告：内部 AI 模型能力过于强大，无法安全发布 | IT之家 <a href="https://www.ithome.com/1/031/811.htm">消息称 OpenAI 与 Anthropic 员工警告：内部 AI 模型能力过于强大，无法安全发布 | IT之家</a></li><li>暴涨之后迅速反转，Anthropic 盘前跌破 83 美元 IPO 发行价 | IT之家 <a href="https://www.ithome.com/1/031/823.htm">暴涨之后迅速反转，Anthropic 盘前跌破 83 美元 IPO 发行价 | IT之家</a></li><li>Amazon says hackers' AI agents found and exploited 0-day with little human input | Ars Technica <a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/">Amazon says hackers' AI agents found and exploited 0-day wit</a></li><li>我国牵头推动全球首个生成式 AI 治理国际标准提案 | IT之家 <a href="https://www.ithome.com/1/031/838.htm">我国牵头推动全球首个生成式 AI 治理国际标准提案 | IT之家</a></li><li>Data centers are getting their own natural gas power plants | MIT Technology Review <a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/">Data centers are getting their own natural gas power plants </a></li><li>谷歌 Chrome 浏览器关闭后仍占用内存，元凶竟是 Gemini 相关功能 | IT之家 <a href="https://www.ithome.com/1/031/863.htm">谷歌 Chrome 浏览器关闭后仍占用内存，元凶竟是 Gemini 相关功能 | IT之家</a></li><li>腾讯发布混元翻译模型 HyMT3：翻译结果更准确、更完整、更遵循用户指令 | IT之家 <a href="https://www.ithome.com/1/031/681.htm">腾讯发布混元翻译模型 HyMT3：翻译结果更准确、更完整、更遵循用户指令 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-24</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-24</guid>
-    <pubDate>Tue, 24 Nov 2026 07:10:40 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-24.m4a" type="audio/mp4" length="2386147"/>
-    <itunes:duration>275</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

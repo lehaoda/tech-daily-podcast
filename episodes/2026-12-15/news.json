@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-15",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-15T13:01:26.344316+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "Is insurance the answer?",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "published": "2026-12-14T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 7.5,
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+  },
+  {
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "published": "2026-12-15T12:41:58+00:00",
+   "age_hours": 0.3,
+   "score": 7.0,
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+  },
+  {
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "published": "2026-12-15T08:24:23+00:00",
+   "age_hours": 4.6,
+   "score": 7.0,
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders"
+  },
+  {
+   "title": "索尼 PS5 游戏机获推 26.08-14.42.00 版本更新，对系统进行安全性修正",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/453.htm",
+   "published": "2026-12-15T12:35:39+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，索尼现已为 PS5 游戏机推送 26.08-14.42.00 版本更新，补丁大小约 1.267GB，距离上一次（12 月 3 日）推送的 14.40.00 版本不到半个月。 根据索尼 PlayStation 官网公布的更新说明显示，本次更新 依旧是对系统软件进行了部分安全修复 ，没有提及新增功能或其他调整。本次更新暂不影响 PSN 账号联网状态，玩家可以先畅玩游戏，后续待机休眠时进行后台系统更新。 如今 AI 氛围编程火热，大量开发者开始利用各种模型试图破解 PS5，导致索尼近期频繁更新系统。从 11 月初至今，索尼已先后推出 26.07-14.22.00、2"
+  },
+  {
+   "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+   "published": "2026-12-15T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new Toast is similar to A"
+  },
+  {
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "published": "2026-12-15T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Th"
+  },
+  {
+   "title": "消息称赛力斯赛豆科技 AIVA 首款车型 ME7 将于 12 月 21 日开启盲订，未采用华为乾崑辅助驾驶方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/445.htm",
+   "published": "2026-12-15T11:45:47+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，据汽车之家报道，赛力斯赛豆科技 AIVA 首款车型 ME7 将于 12 月 21 日开启盲订。 在智能化方面，AIVA 将与火山引擎联合定义、联合设计车载 AI 体验。火山引擎向 AIVA 输出豆包大模型、智能座舱相关技术，支撑车载智能交互开发，汽车可以与人对话，能扫码支付，用影像记录生活，车辆能为露营提供电力，理解用户需求。 辅助驾驶方案不采用华为乾崑，合作方为元戎启行 。 公开信息显示，AIVA ME7 是赛豆品牌旗下纯电动多用途乘用车，IT之家参考工信部第 412 批《道路机动车辆生产企业及产品公告》申报图，其中显示相应车型提供推单电机以及双电机两个版本"
+  },
+  {
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "published": "2026-12-15T11:30:59+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software"
+  },
+  {
+   "title": "软银在日本市场推出 5G SA 网络专属活动标识，手机状态栏运营商信息可直接显示场馆名称",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/437.htm",
+   "published": "2026-12-15T11:21:10+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，据日媒 K-Tai 报道，日本运营商软银宣布推出一项新功能，当用户在活动现场等场所连接其 5G SA 网络时，手机状态栏将显示活动专属的网络标识，其中包含活动名称或场馆名称等信息。 据报道，该项目由软银与活动主办方合作推出， 是日本移动通信运营商首次尝试此类服务 ，首个应用场景为音乐活动“Spotify On Stage Tokyo 2026 -10th Anniversary Special-”，该活动将于 12 月 19 日至 20 日在东京花园剧场举行。 软银表示，目前支持 5G SA 网络的苹果 iPhone 和 iPad 已可以看到相应运营商信息更新"
+  },
+  {
+   "title": "郭明錤预测 OpenAI 首款消费级 AI 硬件 2027 年 Q2 量产，全年出货 600~700 万台",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/393.htm",
+   "published": "2026-12-15T10:54:57+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，天风国际证券分析师郭明錤今日透露，OpenAI 首款消费级 AI 硬件设备的量产时间预计将推迟至 2027 年第二季度，此前预期为 2027 年第一季度。 郭明錤预计，该设备 2027 年出货量将达到 600 万至 700 万台，目标是在正式发售一年后累计出货量达到 1000 万台。 郭明錤认为，这款 AI 硬件设备可能成为 OpenAI 在首次公开募股（IPO）叙事中区别于 Anthropic 和 SpaceX 的关键差异化因素。他认为，消费级 AI 硬件有望成为 OpenAI 展示自身业务布局和竞争优势的重要组成部分。 此前，郭明錤曾多次披露 OpenAI"
+  },
+  {
+   "title": "Gartner 预测：2027 年全球智能机器人收入将达 540 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/392.htm",
+   "published": "2026-12-15T10:54:33+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，商业和技术研究机构 Gartner 近日预计，2027 年全球企业级智能机器人软件、硬件及服务总营收将达到 540 亿美元 （IT之家注：现汇率约合 3,618.92 亿元人民币） ， 较 2026 年的 420 亿美元 （现汇率约合 2,814.71 亿元人民币） 增长 28.6% 。 Gartner 首席分析师 Ethan Cai 表示，过去三年，单一功能机器人的市场份额不断被多功能机器人蚕食。人形机器人、四足机器人和协作机器人等预计将在不久后的将来，重塑几乎所有行业的运营方式。 该机构预测，单功能机器人到 2028 年仍将占据最大市场份额。2029 年，"
+  },
+  {
+   "title": "地平线余凯：已确认星空芯片 S6P 在美国 BIS 新规之下不受影响，可正常生产和发货",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/390.htm",
+   "published": "2026-12-15T10:48:21+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，地平线创始人 CEO 余凯今日发文，称已确认星空芯片 S6P 在美国 BIS 新规之下不受影响，可正常生产和发货。 IT之家附余凯全文如下： 经与上游供应链及相关合规方的严谨的合规沟通与验证， 我们于 12 日 11 日已确认地平线星空芯片 S6P 在 11.19 美国 BIS 新规之下不受影响 ，可以正常生产和发货。据我们了解， 目前这可能是中国第三方独立智驾芯片公司几乎唯一正式确认 ，可以正常供货的数百 T 级算力级别且已装车量产的城区 NoA 车规智能芯片 。在 FSD v14/v15 进入中国市场的当口，地平线期待凭借我们大算力芯片的正常供货，HSD "
+  },
+  {
+   "title": "GPT-6.3 Astra 被网友直呼“恐怖如斯”，可通过分析声音或动作轨迹判断用户写的字",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/380.htm",
+   "published": "2026-12-15T10:16:20+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，本月 12 日， OpenAI 最强 AI 模型 —— GPT-6.3 Astra 发布 ，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 随着使用者逐渐增多，模型更多玩法被探索了出来。其中一项能力 —— 看写字的动作猜字（没有拍到纸上所写的内容），让网友直呼“恐怖如斯”。具体来看，GPT-6.3 Astra 可以通过分析声音或动作轨迹，判断出用户所写的字。 博主 @螺蛳粉哥 随后分享了自己的测试过程，并提醒：“以后你取款时记得遮挡严实了！” 据IT之家今日早些时候报道，由首席执行官蒂姆 · 斯威尼（Tim Sweene"
+  },
+  {
+   "title": "HTC AI 吊坠现身美国 FCC 数据库，外观曝光",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/375.htm",
+   "published": "2026-12-15T10:11:19+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，HTC 一款名为 Wearable AI Device 004 的 AI 设备近日现身美国 FCC 数据库，外观照片、说明书等细节悉数曝光。 照片显示，这款 AI 吊坠采用圆形塑料外壳，外观让人联想到智能防丢追踪器。设备正面还配备了一块屏幕，位于 HTC Logo 上方。该机提供橙色、黄色、红色和白色等配色， 具备 400mAh 电池 。 IT之家注意到，该设备通过充电盒进行充电，仅支持蓝牙连接手机。 支持特性包括离线翻译、同声传译、音视频翻译以及疑似声音克隆的功能 ，其中大部分需要连接手机使用。 此外，该款 AI 吊坠的配套应用程序名为“ZNP”，目前仅允许"
+  },
+  {
+   "title": "商汤发布 SenseNova 6.9 Flash：主打三维空间构建与代码生成视频，目标 2027 年国产芯片承载八成推理",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/374.htm",
+   "published": "2026-12-15T10:10:57+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，商汤科技昨日发布了商汤日日新 SenseNova 6.9 Flash。官方将其定位为以理解与生成统一架构重塑三维与动态视觉创作的 Flash 级模型，主打在较小体量下提供接近旗舰模型的生产力表现。 在视觉创作上，新版本打通了从空间结构、动态演进理解到可交互内容生成的链路。与 Blender 协同完成复杂 3D 创作时，模型可根据创意描述构建三维场景，处理建筑结构、空间关系、物体运动与视角变化。 动态影像方面，模型支持通过代码生成视频（Code2Video）。相较于静态场景生成，这一链路需要同时处理物体运动、镜头变化、场景衔接与叙事节奏，官方以动画短片《鹈鹕和小"
+  },
+  {
+   "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/286.htm",
+   "published": "2026-12-15T09:33:15+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，OpenAI 和 DeepSeek 两大 AI 公司均在 12 月 14 日发文，对 AI 模型的 RSI（Recursive Self-Improvement，递归式自我改进）进行了表态。 OpenAI 于 12 月 14 日发文《Preserving human understanding in the age of superintelligence（在超级智能时代保持人类的理解力）》， 表示打算在人类指导下维持模型的 RSI 。 OpenAI 表示，完全的 RSI 是一个闭环开发循环，在该循环中，AI 系统设计、训练和使用连续多代模型，而无需人类对研究"
+  },
+  {
+   "title": "联想旗下 Moto Vision Buds Pro 耳机曝光：自带摄像头，预计 CES 2027 亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/276.htm",
+   "published": "2026-12-15T09:29:13+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，消息源 Evan Blass 现已曝光了联想旗下摩托罗拉 Vision Buds Pro 耳机更多信息，该产品在耳机柄处配备了摄像头用于 AI 识别，有望于 2027 年 1 月 6 日举办的 CES 2027 中亮相。 这款耳机采用了 Moto Buds Loop 的环绕式耳挂设计，在耳机柄上增加了摄像头，使其具备一定的视觉感知能力，预计其能够与摩托罗拉 Qira AI 助手深度结合，用户能够通过耳机拍摄周围环境，让 AI 识别眼前的物体、回答有关周边事物的问题，甚至实现类似 Meta 智能眼镜的视觉交互体验。 事实上，为耳机配备摄像头并非摩托罗拉首次涉足的"
+  },
+  {
+   "title": "阿里发布实时视频生成世界模型快乐生蚝 HappyOyster 1.5，从指令输入到画面响应快至 1 秒",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/270.htm",
+   "published": "2026-12-15T09:24:07+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，阿里巴巴 ATH 今日宣布推出新一代实时视频生成世界模型 HappyOyster 1.5（“快乐生蚝 1.5”）。 阿里云官方将其定位为“全球首个主动式实时交互的开放式世界模型”，1.5 版本的核心升级集中在三处：长程画质与动态表现的提升、实时文本指令控制的加入，以及 3D 增强型时空记忆的引入。 画质方面，官方称 1.5 版本针对长程持续生成中出现的画面闪烁与纹理漂移做了优化，支持的分辨率提升至 720p，持续生成时长在 3 分钟以上，写实场景的光影、材质与运动表现更自然，风格化视频也能更稳定地延续首帧画风。 IT之家注：世界模型是一类以多模态输入生成可交互"
+  },
+  {
+   "title": "百度萝卜快跑无人驾驶出行服务在迪拜市场增时扩区，运营范围达 200 平方公里",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/215.htm",
+   "published": "2026-12-15T08:59:32+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，据新浪科技报道，近日，百度旗下无人驾驶出行服务平台萝卜快跑在迪拜增时扩区，服务版图已从朱美拉、乌姆苏奎姆沿海区域及阿尔库兹等地拓展至朱美拉湖塔（JLT）、迪拜山庄（Dubai Hills）和阿尔巴沙（Al Barsha）三大核心片区，运营时间延长至 7：00—23：00。 据报道，扩区后，萝卜快跑在迪拜的运营范围达到 200 平方公里，是目前迪拜覆盖面积最大、服务时间最长、车队规模最大的出行服务平台。 目前，当地居民和游客可通过 Apollo Go 平台直接呼叫无人驾驶服务 。 如今，萝卜快跑已在迪拜串联起商务办公区、中高端居住区与大型商圈，覆盖早晚高峰及夜间"
+  },
+  {
+   "title": "3499 元：小米推出米家冰箱巨能装 Pro 513L 法式，双系统设计",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/214.htm",
+   "published": "2026-12-15T08:58:58+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，小米近日推出米家冰箱巨能装 Pro 513L 法式，新品已在有品平台上架， 售价 3499 元 。（商品页： https://www.xiaomiyoupin.com/detail ?gid=186059&spmref= YouPin_A.share.share_pop_copy.4.56202320 ） 据介绍，这款冰箱采用双系统设计，带有 2 个蒸发器、2 个风机，可减少食材串味现象，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。 同时，该冰箱的冷冻层配备双层直开大抽屉，上层最宽可达 65cm 宽，可轻松存储战斧牛排、大羊腿等食材。机身薄至 "
+  },
+  {
+   "title": "不到 1 年 5599 → 3048 元：荣耀 Magic 8 Pro Air 手机直降，重 155g 厚 6.1mm",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/212.htm",
+   "published": "2026-12-15T08:51:04+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "荣耀 Magic8 Pro Air 手机开售于 1 月 23 日，该机搭载联发科天玑 9500 处理器，配备旗舰级 3 摄。 支持 80W 荣耀超级快充 + 50W 荣耀无线超级快充 + 无线反向充电，IP68 + IP69 防尘抗水，支持双卡双通（四卡双待），配双扬声器。 16GB+512GB 版上市价 5599 元，今日京东 PLUS 仅需 3048 元即可入手： 共 3 步 点击下方卡片加购物车 1 件： 京东 荣耀 Magic 8 Pro Air 16+512G 加购物车 1 件 直达链接 打开 微信小程序“京东” → 点击右下角“ 我的 ” → 点击中部“ 领好券 ” 进入页面后 →"
+  },
+  {
+   "title": "苹果 CEO 特努斯：很高兴今天把 Apple 智能首批核心功能带给中国用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/211.htm",
+   "published": "2026-12-15T08:45:41+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新，苹果面向中国 iPhone、iPad 和 Mac 用户带来首批 Apple 智能体验。 随后，苹果 CEO 约翰 · 特努斯在微博发文：“很高兴今天把 Apple 智能首批核心功能带给中国用户！Excited to bring our initial set of Apple Intelligence features to China today!” 目前，Apple 智能在国行机型上的首批核"
+  },
+  {
+   "title": "国区 Apple 智能随 iOS / iPadOS 27.3 推送上线，OPPO 刘作虎发文欢迎苹果智能落地",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/209.htm",
+   "published": "2026-12-15T08:42:49+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 更新（内部版本号：24C69），本次更新距离上次发布正式版间隔 35 天。此次更新提到， 在中国境内推出了由 Apple 智能提供支持的初代核心功能 。 OPPO 首席产品官、一加创始人刘作虎今日就国区 Apple 智能上线发文： 欢迎苹果智能落地 ，期待与朋友们一起探索 AI 与终端的更多可能。 据IT之家今日早些时候报道，Apple 智能深度整合于用户日常使用的各种 App 与体验中，可辅助用户书写、表达自我，并处理各项事务。 首批功能涵盖实时翻译、写作工具、视觉智能、"
+  },
+  {
+   "title": "腾讯混元 Hy3D 3.6 flash 模型上线：20 秒即可生成几何模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/208.htm",
+   "published": "2026-12-15T08:40:24+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，腾讯混元今日上线面向快速创作的 3D 生成模型 Hy3D 3.6 flash。新模型 20 秒即可生成几何模型，纹理生成仅需 60 秒。与 Hy3D 3.6 相比，flash 的生成耗时不到原来的三分之一。以单图或多图生成几何模型为例， 调用成本可节省 60% 。 IT之家了解到，腾讯混元 3D 团队为提升生成效率，通过步数蒸馏减少了模型推理所需的步数，并结合参数压缩、稀疏注意力和量化加速等技术，进一步缩短推理时间、降低计算成本。在大幅提速、降低成本的同时，flash 在整体造型和纹理细节上的表现依然与 Hy3D 3.6 相当。 同时，Hy3D 3.6 fla"
+  },
+  {
+   "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/206.htm",
+   "published": "2026-12-15T08:34:51+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 15 日消息，浙江大学计算机科学与技术学院一年级博士生孙俊涵于 12 月 13 日晚在 X 平台发帖， 宣称他已经彻底解决了 JEPA （IT之家注：联合嵌入预测架构），并表示“一个新的时代 —— 多模态时代 —— 正在到来”。 消息发布后迅速引发了行业热议， 孙俊涵表示会将相关研究成果开源 ，但截至IT之家发文，孙俊涵还没有公布后续消息。 消息公布后， AI 研究者、图灵奖得主杨立昆（Yann LeCun） 现身评论区，发了一个围观的表情。 值得一提的是， JEPA（联合嵌入预测架构）正是杨立昆提出的 AI 架构 ，其核心思想是在抽象的表征空间中预测未来或缺失的信息，而非"
+  }
+ ]
+}

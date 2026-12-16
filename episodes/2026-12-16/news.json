@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-16",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-16T13:01:33.837937+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00+00:00",
+   "age_hours": 13.0,
+   "score": 7.5,
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+  },
+  {
+   "title": "The judgement bubble",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 7.5,
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+  },
+  {
+   "title": "Introducing AI @ Work",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+   "published": "2026-12-16T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha"
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published": "2026-12-15T18:00:53+00:00",
+   "age_hours": 19.0,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "source": "Hugging Face Blog",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published": "2026-12-15T15:13:08+00:00",
+   "age_hours": 21.8,
+   "score": 7.0,
+   "summary": ""
+  },
+  {
+   "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+   "published": "2026-12-16T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's smart speaker may be […]"
+  },
+  {
+   "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "published": "2026-12-16T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's d"
+  },
+  {
+   "title": "JetBrains 宣布转向 AI 智能体开发模式，推出全新开发环境 Focus 及 IDE CLI 计划",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/131.htm",
+   "published": "2026-12-16T12:27:32+00:00",
+   "age_hours": 0.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，JetBrains 于当地时间 12 月 15 日发布博客，宣布将重新定义传统集成开发环境（IDE），逐步转向以 AI 编程智能体为核心的软件开发模式，并推出全新开发环境 JetBrains Focus。 JetBrains 表示，未来 IDE 不再只是集成代码编辑器、编译器和调试器的桌面软件，而是将开发者、AI 智能体和代码智能能力整合在一起，让开发者能够在不同环境中管理和审查智能体的工作。 JetBrains 指出，随着 AI 承担越来越多过去由 IDE 完成的开发任务，开发者正在减少直接使用 IDE 的时间，更多时候是向 AI 智能体分配任务，再检查和修"
+  },
+  {
+   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/130.htm",
+   "published": "2026-12-16T12:22:40+00:00",
+   "age_hours": 0.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，华为昇腾官方今日宣布，清程极智联合昇腾发布基于昇腾 950DT 的 DeepSeek 超高速推理方案。 该方案在一台搭载 8 张昇腾 950DT 加速卡的服务器上部署 DeepSeek-V4.1-Flash 大模型，面向单用户单请求提供推理服务。 清程极智称，在文本生成场景下输出速度最高可达 1321 Token/s，在面向智能体任务的 AgentX 测试中平均输出速度为 843 Token/s，刷新国内算力运行数千亿参数旗舰大模型的单请求生成速度记录。 国内算力优化多聚焦 Prefill 预填充阶段，Decode 解码阶段成为瓶颈。随着 Token 需求增长"
+  },
+  {
+   "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/119.htm",
+   "published": "2026-12-16T12:10:52+00:00",
+   "age_hours": 0.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，据 Axios 今日报道，美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。 此次诉讼由两名共和党籍和两名民主党籍州检察长共同发起，分别是罗得岛州检察长彼得・内罗尼亚（Peter Neronha）、新墨西哥州检察长劳尔・托雷斯（Raúl Torrez）、肯塔基州检察长拉塞尔・科尔曼（Russell Coleman）以及新罕布什尔州检察长约翰・福梅拉（John Formella）。 诉讼针对的企业包括 OpenAI、Anthropic、谷歌、Met"
+  },
+  {
+   "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/086.htm",
+   "published": "2026-12-16T11:37:08+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数据库中。 最新曝光的跑分结果显示，旗舰型号酷睿 Ultra 9 4970K BFC 拥有 16 个计算单元，最高频率达 3100 MHz，OpenCL 测试成绩仅为 13845 分。 架构方面，该核显采用英特尔 X e 3 图形架构。与此前的 X e -LPG 架构相比，X e 3 调整了内部执行单元组织方式。每个 X e -LPG 核心包含 16 个 256bit 矢量单元，X e 3 虽然减少至 8 个，但同时也将位宽提升至 512 bit"
+  },
+  {
+   "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/079.htm",
+   "published": "2026-12-16T11:00:05+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的 搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。 A10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身， 内置均热板 + 双风扇 80W 散热系统 。 其相当新颖地 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，兼具带宽和可更换性；配备 2 个 M.2 2280 (PCIe Gen4 ×4) 插槽；无线网卡支持 Wi-Fi 7 & 蓝牙 5.4。 该迷你主机正面提供 4 个 USB-C 10Gbps ("
+  },
+  {
+   "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/078.htm",
+   "published": "2026-12-16T10:58:14+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。 据介绍，山猫 P50 全地形负载可达 70kg ，一次可搭载多件装备，减少分批往返、提高作业效率。 续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。 山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂环境。 此外，山猫 P50 可在 -30°C 至 55°C 宽温域稳定运行，整机具备 IP67、轮关节达 IP68。IT之家附完整参数如下："
+  },
+  {
+   "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/070.htm",
+   "published": "2026-12-16T10:38:57+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。 根据新的协议， 意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器 ；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。 IT之家注意到，意法与 AWS 双方在今年 2 月签署的 首份数十亿美元协议 覆盖混合信号处理、MCU、模拟和电源集成电路等产品类别，今天的新协议则聚焦高速高效数据传输所需的激光器，"
+  },
+  {
+   "title": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/035.htm",
+   "published": "2026-12-16T10:17:49+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。 薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 AI 岗位平均月薪为 60691 元，高于新经济行业整体的 51742 元。 从岗位结构来看，AI 应用开发岗位占 AI 岗位总量的 63.1%，是招聘需求最大"
+  },
+  {
+   "title": "谷歌将要求第三方智能体使用官方 MCP 服务器访问 Gmail 、云端硬盘",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/032.htm",
+   "published": "2026-12-16T10:15:20+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 今天报道，谷歌正在调整第三方 AI 智能体访问 Gmail 和云端硬盘的规则。 未来这些智能体将只能通过谷歌自有 MCP 服务器访问上述服务 ， 无法直接使用常规 API 。 据报道，上述规定已写入新版《Workspace AI 工具附加条款》，将在 2027 年 2 月 1 日生效。作为参考，MCP（IT之家注：模型上下文协议）是一种允许 AI 工具接入其他服务的标准化协议。 同时，第三方 AI 工具通过访问用户 Gmail 和云端硬盘而生成的信息，保留时间将不得超过 30 天。AI 工具只能为执行用户已授权且"
+  },
+  {
+   "title": "索尼《蜘蛛侠：崭新之日》加长版 12 月 29 日登陆 Netflix，全球票房超 25 亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/016.htm",
+   "published": "2026-12-16T10:10:52+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，索尼影业旗下《蜘蛛侠：崭新之日》加长版将于 12 月 29 日登陆 Netflix 平台（首发仅限美国地区），新增内容包括罗莎里奥 · 道森回归饰演的克莱尔 · 坦普尔等场景。 《蜘蛛侠：崭新之日》加长版增加了多段额外场景，其中包括罗莎里奥 · 道森（Rosario Dawson）回归饰演克莱尔 · 坦普尔（Claire Temple）。 此外，加长版还加入了与《复仇者联盟：毁灭日》（Avengers: Doomsday）相关的宣传内容，涉及奇异博士和惊奇队长。 《蜘蛛侠：崭新之日》全球累计票房已超过 25 亿美元 （IT之家注：现汇率约合 167.68 亿元"
+  },
+  {
+   "title": "火山引擎谭待：微短剧监管对 Seedance 模型收入没有太大影响",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/978.htm",
+   "published": "2026-12-16T09:55:00+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，2026 火山引擎原动力大会今日举行。据第一财经报道，谈及此前广电总局推进会释放的微短剧专项治理政策信号，火山引擎总裁谭待表示，自己不了解微短剧行业政策， Seedance 视频模型收入没有受到太大影响 。 目前 Seedance 一半以上的收入来自海外市场，且短剧在国内 AI 视频市场的占比也比较低，Seedance 在广告营销、具身智能数据合成、实体工业等场景增幅明显。 据IT之家此前援引国家广播电视总局微信公众号消息 ，广电总局本月初召开微短剧专项治理推进会。会议部署八个方面重点治理举措，切实解决微短剧领域存在的流量至上、过度娱乐化、内容低俗化同质化、格"
+  },
+  {
+   "title": "东风奕派与火山引擎战略合作：首款 AI 轿车将于 2027 年上半年发布，搭载华为星驰辅助驾驶、宁德时代电池",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/972.htm",
+   "published": "2026-12-16T09:38:24+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，在今日举行的 2026 火山引擎 FORCE 原动力大会上， 东风奕派与火山引擎正式签署战略合作协议 ，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。 官方表示，东风奕派将有趣的 豆包座舱 、好用的 星驰辅助驾驶 、安全的 宁德时代电池 聚合于 全球首款 AI 轿车 之中，新车将于 2027 年上半年发布 。 据IT之家此前报道，在 2026 华为乾崑生态大会上， 华为就已预告东风奕派 将 在 2027 年推出搭载星驰辅助驾驶的车型。 据介绍， 华为星驰辅助驾驶将只专注于辅助驾驶领域 ，与面向自动驾驶的乾崑智驾"
+  },
+  {
+   "title": "“奶龙”把“奶蛙”告了！官方维权声明称仅针对个别主体的商业化运营行为，非网友出于娱乐的二创",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/971.htm",
+   "published": "2026-12-16T09:35:23+00:00",
+   "age_hours": 3.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，据己任律师事务所今日分享，其受第七印象文化传媒（深圳）有限公司之委托，指派董雪律师，就近期个别主体围绕“奶龙”全民二创形象“奶蛙”开展的商业化运营相关事宜，发布本声明。 声明提到，近期在网络上广受关注的“奶蛙”形象， 系网友借助 AI 工具，以“奶龙”美术作品为基础生成并经二次创作而形成 。“奶蛙”形象虽在形体等方面存在一定变化，但仍保留了“奶龙”美术作品的核心独创性表达。 个别主体专门围绕“奶蛙”相关形象与标识申请了近 200 件商标 ，并通过应用程序、网站、新媒体账号及周边商品等方式开展商业化使用与推广，对外开展“奶蛙”授权合作等商业化运营涉嫌侵权。律师已"
+  },
+  {
+   "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/966.htm",
+   "published": "2026-12-16T09:23:37+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。 是的， 明年给人的感觉将是今年的十倍 。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。 在科研领域，他以 2026 年 AI 在数学研究中的进展作为早期例证，并称 AI 系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。 IT之家注意到，克拉克还将 AI 实现“"
+  },
+  {
+   "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/964.htm",
+   "published": "2026-12-16T09:13:44+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称， 到 2027 年底 ，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。 随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。 也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · 厄利（Eric Earley） 在今年 10 月接受 Munro Live 采访时表示 ， 特斯拉计划利用 Optimus 人形机器人为无人驾驶出租车插拔充电枪"
+  },
+  {
+   "title": "业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/956.htm",
+   "published": "2026-12-16T08:59:45+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5MW 超高功率集中式液冷 CDU（IT之家注：冷却液分配装置，Coolant Distribution Unit）正式实现 全球规模化交付 ，成为 业内首个 完成该档位超大功率 CDU 量产供应的企业。 据介绍，大模型训练、生成式 AI 驱动算力需求持续爆发， AI 服务器单机柜功耗不断抬升 。传统 1–2.5MW 档位 CDU 逐步触及流量与冷量瓶颈；更高功率单机 CDU 可减少设备数量、简化 POD 管路、节约机房空间与建设投入，成为全球超大规模 AIDC 的核心需求。 "
+  },
+  {
+   "title": "17999 元联想 AI 主机 P7 (技术预览版) 开售：此芯 P1 SoC + 后摩 M50 dNPU",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/945.htm",
+   "published": "2026-12-16T08:49:58+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle 4.0 SSD，售价 17999 元。 联想 AI 主机 P7 采用异构设计，搭载此芯 P1 12 核 Arm SoC（32GB 内存）+ 后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电。 IT之家注意到，此芯 P1 可提供 12 核 CPU、Mali GPU、45TOPS NPU；后摩漫界 M50 则拥有 160 TOPS INT8 算力。两者相结合，至高可运行 125B MOE 大模型。"
+  },
+  {
+   "title": "TRAE 匿名模型 Kuka-T 身份揭晓：字节火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/042/944.htm",
+   "published": "2026-12-16T08:49:26+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuka-T，全部用户限免两周。 IT之家注意到，TRAE 今日公布了 TRAE 匿名模型 Kuka-T 身份，是火山方舟 基于 Seed 模型打造的 Coze-2.2-Turbo 。 据介绍，Coze-2.2-Turbo 专为企业生产场景打造， 围绕 Coding 与 Agent 两大方向进行专项优化 ，全面提升数据分析、代码开发及 Agent 任务执行能力，同时进一步提升 Token 使用效率。 官方宣称，目前该模型已在全栈开发、游戏开发、芯片开发等实际工程场景中得到客户充分验"
+  }
+ ]
+}

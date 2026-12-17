@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-17",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-17T13:01:41.554086+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "published": "2026-12-17T11:00:00+00:00",
+   "age_hours": 2.0,
+   "score": 7.0,
+   "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you "
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "published": "2026-12-17T09:40:09+00:00",
+   "age_hours": 3.4,
+   "score": 7.0,
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China"
+  },
+  {
+   "title": "波士顿动力 Atlas 机器人完成现代汽车工厂一周测试：零部件排序完成率 98%，但用于真正的汽车产线仍太慢",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/732.htm",
+   "published": "2026-12-17T12:35:22+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念验证（POC）测试， 零部件排序任务端到端完成率达到 98% ，人工干预率为 9.5% 。 据官方公布信息，测试在 HMGMA 园区内的机器人元工厂应用中心（RMAC）进行， 场地模拟真实生产环境 ，并非由 Atlas 直接承担生产任务的正式装配线。 Atlas 本次承担零部件排序任务：从工厂制造执行系统（MES）接收订单，找到指定型号内饰件，从货箱取出并搬运至另"
+  },
+  {
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "published": "2026-12-17T12:00:05+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Experts explain why open models don’t work quite like open source software."
+  },
+  {
+   "title": "31.98 万元起上汽智己 LS9 2.0 上市：全线控 + 三激光、高通骁龙 8797、零重力悬浮座椅、B&O 音响",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/724.htm",
+   "published": "2026-12-17T11:58:30+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，上汽全新智己 LS9 2.0 今日正式上市，上市权益价 31.98 万元起。 据介绍，智己 LS9 的核心策略是“标配即满配”。全系车型在底盘、智驾、座舱三块决定旗舰体验的硬件上不做版本区分，双电机与三电机之间的选择成为唯一的动力分岔。 外观方面，其长宽高为 5279mm/2000mm/1806mm，轴距 3160mm，拥有璀璨星曜灯钻、北斗星轨尾灯、「逸影星翼」豪华迎宾光毯、「逸影鎏光」剧院氛围灯，搭载全新的半隐藏式门把手。 座舱方面，新车换装 30 英寸 6K 贯穿一体屏，预装 IM AIOS 4，搭载高通骁龙 8797 芯片，接入千问大模型赋能的 IM "
+  },
+  {
+   "title": "研华发布国产化工业 ITX 主板 AIMB-H21，搭载海光 C86-4G 3400 系列处理器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/719.htm",
+   "published": "2026-12-17T11:40:38+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，研华 (Advantech) 本月 11 日发布了搭载海光 C86-4G 3400 系列处理器的国产化工业 Mini-ITX 主板 AIMB-H21。 IT之家了解到， AIMB-H21 拥有 2 种处理器配置 ：8 核 3.6GHz 75W 的 3450E、4 核 3.3GHz 35W 的 3430E，分别面向需求性能或能效的应用场景。 该主板配备 2 条 DDR5-5600 SO-DIMM 内存插槽；提供 PCIe Gen4 ×16 插槽、2 个 M.2 M-Key 插槽，另有 M.2 无线网卡位和 1 个 SATA III 接口；集成慧荣 SM768 显"
+  },
+  {
+   "title": "明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/715.htm",
+   "published": "2026-12-17T11:31:47+00:00",
+   "age_hours": 1.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，据 21 世纪经济报道，新手机未拆封，内部存储芯片却可能已在旧手机上使用过。 随着 AI 数据中心建设加速，HBM、DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险， 部分手机厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围 。 报道提到，这条产业链在成本端具备吸引力，但问题同样突出。回收芯片来自使用状况各异的旧设备，批次间质量难以一致，二次拆焊带来可靠性隐患；货源多经灰色市场转手，不易追溯；消费者购买新机时，往往不知道存储芯片是否经过回收。 据IT之家此前报道，市场研究机构 C"
+  },
+  {
+   "title": "宇树首批“天才少年”赞助名单公布：42 个项目入选，其中有两个高中生",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/710.htm",
+   "published": "2026-12-17T11:18:59+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，宇树科技今日公布 2026 年度“天才少年”赞助项目评审结果 。 该项目自 2026 年 8 月起首次开放申报，面向高中到研究生学历的学生；截至 10 月 20 日第一期结束，共收到来自海内外中学、高校与科研院所的 1,500 余封来信， 42 个项目正式纳入 2026 年度赞助项目，其中 2 个项目来自高中生，方向分别涉及大模型与自动化 。 宇树表示，该项目不设名额限制。由于首期申报时间紧凑，部分同学的方案可能准备不充分，欢迎完善后再次投递。2026 年度评审结果自公告发布之日起正式确认，通过评审的项目将按流程进入立项与赞助环节。 异议处理方面，宇树称本期不"
+  },
+  {
+   "title": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/708.htm",
+   "published": "2026-12-17T11:17:46+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，据央广网今天报道，阿里巴巴宣布，在新模型 HappyWan 的推动下， 阿里巴巴 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元 ，提前 3 个月完成本财年目标（至 2027 年 3 月底），阿里视频模型单日收入一周时间暴增 250%。 今年 5 月，阿里首次披露 MaaS ARR 为 80 亿，并提出财年底 300 亿元的目标。今年 8 月，该数字增长到 160 亿元。 据IT之家此前报道 ，HappyWan 模型支持单次原生生成最长 45 秒的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 0.3 元，按 "
+  },
+  {
+   "title": "THEA1200 复古电脑发布：再现 1992 年 Commodore Amiga 1200 设计",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/697.htm",
+   "published": "2026-12-17T11:09:05+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，Retro Games 与 PLAION REPLAI 两家企业当地时间本月 15 日共同推出了 THEA1200 复古电脑。这一机型是 对 1992 年发布的 Commodore Amiga 1200 家用电脑的再现与复刻 。 THEA1200 配备全尺寸键盘、双键鼠标、八键手柄，运行 Workbench 3.1 操作系统，能切换为 Amiga 500、Amiga 600、CD32 模拟模式， 预装 25 款经典 Amiga 游戏 并支持数千款经典 Amiga 软件。 此外，该电脑 提供现代化的 HDMI 和 4 个 USB ，提供可配置的显示选项，支持 U"
+  },
+  {
+   "title": "盖瑞模组《Garry's Mod》正统续作《s&box》转为免费，Steam Deck 游玩帧率暴涨 76%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/680.htm",
+   "published": "2026-12-17T11:03:06+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，Facepunch Studios 现已将盖瑞模组《Garry's Mod》正统续作《s&box》转为免费游玩，并推出一系列调整。（商店页： https://store.steampowered.com/app/590830/sbox/ ） IT之家了解到，《s&box》此次更新引入游戏内容挂载功能，玩家可将《Garry's Mod》的模组引入《s&box》游玩。 同时，此次更新将 Source 2 图形渲染器替换为开源 Vulkan 渲染器 Borealis，该渲染器采用 GPU 驱动架构。开发商公布的基准测试显示，在 Construct 地图中， Stea"
+  },
+  {
+   "title": "曝中兴终端架构调整：子公司申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/664.htm",
+   "published": "2026-12-17T10:58:37+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，据新浪科技今日报道，中兴通讯知情人士透露，近日中兴通讯已启动终端业务架构调整，明确旗下子公司上海申启纪元智能终端有限责任公司（下称“申启纪元”）实施独立经营、市场化运作，届时该主体将作为集团统一的终端运作平台， 承载 AI 终端软硬件研发、品牌运营等业务，统筹中兴手机、努比亚、红魔三大品牌发展 。 报道称，中兴通讯本次业务调整，在业务边界上做了清晰的划分： 面向 B 端市场的移动互联与云电脑业务及相关团队，整合至中兴通讯股份公司； 面向 C 端市场的手机产品、境内个人移动互联业务及对应团队划入申启纪元。 报道提到，申启纪元承接的业务范围，包含三大品牌智能手机、"
+  },
+  {
+   "title": "韩国互联网巨头 NAVER 发布 AI 智能体“Bird”，定位日常生活助手",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/645.htm",
+   "published": "2026-12-17T10:21:17+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，韩国互联网巨头 NAVER 昨日宣布推出 AI 智能体服务“Bird”。该产品主打日常生活助手，能够替代用户执行各类任务。 据介绍， Bird 将以 NAVER 生态系统为起点 ， 连接搜索、电商、本地生活等日常服务 ，未来还将接入各种外部服务。 在个性设定方面，Bird 初次接触用户时会表现得较为谨慎，但随着用户逐渐敞开心扉，它将比任何人都更快地与用户熟络起来，展现出自身能力。随着使用次数增加，Bird 将更加深入地了解用户的喜好，更主动地提出建议和执行任务。 同时， 该服务仅面向年满 19 周岁的 NAVER 用户开放 ，使用前需完成手机身份认证和实名认证"
+  },
+  {
+   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/642.htm",
+   "published": "2026-12-17T10:13:02+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，AI 研究团队 Pluralis Research 今日宣布其通过普通公网连接分布在欧洲 7 个国家的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式成功部署运行 1.6 万亿参数的 DeepSeek V4 Pro 模型。 Pluralis 团队公布的测试结果显示，该模型单路生成速度中位数达到每秒 17.8 个 Token；规模较小的 DeepSeek V4 Flash 则在 3 张显卡上达到每秒 76.4 个 Token。 Pluralis Research 将这套系统命名为 Lampas，其核心思路是将模型的不同层切分到多张显卡上"
+  },
+  {
+   "title": "韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/628.htm",
+   "published": "2026-12-17T09:52:55+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，据韩联社报道，韩国国土交通部 12 月 17 日在光州发布《自动驾驶 AI 实证及商业化路线图》，计划 2027 年将自动驾驶实证车辆扩充至 3000 辆，分布于全国 5~6 座城市，收集多种道路环境与气候条件下的行驶数据。 据路线图， 3000 辆测试车分为两部分 ：光州现有 5 个区集中投入 1000 辆，含 800 辆现代汽车 Ioniq 5 软件中心化汽车（SDV）；其余 2000 辆布置于新增的 4~5 座城市。新增城市将于 12 月 29 日召开征集说明会，2027 年 1 月公告、2 月受理并评估，3 月完成选定，测试车辆自 2027 年下半年起"
+  },
+  {
+   "title": "京东超级 18 今晚 20:00 点开启：荣耀 Magic 8 Pro Air 手机 5599 → 3048 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/625.htm",
+   "published": "2026-12-17T09:43:14+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "京东 “超级 18” S 级大促仅限 12 月 17 日 20 点～ 18 日 24 点， 可领 200-20 元全品类叠加券 + 白条 3 期免息券： 点此领红包 。 另外京东超市今晚 20:00 例行开启黑色星期五活动，可领 3 张 200-20 元超市补贴券，可叠加大部分优惠一起使用： 点此领券 。 此券周五 24 点前可领，周六 24 点才失效（周六大概率会出现很多好价），建议领券防身 荣耀 Magic8 Pro Air 手机开售于 1 月 23 日，该机搭载联发科天玑 9500 处理器，配备旗舰级 3 摄。 支持 80W 荣耀超级快充 + 50W 荣耀无线超级快充 + 无线反向充电，"
+  },
+  {
+   "title": "绿联私有云开启 ZFS 存储模式公测招募，仅支持 DXP 机型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/597.htm",
+   "published": "2026-12-17T09:32:52+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，绿联今日宣布开启 UGOS 存储管理器 ZFS 模式公测报名，招募截止时间为 2026 年 12 月 31 日 0 时，公测预计自 12 月 18 日起推送。 此次公测面向搭载 UGOS 系统的绿联 NAS 用户，报名人数不设上限，但目前 ZFS 模式仅支持 DXP 机型，参与者需至少准备 1 至 2 块闲置硬盘。 IT之家注：ZFS 是一种支持数据完整性校验、快照与池化存储的文件系统。 绿联公测要求按场景逐项验证，包括 Mirror 与 RAID-Z 建池过程及完成后状态、Thin 与 Thick 分配在快满盘时的容量提示、共享文件夹创建、读写与扩容表现。 "
+  },
+  {
+   "title": "三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/573.htm",
+   "published": "2026-12-17T09:22:11+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，据IT之家网友反馈，三星 Galaxy S26 系列国行版今日正式推送 One UI 9.0 大版本。 IT 之家附升级内容如下： 盖乐世 AI 聚焦重要人物：专属直拍可自动跟拍视频中选择的人物，同时剪切掉视频其余内容； 同传对话：对话模式下可在交谈同时滚动查看整个对话； 通话期间查看实用信息：通话屏幕上可查看与当前通话相关的事件和其他信息。 效率与多任务方面，快捷面板控件可重新排列与自定义，支持更改亮度和音量滑块及媒体播放器大小，并可将声音模式按钮与音量滑块分开。 隐私、安全和设备保护方面，新增快速锁定手机操作。同时长按音量下键和侧面按钮，或点击快捷面板中的"
+  },
+  {
+   "title": "七彩虹推出法务版 COLORFIRE 灵创 K16 移动工作站，预装案件自动化管理智能体",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/043/568.htm",
+   "published": "2026-12-17T09:06:17+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 17 日消息，七彩虹 (Colorful) 旗下 COLORFIRE 今日宣布为基于 AMD 锐龙 AI Max+ 395 处理器的灵创 K16 移动工作站推出“法务版”衍生机型。 这一变体 整合得理科技软件 ，包含得理 AI-理案案件自动化管理智能体的 1 年本地化使用权、得理 AI 律师版的 1 年会员权益， 实现法律 AI 功能开箱即用 ， 保障机密案件数据本地驻留 。 IT之家了解到，“法务版”灵创 K16 支持自动建案归档、证据智能分析（证据链拆解、目录编纂），还能自动提醒举证与开庭期限。 COLORFIRE 灵创 K16 移动工作站“法务版”包含 128GB 内"
+  },
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "published": "2026-12-17T04:53:24+00:00",
+   "age_hours": 8.1,
+   "score": 6.5,
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+  },
+  {
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "published": "2026-12-17T01:25:21+00:00",
+   "age_hours": 11.6,
+   "score": 6.5,
+   "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "published": "2026-12-17T01:09:22+00:00",
+   "age_hours": 11.9,
+   "score": 6.5,
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "published": "2026-12-17T00:21:58+00:00",
+   "age_hours": 12.7,
+   "score": 6.5,
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+  },
+  {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00+00:00",
+   "age_hours": 13.0,
+   "score": 6.5,
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
+  {
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "published": "2026-12-16T22:40:04+00:00",
+   "age_hours": 14.4,
+   "score": 6.5,
+   "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target."
+  }
+ ]
+}

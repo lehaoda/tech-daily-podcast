@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-18",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-18T13:01:39.472467+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error timed out>"
+ ],
+ "candidates": [
+  {
+   "title": "Why people aren’t always onboard with longevity research",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+   "published": "2026-12-18T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l"
+  },
+  {
+   "title": "The shocking methane math of the data center boom",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "published": "2026-12-18T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Met"
+  },
+  {
+   "title": "巨日禄创始人称字节在 AI 剧生态中“既当裁判又当运动员”，火山引擎回应称客户可自由切换模型、坚持开放合作",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/311.htm",
+   "published": "2026-12-18T12:47:06+00:00",
+   "age_hours": 0.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，AI 短剧工具巨日禄创始人杰夫今日在朋友圈发布长文《远离 Seedance 或许是唯一出路》，宣布将尽可能脱离字节跳动 Seed 系列视频模型， 并直指字节在 AI 剧生态中“既当裁判又当运动员” ，引发行业关注。 据第一财经，火山引擎相关负责人回应称：视频生成和大模型行业是充分竞争的市场， 任何客户都可以自由比较、自由切换模型 。字节跳动各项业务坚持开放合作，抖音、红果等内容平台对广大创作者和机构保持开放，对模型和工具的选择权始终在客户手中。Seedance 也会保持开放合作。 IT之家注意到，据智能涌现此前爆料， Seedance 客户包含多家头部互联网公"
+  },
+  {
+   "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/309.htm",
+   "published": "2026-12-18T12:35:11+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为 101.60 万元 和 120.50 万元 。 IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅搭配，新增晨雾灰色、绿砾石银色及 MANUFAKTUR 黑色星空漆，车身加长 14 毫米 至 5304 毫米 。 座舱方面，新车标配由 14.4 英寸中央触控屏与 12.3 英寸前排乘客显示屏组成的超级屏，基于 MB.OS 架构打通智能座舱、辅助驾驶与车辆功能域，并支持 OTA 升级。依托豆包 AI"
+  },
+  {
+   "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/304.htm",
+   "published": "2026-12-18T12:07:54+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，据 Wccftech 今日报道，加州大学伯克利分校（UC Berkeley）研究团队推出了一种开源 AI 推理系统 FreeToken。 该系统能够在单张工作站 GPU 上运行拥有 7530 亿参数的 MoE 大模型 GLM-5.2，同时还能让仅配备 8GB 显存的 RTX 4060 运行 350 亿参数的 MoE 模型，生成速度达 39.3 Token/s。 FreeToken 的核心思路，是将 GPU 显存、CPU、系统内存以及 PCIe 总线视为一个协同工作的整体，而不是简单地将无法装入显存的模型层卸载到系统内存中。对于传统推理框架而言，当模型超出 GP"
+  },
+  {
+   "title": "In 2026, we asked what TVs were really doing with our data",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+   "published": "2026-12-18T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it see"
+  },
+  {
+   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "published": "2026-12-18T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relati"
+  },
+  {
+   "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/301.htm",
+   "published": "2026-12-18T11:56:00+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，清华大学博士后张凯羿于 12 月 16 日公开了一份 37 页预印本，称其在 OpenAI GPT-6.3 Astra 的辅助下，找到了一种求解椭圆曲线离散对数问题（ECDLP）的经典算法，整个过程没有依赖量子计算机。 这篇论文最受关注的并非公式本身，而是作者署名上方的一行标注：主要由 AI 生成。人类理解程度：无。 张凯羿表示，在该版本发布时，研究还没有任何一部分同时经过人类检查并被人类理解；但其中一个核心结论已有完整的 Lean 4 形式化证明。 这篇论文题为《Elliptic Curve Discrete Logarithms in L [1/2] Ti"
+  },
+  {
+   "title": "“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/256.htm",
+   "published": "2026-12-18T10:47:35+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香港高考”，成绩受香港、内地及海外高校广泛认可。 其中， 考生不得在考场范围内佩戴智能眼镜 ，包括配备人工智能（AI）或增强现实（AR）等功能的眼镜，或其他智能穿戴式设备。 此外，考生也不得将设备放在桌上、抽屉内或身上，不论设备是否已关掉，违规考生均会被取消全部考试成绩。 相关阅读： 《 严禁高科技作弊，北京、上海考研规定考生须摘眼镜检查 》"
+  },
+  {
+   "title": "微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/254.htm",
+   "published": "2026-12-18T10:42:18+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon 15.3 已采用 Rust 重新实现。IT之家注意到，微软于 12 月 15 日发布了最新的 Sysmon 15.3 更新。 微软文档显示，Sysmon 是一款高级主机监控工具，能够以 Windows 系统服务和设备驱动程序的形式运行，在系"
+  },
+  {
+   "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/253.htm",
+   "published": "2026-12-18T10:39:30+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm) ，搭载单涡轮风扇散热，配备防护背板；需求 1 组 12V-2×6 供电；显示输出接口方面则是 3 个 DisplayPort 2.1（2 个 UHBR10、1 个 UHBR20）、1 个 HDMI 2.1a (FRL6, 48Gbps)。 IT之家了解到，该显卡支持 Arc "
+  },
+  {
+   "title": "三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/218.htm",
+   "published": "2026-12-18T09:49:56+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CPU 企业将采用基于 LPDDR6 的服务器用内存模组 SOCAMM。” IT之家注意到，在演讲结束后的媒体交流环节，崔长锡在回应关于移动市场 LPDDR6 普及进度的问题时表示：“ 受成本因素影响 ，移动领域向 LPDDR6 的过渡比服务器领域要慢。” 他补充道：“ 面向移动设备的 LPDDR6 产品预计将于 2027 年底推出 ”，“量产规模扩大预计在 2028"
+  },
+  {
+   "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/217.htm",
+   "published": "2026-12-18T09:46:58+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2026 年 10 月，其产品周活跃用户超过 12 亿 ，覆盖 180 个国家和地区、近 150 种语言； 超过 90% 的周活用户使用免费方案；每周超过 3 亿用户提出健康相关问题。报告显示，个人 ChatGPT 套餐成年用户中，过半主要使"
+  },
+  {
+   "title": "应对 AI 需求增长：铠侠宣布收购东芝 SSD 菲律宾业务，消息称交易额超 300 亿日元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/190.htm",
+   "published": "2026-12-18T09:11:57+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 18 日，铠侠宣布，为确保 SSD 产品稳定生产与供应，铠侠株式会社已签署协议，收购一家新设公司的全部股份。该公司将承接由东芝信息设备（菲律宾）公司（TIP）剥离出的 SSD 生产业务。 在完成必要程序后，铠侠计划于 2027 年 11 月完成股份收购，将该新设公司纳入铠侠的全资子公司。 官方并未披露收购金额，据日本经济新闻消息， 收购额超过 300 亿日元 （IT之家注：现汇率约合 12.46 亿元人民币） 。 据介绍，TIP 在存储产品制造技术与专业经验方面拥有 30 年的深厚积累，目前受铠侠委托，负责数据中心及企业级 SSD 产品的组"
+  },
+  {
+   "title": "地平线余凯：35% 用户遇到智驾宣传与实际不符，46% 用户把过度营销列为不信任智驾原因",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/180.htm",
+   "published": "2026-12-18T09:03:12+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，据新浪汽车报道，在今日（12 月 18 日）的地平线技术生态大会上，地平线创始人兼 CEO 余凯提出， 智驾行业过度营销算力现象，正在透支用户信任，呼吁算力回归真实 。 余凯表示，地平线与凯度一起，对智驾行业的用户信任问题做了量化研究，共同提出了衡量框架。研究过程中发现： 35% 的用户，了解智驾时遇到宣传与实际不符 44% 的用户，认为实际体验不及宣传 46% 的用户，把过度营销列为不信任智驾的原因 余凯宣布，地平线与中国汽车芯片标准检测认证联盟，联合倡导行业采用科学严谨的算力宣传口径，地平线郑重承诺“ 未来采用 8bit 稠密算力作为统一算力口径 ”。 余"
+  },
+  {
+   "title": "可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/165.htm",
+   "published": "2026-12-18T08:47:49+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，当地时间 12 月 17 日，Anthropic 宣布在 Claude 桌面版应用中推出“快速撰写”（Quick Write）功能的测试版。 用户可以在电脑上的几乎任何应用或网站中使用该功能， 通过语音输入代替打字 ，或者让 Claude 撰写 / 编辑内容。 在 Mac、Windows 或 Linux 系统的 Claude 桌面版应用中开启“快速撰写”功能后，用户便可在其他应用中使用。只需点击想要输入内容的位置（例如撰写邮件或给同事发送消息），然后按住快捷键并开始说话即可。文本会直接出现在输入位置，无需再从 Claude 中复制粘贴。 Anthropic 表"
+  },
+  {
+   "title": "隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/157.htm",
+   "published": "2026-12-18T08:27:57+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，科技媒体 NeoWin 昨日（12 月 17 日）发布博文，报道称微软计划拓展 Microsoft 365 Copilot 的访问范围， 让其以可选方式，读取用户在 Edge 浏览器中的浏览历史记录。 IT之家援引官方 AI at Work 路线图介绍，微软指出通过开放该项目， Copilot 可以结合浏览数据，给出更具针对性、更个性化的回复。 用户可借此让 Copilot 回忆曾经访问过的网页，或找出最近看过的支持文章，以排查正在遇到的问题。 考虑到用户对隐私的顾虑，微软将该功能默认设为关闭。 需由管理员先在后台启用，之后，使用 Entra ID 账户登录 "
+  },
+  {
+   "title": "米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/151.htm",
+   "published": "2026-12-18T08:19:01+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，根据工信部 ICP 备案系统公示信息，上海米哈游喧哗尘世科技有限公司旗下域名 wuyong.com 于 12 月 16 日通过审核，备案号为沪 ICP 备 2026067964 号-2。 该域名指向米哈游自研 AI 大模型“无用”的官方网站。IT之家注意到，“无用”大模型本身的生成式人工智能服务备案完成时间更早。 根据上海市网信办 5 月 18 日发布的备案信息公告，米哈游自研模型名为“无用”，备案单位为上海米哈游秘法科技有限公司，备案号 Shanghai-WuYong-202604100142 ，备案时间 2026 年 5 月 15 日。 米哈游对“无用”的"
+  },
+  {
+   "title": "AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/150.htm",
+   "published": "2026-12-18T08:17:30+00:00",
+   "age_hours": 4.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 18 日消息，市场调查机构 Challenger, Gray & Christmas 于 12 月 3 日发布报告，称 2026 年 11 月美国因 AI 裁员 20,992 人，占当月裁员总数的 28%； 而 1~11 月美国因 AI 削减 142,393 个岗位，约占裁员总数的 21%，同比增长 160%。 IT之家注：该报告按照美国雇主公开宣布的裁员计划统计，数据来自新闻稿、媒体报道、SEC 文件和行业信源，并参考州劳工部门的大规模裁员数据。 从整体来看，美国雇主 11 月宣布裁员 75,321 人，较 10 月的 43,994 人环比增长 71%，同比增长 6%。这"
+  },
+  {
+   "title": "Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/149.htm",
+   "published": "2026-12-18T08:16:33+00:00",
+   "age_hours": 4.8,
+   "score": 6.5,
+   "summary": "「我原本可以靠 Mythos 大赚特赚、碾压竞争对手，但 Anthropic 选择了不这么做。」 至少，Dario 他自己是这么说的。 就在刚刚，Anthropic CEO Dario 接受了著名科技博主 Cleo Abram 长达一小时的专访，谈及 Anthropic 的竞争策略、下一代模型研发进展，以及近期备受关注的 AI 破解密码学事件。 《Big New Announcement with Anthropic's Dario Amodei》视频播客截图 信息量不小： 如果始终无法解决安全问题，那就不训新模型了，继续卖现有模型。 自从 Anthropic 坐上行业第一的位置，OpenAI"
+  },
+  {
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "published": "2026-12-18T01:32:25+00:00",
+   "age_hours": 11.5,
+   "score": 6.5,
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+  },
+  {
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "published": "2026-12-18T01:02:00+00:00",
+   "age_hours": 12.0,
+   "score": 6.5,
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published": "2026-12-17T22:16:36+00:00",
+   "age_hours": 14.8,
+   "score": 6.5,
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "published": "2026-12-17T20:58:38+00:00",
+   "age_hours": 16.1,
+   "score": 6.5,
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+  },
+  {
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "published": "2026-12-17T20:52:29+00:00",
+   "age_hours": 16.2,
+   "score": 6.5,
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+  }
+ ]
+}

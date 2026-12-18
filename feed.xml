@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:04:15 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:04:20 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-18 · 第45期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案 | IT之家 <a href="https://www.ithome.com/1/044/217.htm">OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案 | IT之家</a></li><li>Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元 | IT之家 <a href="https://www.ithome.com/1/044/149.htm">Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元 | IT之家</a></li><li>AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160% | IT之家 <a href="https://www.ithome.com/1/044/150.htm">AI 抢饭碗加速：美国今年超 14 万人被 AI“优化”，同比暴增 160% | IT之家</a></li><li>微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中 | IT之家 <a href="https://www.ithome.com/1/044/254.htm">微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中 | I</a></li><li>隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭 | IT之家 <a href="https://www.ithome.com/1/044/157.htm">隐私红线再受考验：微软拟让 Copilot AI 查看用户上网足迹，默认关闭 | IT之家</a></li><li>可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能 | IT之家 <a href="https://www.ithome.com/1/044/165.htm">可在几乎任何应用中使用语音输入，Anthropic Claude 桌面端上线 Quick Write 功能 | IT之家</a></li><li>米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元 | IT之家 <a href="https://www.ithome.com/1/044/151.htm">米哈游“无用”AI 大模型官网 wuyong.com 完成备案，刘伟曾称三年投入最多 1000 亿元 | IT之家</a></li><li>RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s | IT之家 <a href="https://www.ithome.com/1/044/304.htm">RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 </a></li><li>新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起 | IT之家 <a href="https://www.ithome.com/1/044/309.htm">新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起 | IT之家</a></li><li>地平线余凯：35% 用户遇到智驾宣传与实际不符，46% 用户把过度营销列为不信任智驾原因 | IT之家 <a href="https://www.ithome.com/1/044/180.htm">地平线余凯：35% 用户遇到智驾宣传与实际不符，46% 用户把过度营销列为不信任智驾原因 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-18</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 07:04:20 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-18.m4a" type="audio/mp4" length="2294568"/>
+    <itunes:duration>260</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-17 · 第44期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>波士顿动力 Atlas 机器人完成现代汽车工厂一周测试：零部件排序完成率 98%，但用于真正的汽车产线仍太慢 | IT之家 <a href="https://www.ithome.com/1/043/732.htm">波士顿动力 Atlas 机器人完成现代汽车工厂一周测试：零部件排序完成率 98%，但用于真正的汽车产线仍太慢 | IT之</a></li><li>阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标 | IT之家 <a href="https://www.ithome.com/1/043/708.htm">阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标 | IT之家</a></li><li>Apple's Vision Pro "feels like a dead product" to its own retail staff | TechCrunch <a href="https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/">Apple's Vision Pro "feels like a dead product" to its own re</a></li><li>These 10 charts show what changed in AI in 2026 | MIT Technology Review <a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/">These 10 charts show what changed in AI in 2026 | MIT Techno</a></li><li>三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能升级 | IT之家 <a href="https://www.ithome.com/1/043/573.htm">三星 Galaxy S26 系列国行版推送 One UI 9.0 大版本：盖乐世 AI、三星健康、Bixby 等多项功能</a></li><li>曝中兴终端架构调整：子公司申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌 | IT之家 <a href="https://www.ithome.com/1/043/664.htm">曝中兴终端架构调整：子公司申启纪元市场化独立运作，统筹中兴手机、努比亚、红魔三大品牌 | IT之家</a></li><li>韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试 | IT之家 <a href="https://www.ithome.com/1/043/628.htm">韩国开发本土 L4 技术，明年将在 5 至 6 座城市投入 3000 辆汽车开展自动驾驶测试 | IT之家</a></li><li>宇树首批"天才少年"赞助名单公布：42 个项目入选，其中有两个高中生 | IT之家 <a href="https://www.ithome.com/1/043/710.htm">宇树首批"天才少年"赞助名单公布：42 个项目入选，其中有两个高中生 | IT之家</a></li><li>明年或超 5000 万新手机用上"二手芯"，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围 | IT之家 <a href="https://www.ithome.com/1/043/715.htm">明年或超 5000 万新手机用上"二手芯"，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围 | IT之家</a></li><li>Meta's Muse can now make images and videos, so brace for holiday AI slop | TechCrunch <a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">Meta's Muse can now make images and videos, so brace for hol</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sun, 29 Nov 2026 07:10:24 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-29.m4a" type="audio/mp4" length="2312099"/>
     <itunes:duration>264</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-11-28 · 第25期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>《黑神话：悟空》制作人冯骥发 8000 字长文谈"后 AI 时代"：如果有一天没有任何工作需要人了，人该怎么办？ | IT之家 <a href="https://www.ithome.com/1/033/927.htm">《黑神话：悟空》制作人冯骥发 8000 字长文谈"后 AI 时代"：如果有一天没有任何工作需要人了，人该怎么办？ | I</a></li><li>《黑神话：悟空》制作人冯骥：从四年前开始，AI 可能已经逐渐控制了世界 | IT之家 <a href="https://www.ithome.com/1/033/945.htm">《黑神话：悟空》制作人冯骥：从四年前开始，AI 可能已经逐渐控制了世界 | IT之家</a></li><li>马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力 | IT之家 <a href="https://www.ithome.com/1/033/898.htm">马斯克：谷歌已表示有兴趣从 SpaceX 租用更多算力 | IT之家</a></li><li>我国太空数据中心在轨技术试验平台上线 | IT之家 <a href="https://www.ithome.com/1/033/983.htm">我国太空数据中心在轨技术试验平台上线 | IT之家</a></li><li>美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品 | IT之家 <a href="https://www.ithome.com/1/033/977.htm">美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品 | IT之家</a></li><li>全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开 | IT之家 <a href="https://www.ithome.com/1/033/919.htm">全新实景视图特斯拉 FSD v15 不再独有，小米汽车世界模型 2.0 实时渲染能力公开 | IT之家</a></li><li>首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 | IT之家 <a href="https://www.ithome.com/1/033/980.htm">首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 | IT之家</a></li><li>南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家 | IT之家 <a href="https://www.ithome.com/1/033/920.htm">南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家 | IT之家</a></li><li>消息称华为 Mate 90 系列手机实时激活销量已破 100 万 | IT之家 <a href="https://www.ithome.com/1/033/849.htm">消息称华为 Mate 90 系列手机实时激活销量已破 100 万 | IT之家</a></li><li>亏贼！卡帕西用Claude搓出"美国版《文明》"，网友直接玩成全球接力赛 | 量子位 <a href="https://www.qbitai.com/2026/11/513428.html">亏贼！卡帕西用Claude搓出"美国版《文明》"，网友直接玩成全球接力赛 | 量子位</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-11-28</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-11-28</guid>
-    <pubDate>Sat, 28 Nov 2026 07:10:34 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-11-28.m4a" type="audio/mp4" length="2658789"/>
-    <itunes:duration>304</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

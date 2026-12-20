@@ -34751,7 +34751,583 @@
    "source": "爱范儿",
    "published": "2026-12-18T14:21:44+00:00",
    "first_seen": "2026-12-19T13:01:49.015153+00:00"
+  },
+  "57dbbc5d933ef211d08be9e44da3465ff090a898": {
+   "title": "银昕推出 4 口 USB-C 10Gbps 扩展卡 ECU08，可选支持 PD 3.0 版本",
+   "source": "IT之家",
+   "published": "2026-12-20T12:35:50+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7446c13bd6449433588fedc823cc6eecedf0e125": {
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "source": "Ars Technica",
+   "published": "2026-12-20T12:05:36+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "877d7645335b072c3a2dd8528b8aa496d5500949": {
+   "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+   "source": "IT之家",
+   "published": "2026-12-20T11:39:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "b117763d81f2d3aba908871f437e0f15e5f11a75": {
+   "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+   "source": "IT之家",
+   "published": "2026-12-20T11:19:40+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "d2aa8913c912a144d36e1c09721d8b2d303376bf": {
+   "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+   "source": "IT之家",
+   "published": "2026-12-20T10:09:33+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "efb8f4e907a45774ee264c2ec423a7fe6b9a4096": {
+   "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "source": "IT之家",
+   "published": "2026-12-20T10:02:48+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7fdf931b8ff0af25e30d1c773ccb4552240da3ac": {
+   "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+   "source": "IT之家",
+   "published": "2026-12-20T09:52:14+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "026df890fd0b03b725ea656c399b0f891007398a": {
+   "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
+   "source": "IT之家",
+   "published": "2026-12-20T09:49:19+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "402eb063a9883e56bfe9e60701bb608a4d422285": {
+   "title": "任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力",
+   "source": "IT之家",
+   "published": "2026-12-20T09:26:05+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "84a5ffb9f7adf2c1af9cef15f0d46f74fc392baa": {
+   "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+   "source": "IT之家",
+   "published": "2026-12-20T08:40:54+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "c5ae9b4689affbec15261fbc151108548b65f1ea": {
+   "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+   "source": "IT之家",
+   "published": "2026-12-20T07:09:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "3eb9f79baece63bea6d9b8a1fbc232dd2cf4869d": {
+   "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
+   "source": "IT之家",
+   "published": "2026-12-20T07:06:09+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "6f6076fcce60db3cfbafc0d312534fb971f856f5": {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "published": "2026-12-19T20:43:28+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "18892e40b418e403ea7478a992ea0b899c7bca5a": {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "published": "2026-12-19T20:05:57+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "91ac02787fe173b01f318a85ee5581628ea6c62a": {
+   "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+   "source": "IT之家",
+   "published": "2026-12-20T06:49:52+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "0d06c54ce6ddf11ca984b6cb8b986f8e30d37d55": {
+   "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+   "source": "IT之家",
+   "published": "2026-12-20T06:22:41+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "4382e5aa11282711b1aea8e680c5ffee03b85295": {
+   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+   "source": "量子位",
+   "published": "2026-12-19T15:56:44+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "c41f831258f856e59ab0158e8c4f0fbba927e1de": {
+   "title": "The year AI got better, and the backlash got worse",
+   "source": "The Verge",
+   "published": "2026-12-19T15:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "73ed23d632f4b5d9dc26db8bcf0fcbb20a41d305": {
+   "title": "Of course AI can’t make GTA VI",
+   "source": "The Verge",
+   "published": "2026-12-19T14:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "17be08abfffb4182a3bd475e70945d0e930fac63": {
+   "title": "Block Anthropic traffic from your websites",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T12:37:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "65afe2acf574a8fdaf85a2ce9c44a5c8d968de1f": {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "source": "The Verge",
+   "published": "2026-12-20T11:59:15+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7c52e533f01877e0f109fb65207058e7d5ccea91": {
+   "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "source": "IT之家",
+   "published": "2026-12-20T10:57:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "a090bc1f27e0243f9fff2a062cc47a1081489d9d": {
+   "title": "国产 6000 米级电动作业级无人遥控潜水器进入研制阶段",
+   "source": "IT之家",
+   "published": "2026-12-20T10:37:16+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7cbb4a4ee72ea0521e626b4ed216d62ff1d98ac1": {
+   "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+   "source": "IT之家",
+   "published": "2026-12-20T09:19:57+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "9fcbde039c433205a69e1bbc18e4026cbd0c76bb": {
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T07:51:46+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "4ea67ea869036aa7e99a482aa623f4d3ca6fcc18": {
+   "title": "Don't pay Claude API rates",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T22:47:07+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "db4525e77a8eb8535a9406a9e7ee6402724732e6": {
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T20:02:01+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "94897282cadc6f306473b35798ab9dcc4650a745": {
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T18:29:30+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "9c0273914aac797a578dfbbd6bd7059dc1eba053": {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T16:14:51+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "5dfae04da1bbfea7d7673d6c30c7ca96e96d6c79": {
+   "title": "The US is supercharging car dependency",
+   "source": "The Verge",
+   "published": "2026-12-20T13:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "8c3a62c9b2adde40080fa3a05a7e94a10f198872": {
+   "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
+   "source": "IT之家",
+   "published": "2026-12-20T12:14:28+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "9e6d68310a1aaf0bce7340406298c72527bb3150": {
+   "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
+   "source": "IT之家",
+   "published": "2026-12-20T12:01:33+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "4685a242022d9a7969afc1ef4b11a7b8b7aaec5f": {
+   "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
+   "source": "IT之家",
+   "published": "2026-12-20T12:01:01+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "886c4b0898a5d7c05930c3e8ab6df7db35d147bc": {
+   "title": "联想小新 14/15 元气版笔记本开售：AMD R5 216 处理器，5299/5699 元",
+   "source": "IT之家",
+   "published": "2026-12-20T11:40:54+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "29b525e73807c3f9bb019a0f4a3cd5e73bfe77b0": {
+   "title": "微软上调.NET 11 指令集最低要求，处理器需支持 x86-64-v2",
+   "source": "IT之家",
+   "published": "2026-12-20T11:28:21+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "c1ad5f06adce21b7c761bc2b40014dbc39277376": {
+   "title": "深光影像预告 HORIZON 中画幅镜头：等效全画幅焦距 45mm，12 月 31 日发布",
+   "source": "IT之家",
+   "published": "2026-12-20T10:58:42+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "8605bae5bad3ef0cdca04dd97d02110e9a978b40": {
+   "title": "AV2 视频生态新进展，开源编码器 SVT-AV2 早期版本开放测试",
+   "source": "IT之家",
+   "published": "2026-12-20T10:33:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "1bf7d9f6763310f839cd55775722b15e48ff52d0": {
+   "title": "华境未来三年将重点布局 SUV 市场：8 系 SUV 明年二季度亮相，目前不会规划 10 万以下的车",
+   "source": "IT之家",
+   "published": "2026-12-20T09:59:58+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "efdae63df9cae47241c59c1df57a92f895fe7ea7": {
+   "title": "Omdia 预测 2027 年 7 英寸以上机型增 37%，至 2610 万部",
+   "source": "IT之家",
+   "published": "2026-12-20T09:45:37+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "a840da78519445cffbab141d7f833d01d45360f6": {
+   "title": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起",
+   "source": "IT之家",
+   "published": "2026-12-20T09:44:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "156e0b1e2cc16f283650b6fbf253db690e0d8fc3": {
+   "title": "联想拯救者 ×《鸣潮》联名 Y700 无极平板、Y7000X 笔记本外观公布，预计明年 1 月初开售",
+   "source": "IT之家",
+   "published": "2026-12-20T09:26:42+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "f3509c55df45b6711c8d222c80627b56e67525b4": {
+   "title": "DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变",
+   "source": "IT之家",
+   "published": "2026-12-20T09:06:51+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "bb7b4c9f360b31ee74ab79ae412178d0f6824b63": {
+   "title": "《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本",
+   "source": "IT之家",
+   "published": "2026-12-20T09:00:32+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "49ad98a85bb671e387b614cf3ac8fa0fe7c62b71": {
+   "title": "路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元",
+   "source": "IT之家",
+   "published": "2026-12-20T09:00:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "658568be728c1114e4f56855a4dc5cef96547749": {
+   "title": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%",
+   "source": "IT之家",
+   "published": "2026-12-20T08:34:39+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "ac6f43e9e48802a27c9d3db6279e1dc720cc2c17": {
+   "title": "任天堂发布游戏《不义联盟 3》NS2 宣传片，2027 年 4 月 27 日登陆 Nintendo",
+   "source": "IT之家",
+   "published": "2026-12-20T08:23:45+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "815c8609e2ffb688980d72216f053d2bef847957": {
+   "title": "安克推出 MagStand 风冷无线充电器：25W 磁吸、1.2 米伸缩线、USB-C 接口三合一设计，599 元",
+   "source": "IT之家",
+   "published": "2026-12-20T08:04:51+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "383040000bb136ef3489c15ab48a5f099a2367a2": {
+   "title": "中国车企唯一：比亚迪入选彭博 2027 年重点关注企业名单，李云飞回应称是对长期出海路线的印证",
+   "source": "IT之家",
+   "published": "2026-12-20T08:02:52+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "9908e8cfa4f1864799a9cf54b83b99b7c14b1f21": {
+   "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
+   "source": "IT之家",
+   "published": "2026-12-20T07:49:26+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "bc8eef955579ba249712fbebcd1b6a0332da2a23": {
+   "title": "索尼 PS Blog 2026 年度游戏大奖揭晓，《GTA 6》夺得 9 项头牌",
+   "source": "IT之家",
+   "published": "2026-12-20T07:45:27+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "692dfb3cbb73390bb2a51ab7d08fa33c1025f553": {
+   "title": "央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检",
+   "source": "IT之家",
+   "published": "2026-12-20T07:42:05+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "60ad0b9647d4f255c3f34392402fefc8be636a85": {
+   "title": "FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论",
+   "source": "IT之家",
+   "published": "2026-12-20T07:30:43+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "36564fa9d0d506498f0e615a5694878a74d384a1": {
+   "title": "949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕",
+   "source": "IT之家",
+   "published": "2026-12-20T07:30:29+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "736701a714dace83a93f2fcb4671b41eda8a3073": {
+   "title": "SpaceX 有望明年 1 月首次从佛州发射星舰，已完成超级重型助推器推进剂加注",
+   "source": "IT之家",
+   "published": "2026-12-20T07:12:25+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "3d905126a97cfb582738dddb0f9bf512c7ada205": {
+   "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+   "source": "爱范儿",
+   "published": "2026-12-20T03:11:08+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "83ff1aab83d42ae75e57749fbedf69c330ab8c59": {
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "source": "TechCrunch",
+   "published": "2026-12-19T21:26:42+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "299611c2eef8d311885347ccf68162d92046e1c1": {
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "source": "TechCrunch",
+   "published": "2026-12-19T18:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "d4a1d38c8897ca35f208ecb41111e2b142609adb": {
+   "title": "蔚来李斌谈“智驾收费”：本质是一种商业决策和取舍，这种模式可以让车企研发团队和后续维护更有保障",
+   "source": "IT之家",
+   "published": "2026-12-20T06:50:09+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "477ca7222fb10b53f401b92c1b9c742e30264d78": {
+   "title": "英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益",
+   "source": "IT之家",
+   "published": "2026-12-20T06:49:19+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "ac31bbfa76f0b3e77daffbb58058067f28bd94e3": {
+   "title": "《白银之城》联名上海交通卡预售：39 元起，阿芙玩偶异形卡 88 元",
+   "source": "IT之家",
+   "published": "2026-12-20T06:14:02+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "e06506ee68bec9795c9e2e060e3a46e67e2fc8ae": {
+   "title": "华境 S 汽车全系累计交付突破 5 万台，标配华为乾崑智驾 ADS Pro",
+   "source": "IT之家",
+   "published": "2026-12-20T06:02:03+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "837dd26583eb3d2d306a789322fbbadd098ea3fd": {
+   "title": "国产修仙游戏《黄天逆途》称获得腾讯投资：正着手扩充开发团队、官方建议玩家“按两年时间等待”",
+   "source": "IT之家",
+   "published": "2026-12-20T05:22:46+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "8e6428080ebd9b6e5b4f07501b42a1f5a076818c": {
+   "title": "小米 SU7 Ultra Extreme 现身北京通州亦庄经开区，消息称纽北赛道成绩明年公布",
+   "source": "IT之家",
+   "published": "2026-12-20T05:21:40+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "385ce95cf2f45900d23b3888815cbc7bfba68e46": {
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T00:59:15+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "98791257df0897025680d185fa3dea04d3ded026": {
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "source": "Ars Technica",
+   "published": "2026-12-19T21:46:30+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "3b9ec624955fb8d15d44950a624f3771208d270e": {
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "source": "The Verge",
+   "published": "2026-12-19T18:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "393cb85f6adde166e28fbb483260b4ad7b1b0a06": {
+   "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+   "source": "量子位",
+   "published": "2026-12-19T15:59:08+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "53cb734a9d61e63a6434fe98236c604cbe4ee68e": {
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "source": "The Verge",
+   "published": "2026-12-19T15:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "09a157959139ed919570eac9eef3d8782f843e47": {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T14:06:24+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "eba2b00da3b44b257d75f07d270fa63c265bc98b": {
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "source": "The Verge",
+   "published": "2026-12-19T14:00:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "068a5ba5e87b8f9809917cfb9426d3924c9a2251": {
+   "title": "央视解读“充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带",
+   "source": "IT之家",
+   "published": "2026-12-20T12:29:53+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "30e8c319fc6610cefcb9934243038ac6b4999857": {
+   "title": "开关帧生成真能提升《失落星船：马拉松》性能，相关正式优化预计明年初上线",
+   "source": "IT之家",
+   "published": "2026-12-20T11:22:58+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "8390a7a1c94f9b5ea89e5e5f78d7bcfdde1a032c": {
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T11:13:15+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7f6781feda4920edc0588c8cc37991d16d19c7f8": {
+   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T10:44:11+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "08f36d055ccae3cf3c0695ed743506ab30b324aa": {
+   "title": "Google confirms sign-in requirement for extensive search results",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T10:19:42+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "84742534e92d10c5a01330aab3d4b9ec2f79eedd": {
+   "title": "2030 年后国内光伏组件废弃量将迎高峰：年废弃量约 140 万吨，组件“退役潮”加速到来",
+   "source": "IT之家",
+   "published": "2026-12-20T10:14:57+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "ca00bf59a11153772495beb3ec341edcfa6901de": {
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T09:50:06+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7d33e047fbb97f65b1d60142122dec32f35c26a0": {
+   "title": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国",
+   "source": "IT之家",
+   "published": "2026-12-20T08:52:23+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "15c2fea37c9d3b54204a0b4fcb0919d2acb8a991": {
+   "title": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等",
+   "source": "IT之家",
+   "published": "2026-12-20T08:20:30+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "4029cf6c37b21af3afd28016fbe952533faf167e": {
+   "title": "3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板",
+   "source": "IT之家",
+   "published": "2026-12-20T08:11:15+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "d5549a810b8f601cae533fc29ee1282c96c290be": {
+   "title": "蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入",
+   "source": "IT之家",
+   "published": "2026-12-20T08:05:49+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "8096f9f1df851138cfa11862f5ad508488919fe5": {
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T07:48:49+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "d73f145e1887f73aeb3fcd27207ebaae8d8e8614": {
+   "title": "维信诺 ViP 中尺寸量产，全球首条搭载无 FMM 技术第 8.6 代 AMOLED 生产线点亮",
+   "source": "IT之家",
+   "published": "2026-12-20T07:19:10+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "1b60e1eea44965fa9f316b95f025b3f166455b4e": {
+   "title": "《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同",
+   "source": "IT之家",
+   "published": "2026-12-20T07:18:59+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "3a98e0dcbd47bdf9999eb5687da07cb0096e9407": {
+   "title": "索尼 SIE 公布 2027 年 PS5 游戏阵容预热片，《直到黎明 2》《战神：劳菲》领衔",
+   "source": "IT之家",
+   "published": "2026-12-20T07:04:58+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "77b4b06d823b32e2855648d077eaf24b90d7671d": {
+   "title": "B站《三体短篇集：平行之境》世界观 PV 上线，定档 12 月 23 日开播",
+   "source": "IT之家",
+   "published": "2026-12-20T07:00:53+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "90a945c23a2cb8a7ff606e12997bd7383f2bf25c": {
+   "title": "The best gadgets to make traveling easier this holiday season",
+   "source": "TechCrunch",
+   "published": "2026-12-19T17:23:18+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "37494994dace4de3c460977c6c03f71b9bd7f11f": {
+   "title": "蔚来李斌：旅行车是轿车市场中最有希望挑战 BBA 市场地位的品类",
+   "source": "IT之家",
+   "published": "2026-12-20T06:55:05+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "32c04309af14addc934a06e304976d96c8bf1513": {
+   "title": "卡普空《洛克人：Dual Override》定档明年 4 月 23 日发售，PC 版要求 GTX 1650 显卡起步",
+   "source": "IT之家",
+   "published": "2026-12-20T06:53:35+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "c90be9c6827857ff37b4609752c6214d27f30c77": {
+   "title": "央视曝光虚假“海外直邮”乱象：宣称日韩直邮实际从青岛发货，中通回应全面自查自纠",
+   "source": "IT之家",
+   "published": "2026-12-20T06:41:00+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "da37edd42bb03905f8d19773e4cca2e7e9a22f7e": {
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T03:36:13+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "172f23d88cf2aa7de96ac25757440e685d7a0550": {
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T02:43:03+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "fecca32fc41b319b6eb5e9ae31ad25596641b1b6": {
+   "title": "Claudnt: A chatbot that refuses every request",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-20T02:16:33+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7eac8de141a8e079662b8f14614c91d86eca51f4": {
+   "title": "Brilliant computer chip Diné weaving",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T17:58:06+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "bd409acc9006fffe7155ee262b88c534d8f8c58a": {
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T15:15:45+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
+  },
+  "7f35fdb2e9c30952ff36b5ca670c5e1ead926338": {
+   "title": "What code looks like when you're blind",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-19T14:10:05+00:00",
+   "first_seen": "2026-12-20T13:01:49.442396+00:00"
   }
  },
- "updated": "2026-12-19T13:01:49.015153+00:00"
+ "updated": "2026-12-20T13:01:49.442396+00:00"
 }

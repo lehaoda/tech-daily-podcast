@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-20",
+ "weekday": "星期日",
+ "window_hours": 24,
+ "fetched_at": "2026-12-20T13:01:49.442396+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "银昕推出 4 口 USB-C 10Gbps 扩展卡 ECU08，可选支持 PD 3.0 版本",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/819.htm",
+   "published": "2026-12-20T12:35:50+00:00",
+   "age_hours": 0.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，SilverStone（银欣 / 银昕）近日推出了 PCIe AIC 新品 ECU08。这款扩展卡基于祥硕 ASM3142 芯片， 可将上行的 PCIe Gen3 \"×4\" 转换为 4 个 USB-C 10Gbps 下行接口 （不支持 DisplayPort Alt）。 IT之家注： 从 PCB 上的芯片来看， 该卡配备 1 颗 ASM3142 、 2 颗 VL822 。 ASM3142 上行只有 PCIe Gen3 ×2，下行只有 2 个 USB 10Gbps。这两个 USB 10Gbps 需通过 VL822 分别一分二为一对 USB 10Gbps，才能得到"
+  },
+  {
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "published": "2026-12-20T12:05:36+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius."
+  },
+  {
+   "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/812.htm",
+   "published": "2026-12-20T11:39:23+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16\" 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁 Swift Air 16 等个别款式达到了这样的轻量化程度。 LG gram Pro 2027 AI (16Z99V) 基于第 3 代酷睿 Ultra 处理器 \"Panther Lake\" （可选 Ultra X7），配备 2880×1800 OLED 抗反射屏幕，内置 71.34Whr 电池，外部提供 2 个 USB-C、2 个 USB-A、1 个 HDMI、"
+  },
+  {
+   "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/808.htm",
+   "published": "2026-12-20T11:19:40+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （IT之家注：现汇率约合 4.03 万亿元人民币） 。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元 （现汇率约合 8,727.55 亿元人民币） ，但预计今年将亏损约 450 亿美元 （现汇率约合 3,021.07 亿元人民币） 。因此，该公司不得不依赖贷款方、风险投资机构和战略合作伙伴来为其增长提供资金。 据知情人士透露，那些考虑向 Op"
+  },
+  {
+   "title": "Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/796.htm",
+   "published": "2026-12-20T10:09:33+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据外媒 Axios 昨天报道，Meta 宣布为 Muse 智能体推出“兴趣”（Interests）连接器， 允许 Muse 向 Facebook 和 Instagram 分享用户的兴趣和购物偏好摘要 ， 用于精准投放广告 。 IT之家从原报道获悉，现有 Muse 用户可自行选择是否开启该功能，但对于 Meta 账户中已有其他个人资料的新注册 Muse 用户，该功能将默认开启。 用户开启该功能后，Meta 可以利用开启前在 Muse 进行的历史对话。关闭后 Muse 会停止共享新信息，但此前已经获取的信息仍然可以继续使用。 Meta AI 产品负责人维沙尔 · "
+  },
+  {
+   "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/790.htm",
+   "published": "2026-12-20T10:02:48+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，优必选今日推出 Thinker-RSI 框架，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制：机器人在行动前预测世界变化，执行中根据实测结果纠错；智能体 Astra 可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。 据官方公布信息，Thinker-RSI 采用三层架构：S2 智能体层负责规划、记忆与检查，S1 技能层收纳 VLA、世界模型、Text2Motion 等全身与半身操作技能，S0 控制器负责底层执行。 框架核心为 双环递归自进化机制 ：Harness RSI 迭代完善校验标准"
+  },
+  {
+   "title": "2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/787.htm",
+   "published": "2026-12-20T09:52:14+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据微软官方安全博客 12 月 18 日消息，微软将面向全球的关键产品和服务迁移至混合密码体系的目标时间从 2029 年提前至 2027 年底 ，以应对 AI 加速的密码分析风险。 据官方公布信息，混合密码指将经典密码算法与后量子密码（PQC）算法同时并用，一种算法被削弱时，其余算法仍可保护数据；PQC 用于抵御未来量子计算机可能发起的攻击。 微软 Azure 首席技术官兼副首席信息安全官 Mark Russinovich 在博客中表示，前沿 AI 实验室的最新发现显示， AI 能够针对密码背后的数学找到新的攻击方式 ，现有经典密码算法出现关键弱点的风险随之上升"
+  },
+  {
+   "title": "Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/786.htm",
+   "published": "2026-12-20T09:49:19+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，谷歌 DeepMind 工程师 Philipp Schmid 昨日在 X 平台发文，谈及多款 Gemini 模型的定位，并透露团队正改进模型命名方式。 据IT之家此前报道 ，谷歌本周发布 Gemini Helium 模型，该产品主打高并发工作流、低成本，接替此前推出的 Gemini 4 Hydrogen。由于谷歌接连使用化学元素命名 AI 模型，且没有任何排列关系， 部分开发者开始吐槽称 ， 这些名称很难让人判断出哪个模型更强 / 成本更低 。 Philipp Schmid 表示，目前 Gemini 系列模型的定位是这样的： Gemini Helium（氦）："
+  },
+  {
+   "title": "任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/781.htm",
+   "published": "2026-12-20T09:26:05+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，据科技媒体 TechPower Up 今天报道，美国专利商标局（USPTO）近日公布一份任天堂的专利申请。这份文件描述了一种神经网络无损压缩方法， 为游戏中的每个文件或数据块单独训练小型专用神经网络 。 据介绍，该神经网络会逐个预测未来出现的字节，再由熵编码器记录预测值与实际值之间的偏差。然后解码器根据已储存的权重重建相同模型，一字不差地还原初始数据。 任天堂的这份专利并没有详细描述真实技术流程，但其核心原理在于： 借助微型模型（1KB-40KB 之间）压缩游戏数据 ， 进而将较大的数据压缩进容量较小的卡带 。 此前曾有传闻称，发行商每采购一张 64GB 容量"
+  },
+  {
+   "title": "Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/775.htm",
+   "published": "2026-12-20T08:40:54+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用程序。智能体能够自主完成应用构建、测试，并提供截图和录屏，方便开发者审查代码更改。该环境还支持 macOS、iPadOS 和 watchOS 应用开发。 同时，Grok Build 在 Linux 平台新增了嵌套虚拟化支持，可运行安卓模拟器"
+  },
+  {
+   "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/724.htm",
+   "published": "2026-12-20T07:09:23+00:00",
+   "age_hours": 5.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。 MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。 MITNC 在此基础上增加了排除条款， 将 Anthropic 及其关联方、员工，以及为其利益运行的 Claude、Claude Code 等产品列为排除对象 ，禁止其使用相关代码、论文、数据集、模型权重等成果进行训练、微调和评估"
+  },
+  {
+   "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/723.htm",
+   "published": "2026-12-20T07:06:09+00:00",
+   "age_hours": 5.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页版和移动版间无缝同步。用户还可以清晰了解资产配置、持仓集中度风险以及每日涨跌情况。 此外， 用户还可以围绕金融领域提出问题 ， 然后 AI 会生成回答并给出网页链接 ，深入分析市场趋势、对比不同股"
+  },
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "published": "2026-12-19T20:43:28+00:00",
+   "age_hours": 16.3,
+   "score": 6.5,
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "published": "2026-12-19T20:05:57+00:00",
+   "age_hours": 16.9,
+   "score": 6.5,
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+  },
+  {
+   "title": "美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/716.htm",
+   "published": "2026-12-20T06:49:52+00:00",
+   "age_hours": 6.2,
+   "score": 6.0,
+   "summary": "IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。 据介绍，用户只需要在移动端或桌面端 App 进入 Robinhood Muse 连接器、ChatGPT 插件或 Grok Bot 插件，然后按照提示完成操作，整个过程最快不到一分钟。 Robinhood 表示，其 MCP 交易功能的设计核心是让客户掌握控制权，IT之家附详情如下： 交易只能在专用"
+  },
+  {
+   "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/712.htm",
+   "published": "2026-12-20T06:22:41+00:00",
+   "age_hours": 6.7,
+   "score": 6.0,
+   "summary": "IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。 公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪恩（Kimora Dean）的女生“觉得除了 Gemini 之外，没有任何人值得信任”。 这起“迪恩诉谷歌案”与近年来针对科技公司提起的多起诉讼颇为相似，这些诉讼均指控相关公司的 AI 系统在某些情况下会诱使用户陷入极端消极的情绪和妄想之中"
+  },
+  {
+   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518009.html",
+   "published": "2026-12-19T15:56:44+00:00",
+   "age_hours": 21.1,
+   "score": 6.0,
+   "summary": "没拍到的东西，也能被AI猜出来了！"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-19T15:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 6.0,
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+  },
+  {
+   "title": "Of course AI can’t make GTA VI",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 6.0,
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i"
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/LEXUGE/robotic",
+   "published": "2026-12-20T12:37:23+00:00",
+   "age_hours": 0.4,
+   "score": 5.5,
+   "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 24 # Comments: 2"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15+00:00",
+   "age_hours": 1.0,
+   "score": 5.5,
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati"
+  },
+  {
+   "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/806.htm",
+   "published": "2026-12-20T10:57:00+00:00",
+   "age_hours": 2.1,
+   "score": 5.5,
+   "summary": "IT之家 12 月 20 日消息，据央视新闻报道，近日，按照工业和信息化部 6G 创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动 6G 工业场景技术试验，探索新一代通信网在工业领域的应用方向。 这次技术试验由中国移动依托武汉 TCL 空调工厂开展，试验在不改变工厂现有生产网络和生产运行体系的前提下，围绕工业控制、智能物流、数字孪生等方向开展相关技术验证和应用场景研究，为 6G 技术在真实行业环境中的研究探索提供实践条件。 技术人员在车间里调试 6G 终端原型样机和网络设备，关联试验装置与生产控制总线。 这个试验环境让生产线上的机械臂和机器人摆脱有线连接 ，实"
+  },
+  {
+   "title": "国产 6000 米级电动作业级无人遥控潜水器进入研制阶段",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/804.htm",
+   "published": "2026-12-20T10:37:16+00:00",
+   "age_hours": 2.4,
+   "score": 5.5,
+   "summary": "IT之家 12 月 20 日消息，据新华社报道，近日，申昊科技与鹭江创新实验室宣布共创新一代 AI 感知增强型 6000 米级电动作业级 ROV（无人遥控潜水器）“禹航”系列。 作业级 ROV 是深海科考与海洋工程的基础装备。IT之家获悉，正在研制的新一代“禹航”系列 AI 感知增强型 6000 米电动作业级 ROV， 末端功率可达 60kW 以上 ，搭载多台大推力磁耦合推进器， 整机有效载荷不小于 250kg ，具备高精度定深、定艏、定高及动力定位能力，将推动深海装备由单台样机突破迈向高可靠、规模化供给，支撑深海科考、海底工程等多元作业场景。 据介绍，该平台同时采用 AI 感知算法与精细化运"
+  },
+  {
+   "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/044/780.htm",
+   "published": "2026-12-20T09:19:57+00:00",
+   "age_hours": 3.7,
+   "score": 5.5,
+   "summary": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。 IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、音视频、车控、车设、车书等智能体，可识别模糊语义与复杂意图。官方海报列出的功能如下： 人设：三重性格、三款音色、两类回复风格可选；目前音色仅适用于百科查询、闲聊对话场景，导航、车控等场景暂不支持； 技能：推荐技能、场景模式、智慧物联多维度协同，支持自定义创建“我的技能”，其中推荐技能为原快捷指令 App； 记忆：声纹注册识别专属身份，记"
+  },
+  {
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "source": "Hacker News (frontpage)",
+   "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "published": "2026-12-20T07:51:46+00:00",
+   "age_hours": 5.2,
+   "score": 5.5,
+   "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 14 # Comments: 3"
+  }
+ ]
+}

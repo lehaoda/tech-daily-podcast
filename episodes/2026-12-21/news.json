@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-21",
+ "weekday": "星期一",
+ "window_hours": 24,
+ "fetched_at": "2026-12-21T13:01:41.060567+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "The six worst technologies of 2026",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+   "published": "2026-12-21T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolo"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "published": "2026-12-21T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang "
+  },
+  {
+   "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/360.htm",
+   "published": "2026-12-21T12:02:01+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，晚点 LatePost 今晚爆料，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制， DeepSeek 选择了按量计费 。 网页和 App 端默认免费 。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。 这将是 DeepSeek 成立以来， 首次向网页和 App 端的普通用户提供付费服务 。此前，DeepSeek 主要通过面向开发者的 API 调用收费。 IT之家附 DeepSeek 模型 API 价格如下： DeepS"
+  },
+  {
+   "title": "英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/326.htm",
+   "published": "2026-12-21T11:44:18+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，据科技媒体 Wccftech 今天报道，英特尔近期披露下一代 Crescent Island GPU 的详细信息，该系列产品最高配备 32 个 Xe3P 核心及 512GB 显存，面向数据中心场景。 IT之家从原报道获悉，英特尔上一次面向数据中心推出的同类产品是 Gaudi，当时号称能够与英伟达 Hopper 展开竞争。然而英特尔此后一直没能取得重大突破，对手英伟达、AMD 的产品已经领先了好几代。 英特尔 CEO 陈立武近期表示， 某单一客户已承诺采购价值约 22 亿美元 （IT之家注：现汇率约合 147.58 亿元人民币） 的 Crescent Islan"
+  },
+  {
+   "title": "谷歌确认：AI 编程平台 Antigravity 将推出手机版",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/302.htm",
+   "published": "2026-12-21T11:26:46+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）近日在 X 平台表示，他们已经向所有 Antigravity 用户推出远程智能体功能。后续有用户在评论区留言，询问能否出个手机版 Antigravity。 瓦伦 · 莫汉对此回应称：“很快就会推出。” 结合 Android Authority 报道，谷歌已经在 Play 商店上架了一款 Antigravity 应用，只不过是专为 Googlebook 笔记本设计，手机用户仍需要通过网页访问 Antigravity。 IT之家从原报道获悉，Antigravity 官网现已托管一份 App"
+  },
+  {
+   "title": "鸿海 52 年历史首度参加 CES，2027 年双展位秀 AI、机器人、电动交通",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/299.htm",
+   "published": "2026-12-21T11:08:24+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，鸿海 (Hong Hai, Foxconn) 今日宣布 明年将在企业成立 52 年来首次出席 CES 消费电子展 ，并在拉斯维加斯会展中心北馆与西馆各设置一个展位。 鸿海将在 CES 2027 上 展现该集团在 AI 和电动出行领域的垂直整合能力 ，展示 AI 如何真正落地、机器人如何在工业与医疗场域稳定运作、哪些软硬件整合应用正推动电动交通全面升级。 IT之家了解到， 鸿海的 CES 参展阵容涵盖旗下多家公司 ，包括亚湾超算（超算 / AI 云运营商）、富智康、鸿腾精密、工业富联。鸿海希望借此让更多人士了解其深厚的垂直整合与精密制造实力，如何支持着超级计算、"
+  },
+  {
+   "title": "奇瑞全新 QQ3 宁德版上市 10 天订单突破 8 千台，售 6.09 万元起",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/298.htm",
+   "published": "2026-12-21T11:06:51+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，奇瑞官方今天宣布， 全新 QQ3 宁德版上市 10 天 ， 订单突破 8000 台 。该车已在本月上市，售价 6.09 万元起，并在现有电芯方案之外增加宁德时代电芯可选，选装费用为 2000 元。 IT之家注意到，全新 QQ3 外观与内饰基本延续现款车型风格，细节有所调整。新车采用封闭式前格栅与两侧圆润大灯组合，尾部保留圆角矩形尾灯，与前脸形成呼应。 同时，该车采用环抱式座舱布局，配备 15.6 英寸 2.5K 中控屏，搭载高通骁龙 8155 芯片与 Carmind 智能体，支持 AI 自然语音交互、AI 绘画、智能车控等功能，并兼容 CarPlay、HiCa"
+  },
+  {
+   "title": "长城 GF 坦克 700 预告图公布：年底发布，起步就是 3.0T V6",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/297.htm",
+   "published": "2026-12-21T11:05:03+00:00",
+   "age_hours": 1.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，长城汽车 CTO 吴会肖今日发布了 GF 坦克 700 预告图，该车为坦克 GF 序列首款车型。 从图片来看，新车整体采用哑光黑主色调，搭配大量金色元素与碳纤维部件；大灯采用环形日行灯，灯芯内部带有 GF 专属星芒标识；机盖配有金色碳纤维装饰盖板，前脸延续坦克标志性方正格栅。 IT之家注意到，长城汽车坦克品牌 CEO 谷玉坤此前表示，GF 全称是 Great Faith，坚定的信仰，是坦克品牌的 豪华性能产品序列 ，可以理解为 坦克最高水平的车型 。 GF 序列 起步就是 3.0T V6 。但大家也不要只盯着这个 3.0T 的 V6，我们还有很多让大家兴奋的期"
+  },
+  {
+   "title": "Linux 7.4 稳定版发布，AMD 显卡默认开启 HDMI 2.1",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/293.htm",
+   "published": "2026-12-21T10:48:51+00:00",
+   "age_hours": 2.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，当地时间 12 月 20 日，Linux 7.4 稳定版内核发布，成为 2026 年的最后一个内核版本。 据 Phoronix 报道，2026 年的 LTS 版本目前尚未正式宣布，但 Greg KH（格雷格 · 克罗亚-哈特曼）此前曾表示 Linux 7.3 可能会成为 LTS 版本 。 Linux 7.4 默认启用 AMD GPU HDMI 2.1 支持、用于提升 AMD APU 性能的 AMD PerfOpt，以及针对即将推出的 Zen 6 锐龙客户端平台的更多设备驱动支持。 Linux 7.4 还初步支持了苹果 M4 和 A18 Pro。不过与 M3 的"
+  },
+  {
+   "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/288.htm",
+   "published": "2026-12-21T10:28:15+00:00",
+   "age_hours": 2.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，汤臣倍健今日发布公告称，公司及子公司投资标的因 Moonshot AI Ltd 股权架构重组变更为北京月之暗面科技股份有限公司，投资金额及持股比例未变。公司已正式签署 F 轮《增资协议》， 以 7,000 万元认购标的公司 F 轮股份，完成后合计持有标的公司 0.13% 股权 。 汤臣倍健表示，本次投资进展不会对公司生产经营产生重大影响。 IT之家查询公开资料获悉，汤臣倍健是国内膳食补充剂品牌，产品线覆盖维生素、矿物质、蛋白粉、护肝、关节养护、褪黑素等多个品类。 据彭博社今年 10 月报道 ，知情人士消息，月之暗面（Moonshot AI）已经完成上市前最后一"
+  },
+  {
+   "title": "腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/233.htm",
+   "published": "2026-12-21T09:59:48+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，腾讯混元今日宣布，Hy4.1 flash 已经完成研发， 即日起开放公测体验申请 。 Hy4.1 flash 是腾讯混元最新研发的轻量级模型，尤其适用于日常办公任务等生产力场景。在维持较小模型尺寸等前提下，模型性能与推理效率取得了更好的平衡： 在日常办公任务上，Hy4.1 flash 相比 Hy4 flash 显著提升，并且以 1/12 的成本略好于 Hy4 。 使用方式： 前往官网下载并安装 WorkBuddy 注册并登录。 选择模型：Hy4 flash dev（只有申请成功的用户可见）。 测试方向：任务完成情况、Agent 能力、前端生成能力、办公任务均可"
+  },
+  {
+   "title": "Z990 高阶 ATX 主板：微星、华擎分别预热 MEG ACE、Taichi Creator",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/230.htm",
+   "published": "2026-12-21T09:56:25+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，主板制造商微星 (MSI)、华擎 (ASRock) 近日分别对自家英特尔 Z990 芯片组高阶 ATX 主板 MEG ACE、Taichi Creator 进行了预热，从中可以发现不少产品细节。 微星 MEG Z990 ACE 作为微星全产品线次旗舰和定位最高的 ATX 主板， MEG Z990 ACE 延续了系列传统的“黑金战神”设计语言 ，整体风格更显低调内敛。 可以看到该主板采用 2L-ILM 双杠杆独立压接结构，配备 4 条内存插槽、至少 2 条金属加固 PCIe 插槽，主 PCIe 插槽配备按键式快拆，右上方供电散热装甲与主 M.2 散热装甲的灯效交"
+  },
+  {
+   "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/217.htm",
+   "published": "2026-12-21T09:48:42+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，OpenRouter 最新测算显示，12 月 14 日至 12 月 20 日（上周）全球 AI 大模型总调用量 308 万亿 Token，环比增 23.20%。 其中，中国模型周调用量 192.63 万亿 Token，环比增 47.21%，居全球首位；同期美国 AI 大模型周调用量为 26.88 万亿 Token，环比下滑 22.09%。中国大模型周调用量继续稳居全球首位，且整体体量是美国模型的 7 倍以上。 上周，全球调用量排名前五的模型中，中国 AI 大模型占据四席。其中，12 月 14 日发布的 DeepSeek V4.1 Flash 1214 上线首周"
+  },
+  {
+   "title": "三星 Galaxy Z Flip7 国行版折叠屏推送 One UI 9.0 大版本更新，支持外屏即时简报等",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/210.htm",
+   "published": "2026-12-21T09:45:45+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，三星 Galaxy Z Flip7 国行版今日推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能。与三星 Galaxy S25 系列不同的是，该机对外屏功能也进行了升级。 升级后，该机外屏可以显示 个性化的即时简报 且全天内容不断更新。用户还可以添加自己喜欢的应用程序，便于快速访问。 在外屏上打开更多应用程序，在外屏上向上滑动以查看可用的应用程序，然后选择用户要打开的应用程序。用户还可以使用 GoodLock 让更多应用程序可以在外屏上使用。用户可以在外屏上打开“最近使用”界面，以切换到另一个应用程序或返回之前使用的应用"
+  },
+  {
+   "title": "世界第三大晶圆制造商环球晶圆：2027 年 12\"、8\"、6\" 等产能全数售罄",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/200.htm",
+   "published": "2026-12-21T09:28:49+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，世界第三大晶圆制造商环球晶圆 (GlobalWafers) 董事长徐秀兰今天表示， 市场对晶圆的需求强于预期 ，2027 年的 12 英寸、8 英寸、6 英寸等产能已全数售罄。 作为半导体制造的关键原材料，晶圆投片量在很大程度上影响着最终芯片的产出规模。 提前售罄的晶圆产能意味着市场整体仍处于供小于求态势 。8 英寸、6 英寸晶圆的良好行情也得益于核心 AI 芯片扩产引发的外溢效应。 徐秀兰提到，尽管人工智能产业近期遭遇一系列乱流，但下游客户的需求并未受到影响； 前一年底即提前售罄产能的情况相当罕见 ，需求最为旺盛的当属先进逻辑制程和内存领域；由于原材料和电价"
+  },
+  {
+   "title": "创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/196.htm",
+   "published": "2026-12-21T09:22:31+00:00",
+   "age_hours": 3.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，据韩国经济新闻今日报道，三星电子计划投入超过 20 万亿韩元 （IT之家注：现汇率约合 1,001.4 亿元人民币） ，用于建设第七代高带宽内存（HBM4E）的生产线，该产品预计将于明年上半年正式问世。此项投资规模巨大，月产能可达 16 万片晶圆， 创下同类投资之最 （按单一工艺标准计算的最大规模投资）。 报道称三星的战略意图在于，依托今年凭借第六代（HBM4）产品所重获的技术竞争优势，结合超大规模的产能，从而在下一代人工智能内存市场中占据领先地位。 业内人士 21 日透露，三星电子计划在其位于京畿道平泽市的 P4 和 P5 半导体工厂内，新建用于生产 10 "
+  },
+  {
+   "title": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/195.htm",
+   "published": "2026-12-21T09:15:19+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，本次升级带来盖乐世 AI、效率提升与多任务处理、隐私安全、三星健康、Bixby 及辅助功能等多项改进。 盖乐世 AI 方面，更新新增专属直拍功能， 可自动跟随视频中选择的人物 ，并剪掉视频其余内容；对话模式下可在交谈的同时滚动查看整个对话；通话期间可在通话屏幕上查看与当前通话相关的事件和其他信息。 效率与多任务方面，快捷面板控件可更自由地重新排列和自定义， 可更改亮度和音量滑块以及媒体播放器大小 ，还可将声音模式按钮与音量滑块分开。 隐私与安全方面，长按音量下键和侧面按钮、或点击快捷"
+  },
+  {
+   "title": "小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/194.htm",
+   "published": "2026-12-21T09:13:41+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与 AI”共生的社会装进手机里。 这一次，以 小团子 之名。 由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了 全新消费级 AI 产品小团子 App ，目前安卓版已在各应用商店上架，iOS 版预计元旦后推出。 在 Agents 争先恐后组团干活的今天，李笛这次想让 Agents 组团和人一起过日子。 写代码、做 PPT、搞研究之余，这群 Agent 有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。 自由到什么程度呢？它们甚至拥有你 AI 团队里的成员任免权。 在小团子 App 里，从"
+  },
+  {
+   "title": "消息称日本政府拟为先进芯片、模型“国家队”编列约 1.9 万亿日元 2027 财年支持预算",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/190.htm",
+   "published": "2026-12-21T09:07:18+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，日本媒体《读卖新闻》当地时间 19 日报道称，日本政府计划在其 2027 财年预算草案中 为先进芯片制造商 Rapidus、先进模型开发商 Noetra 合计编列约 1.9 万亿日元 （IT之家注：现汇率约合 787.8 亿元人民币） 的支持预算 。 图源：Pexels IT之家了解到， 涉及 Rapidus 的预算包含 3 个部分 ， 合计约 1.05 万亿日元 ：3,525 亿日元用于支持目标同财年量产的 2nm 工艺；通过日本信息处理推进机构对企业进行 1,500 亿日元的财政投融资；另有 5,500 亿日元则属于临时融资担保，旨在确保 Rapidus "
+  },
+  {
+   "title": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "published": "2026-12-21T08:56:39+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，据易车今日报道，智己 LS9 获批 L4 级自动驾驶城区道路测试牌照。智己 LS9 于 12 月 17 日上市，包含四款车型，上市权益价区间 31.98-36.98 万元。新车搭载 Momenta 世界模型三激光。 IT之家查询获悉，全新智己 LS9 智驾硬件全系一致：1 颗 520 线前向激光雷达加 2 颗侧向补盲激光雷达，构成三激光感知方案；计算平台为英伟达 Thor 芯片，算力 700 TOPS；搭载 Momenta 世界模型驱动的 IM AD Zeta，支持端到端全场景领航辅助。 座舱方面，新车换装 30 英寸 6K 贯穿一体屏，预装 IM AIOS "
+  },
+  {
+   "title": "iKKO 预热 MindOne II 方形小手机：补齐上代缺失的 5G 通信",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/168.htm",
+   "published": "2026-12-21T08:13:05+00:00",
+   "age_hours": 4.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 21 日消息，iKKO 官方昨日在 X 平台预热 MindOne II 方形小手机，该机相比上代机型将补齐 5G 通信功能，发布时间、定价暂未公布。 IT之家了解到，初代 iKKO Mind One AI 小手机发布于 2025 年，该机主打迷你外观，整合 AI 助手，还能安装全键盘保护壳， 国内销售的均为 Pro 版机型 ，8GB 内存 + 256GB 存储定价 2899 元。 iKKO 目前并未表明二代机型的处理器型号，仅表示其搭载今年的“最新芯片”。从官方发布的预热图片我们可以看到，该机的摄像头闪光灯旁边多出了一个黑色元器件，保留了翻转式摄像头设计。 此外，iKKO "
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "published": "2026-12-21T01:00:00+00:00",
+   "age_hours": 12.0,
+   "score": 6.5,
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "published": "2026-12-20T17:26:34+00:00",
+   "age_hours": 19.6,
+   "score": 6.5,
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published": "2026-12-20T16:10:00+00:00",
+   "age_hours": 20.9,
+   "score": 6.5,
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518200.html",
+   "published": "2026-12-20T13:21:15+00:00",
+   "age_hours": 23.7,
+   "score": 6.0,
+   "summary": "模型与硬件的协同边界，正在被重新定义"
+  }
+ ]
+}

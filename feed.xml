@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:05:02 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:05:06 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-21 · 第48期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>消息称 DeepSeek 将首次向普通用户收费，采用按量计费 | IT之家 <a href="https://www.ithome.com/1/045/360.htm">消息称 DeepSeek 将首次向普通用户收费，采用按量计费 | IT之家</a></li><li>DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周"吃掉"百万亿 Token | IT之家 <a href="https://www.ithome.com/1/045/217.htm">DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周"吃掉"百万亿 Token | IT之家</a></li><li>英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU | IT之家 <a href="https://www.ithome.com/1/045/326.htm">英特尔 CEO 陈立武：单一客户已承诺采购近 22 亿美元 Crescent Island GPU | IT之家</a></li><li>创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线 | IT之家 <a href="https://www.ithome.com/1/045/196.htm">创同类投资规模之最，消息称三星将投超 20 万亿韩元用于 HBM4E 产线 | IT之家</a></li><li>世界第三大晶圆制造商环球晶圆：2027 年 12"、8"、6" 等产能全数售罄 | IT之家 <a href="https://www.ithome.com/1/045/200.htm">世界第三大晶圆制造商环球晶圆：2027 年 12"、8"、6" 等产能全数售罄 | IT之家</a></li><li>消息称日本政府拟为先进芯片、模型"国家队"编列约 1.9 万亿日元 2027 财年支持预算 | IT之家 <a href="https://www.ithome.com/1/045/190.htm">消息称日本政府拟为先进芯片、模型"国家队"编列约 1.9 万亿日元 2027 财年支持预算 | IT之家</a></li><li>腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4 | IT之家 <a href="https://www.ithome.com/1/045/233.htm">腾讯混元 Hy4.1 flash 开放公测，以 1/12 的成本略好于 Hy4 | IT之家</a></li><li>蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份 | IT之家 <a href="https://www.ithome.com/1/045/288.htm">蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份 | IT之家</a></li><li>小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+ | IT之家 <a href="https://www.ithome.com/1/045/194.htm">小冰之父李笛新作实测：4B 端侧模型搭多智能体 Harness，30 日留存跑出 40%+ | IT之家</a></li><li>Timothée Chalamet closes SNL with a plea for AI guardrails | TechCrunch <a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">Timothée Chalamet closes SNL with a plea for AI guardrails |</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-21</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 07:05:06 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-21.m4a" type="audio/mp4" length="2499837"/>
+    <itunes:duration>281</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-20 · 第47期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年 | IT之家 <a href="https://www.ithome.com/1/044/808.htm">OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年 | IT之家</a></li><li>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">OpenAI claims to have solved another prestigious Millennium </a></li><li>2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险 | IT之家 <a href="https://www.ithome.com/1/044/787.htm">2029 提前至 2027 年底：微软宣布关键产品服务转入混合密码，应对 AI 密码分析风险 | IT之家</a></li><li>谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走 | IT之家 <a href="https://www.ithome.com/1/044/712.htm">谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走 | IT之家</a></li><li>Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告 | IT之家 <a href="https://www.ithome.com/1/044/796.htm">Meta 将为 Muse 智能体推出“兴趣”连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化</a></li><li>开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果 | IT之家 <a href="https://www.ithome.com/1/044/724.htm">开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果 | IT之家</a></li><li>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">Is Anthropic restricting AI research for safety — or to ‘kne</a></li><li>美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等 | IT之家 <a href="https://www.ithome.com/1/044/716.htm">美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等 | IT之家</a></li><li>Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进 | IT之家 <a href="https://www.ithome.com/1/044/786.htm">Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进 | IT之家</a></li><li>任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力 | IT之家 <a href="https://www.ithome.com/1/044/781.htm">任天堂新专利曝光：用神经网络无损压缩游戏数据，有望缓解卡带成本压力 | IT之家</a></li><li>比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能 | IT之家 <a href="https://www.ithome.com/1/044/780.htm">比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Wed, 02 Dec 2026 07:07:10 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-02.m4a" type="audio/mp4" length="2394495"/>
     <itunes:duration>274</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-01 · 第28期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Anthropic's bombshell cryptography breakthrough is kind of fine, actually | MIT Technology Review <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Anthropic's bombshell cryptography breakthrough is kind of f</a></li><li>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位 <a href="https://www.qbitai.com/2026/12/514115.html">密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 | 量子位</a></li><li>英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家 <a href="https://www.ithome.com/1/035/306.htm">英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线 | IT之家</a></li><li>英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家 <a href="https://www.ithome.com/1/035/216.htm">英伟达 Cerebras 牵手，共推异构 AI 推理算力组合 | IT之家</a></li><li>英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家 <a href="https://www.ithome.com/1/035/218.htm">英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位 | IT之家</a></li><li>把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位 <a href="https://www.qbitai.com/2026/12/514133.html">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 | 量子位</a></li><li>GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位 <a href="https://www.qbitai.com/2026/12/514127.html">GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 | 量子位</a></li><li>Valve cancels indie game showcase amid a deluge of AI slop | The Verge <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">Valve cancels indie game showcase amid a deluge of AI slop |</a></li><li>民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家 <a href="https://www.ithome.com/1/035/188.htm">民众抵制声浪持续，英国政府考虑限制智能眼镜销售 | IT之家</a></li><li>消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家 <a href="https://www.ithome.com/1/035/201.htm">消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND | IT之家</a></li><li>India leads Soket's $27M round after VCs balked at its AI model ambitions | TechCrunch <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">India leads Soket's $27M round after VCs balked at its AI mo</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-01</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 07:08:32 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-01.m4a" type="audio/mp4" length="2453618"/>
-    <itunes:duration>283</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

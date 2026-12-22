@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-22",
+ "weekday": "星期二",
+ "window_hours": 24,
+ "fetched_at": "2026-12-22T13:01:41.593773+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "Introducing OpenAI Voyager",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 7.5,
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "published": "2026-12-22T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf"
+  },
+  {
+   "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518786.html",
+   "published": "2026-12-22T06:31:15+00:00",
+   "age_hours": 6.5,
+   "score": 7.0,
+   "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+  },
+  {
+   "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518693.html",
+   "published": "2026-12-22T03:30:30+00:00",
+   "age_hours": 9.5,
+   "score": 7.0,
+   "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。"
+  },
+  {
+   "title": "美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/935.htm",
+   "published": "2026-12-22T12:31:01+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关风险的监管和执法，以保护美国及民众的合法权益。 据美联社报道，这份备忘录共 19 页，由美国联邦贸易委员会（FTC）主席安德鲁・弗格森牵头撰写（IT之家注：弗格森同时担任白宫 SI 工作组副主席），司法部等多个联邦机构参与了相关工作。 备忘录指出，现有联邦法律法规已经为应对多种人工智能相关风险提供了法律依据，涵盖个人权利保护、人身安全以及人工智能模型和相关应用可能"
+  },
+  {
+   "title": "消息称京东注资追觅“经中间人牵线”，投资金额约 20 亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/930.htm",
+   "published": "2026-12-22T12:16:21+00:00",
+   "age_hours": 0.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据蓝鲸新闻报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前就已敲定。至于具体投资金额，该 媒体援引知情人士称“大概约为 20 亿元” 。 IT之家获悉，追觅主营业务市场主要在海外。追觅称，其海外收入占比近 80%，截至今年 7 月，追觅扫地机器人、洗地机、吸尘器三大智能清洁品类全球累计出货量突破 4000 万台。截至今年 8 月，追觅洗地机全球累计出货量突破 1000 万台，在近 20 个国家取得市场份额第一。"
+  },
+  {
+   "title": "The smart home in 2026 was all talk",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+   "published": "2026-12-22T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. T"
+  },
+  {
+   "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/919.htm",
+   "published": "2026-12-22T11:53:09+00:00",
+   "age_hours": 1.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，华为星芒品牌总经理刘赫发文称，为了方便大家在年底出行旅游，华为特意为星芒用户准备了一份回馈礼。 2027 年 2 月 28 日 24:00 前购买 OSTA O1 Pro 的用户，均可领取 1 个华为冰糖全能充电器（Max 66W，白色，不含数据线）。不过，具体领取时间和路径预计于 2027 年 1 月确认。 刘赫同时提醒，前期首销用户的 6 个月积分赠送已陆续推送提醒短信，符合活动要求但未收到通知的用户可通过私信反馈。 OSTA O1 Pro 是华为全新子品牌“星芒”于 2026 年 11 月发布的首款鸿蒙 AI 手机，搭载麒麟 9030S 芯片与 Harm"
+  },
+  {
+   "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/916.htm",
+   "published": "2026-12-22T11:45:39+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，谷歌旗下 AI 助手 Gemini 也已经开始区分忙时和闲时。有网友晒出 Gemini 客户端弹窗截图，显示其正在测试限时提高用户使用额度的机制。在特定时段内，用户可以享受更高额度，用于提问、创作及处理更多事务。 从网友分享的截图来看，Gemini 客户端弹窗标题为“限时畅享更高用量限额”，具体提示为：“中午 12 点至晚上 10 点 PT 期间，享受更高限额，尽情提问、创作及处理更多事务。” IT之家注：按照当前太平洋标准时间（PST，UTC-8）计算，上述时段对应北京时间凌晨 4:00 至下午 14:00，用户有望获得临时提高的使用额度。 目前，这项功能仍"
+  },
+  {
+   "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518834.html",
+   "published": "2026-12-22T11:40:54+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "WALL-B具身通用模型撑起复杂任务"
+  },
+  {
+   "title": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/910.htm",
+   "published": "2026-12-22T11:15:20+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。 据介绍，Kimi K3.2 Flash 面向高频任务场景， 在性能、速度和成本之间提供了均衡的选择 。豆包工作已在此前支持 DeepSeek V4.1 Flash、GLM-5.4、MiniMax M4、Seed 2.2 Turbo 等多款模型。 IT之家此前报道 ，月之暗面今日发布 Kimi 3.2 Flash 模型，这是月之暗面的首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入。 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任"
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "published": "2026-12-22T10:41:22+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio"
+  },
+  {
+   "title": "腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/892.htm",
+   "published": "2026-12-22T10:34:01+00:00",
+   "age_hours": 2.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，腾讯混元今日宣布推出 Hy World 3。输入一段文字、一张或多张参考图，或是一幅全景图， Hy World 3 就能生成可漫游 、 可编辑的三维世界 。 IT之家从腾讯官网获悉，Hy World 3 支持文字、单张或多张参考图片、全景图等输入，还能用 Agent 辅助拆分场景组件、替换 3D 资产。 在技术演示中，官方首先生成一张 8K 全景图，合成不同视角的画面。基于相机索引的旋转位置编码（RoPE）能够帮助模型识别此前见过的视角，即使相隔数百帧也能再次认出。模型仅需一次前向传播即可生成初始 3D 高斯场景，利用修复后的全景图对场景优化，减少模糊和重影。"
+  },
+  {
+   "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/889.htm",
+   "published": "2026-12-22T10:28:03+00:00",
+   "age_hours": 2.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，Anthropic 旗下 Claude Code 的创作者 Boris Cherny 提出，“软件奇点”（Software Singularity）已经到来。 他认为，软件开发已经进入一个新的阶段：AI 将想法转化为可运行软件的速度，已经快于人类决定下一步开发什么的速度。 Cherny 于当地时间 12 月 21 日在个人博客发文阐述了这一观点。他认为，这种变化并不要求机器的智能超越人类，只要 AI 能够以足够快的速度完成软件开发，人类的构思和决策能力就可能成为新的瓶颈。他还表示，这或许是更广泛的奇点正在形成的第一个迹象。 Cherny 将编程发展划分为三个阶"
+  },
+  {
+   "title": "腾讯首个金融 Personal Agent 将于 12 月底推出，名为 Rena 览财、面向个人投资者",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/884.htm",
+   "published": "2026-12-22T10:11:15+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，据蓝鲸新闻今天报道，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。 IT之家查询互联网公开资料获悉，Rena 览财曾在 10 月以金融 AI Agent 开放公测，此次正式发布的产品定位将升级为金融 Personal Agent， 并推出独立 App ， 主要面向个人投资者 ，帮助用户更高效地获取和理解金融信息。 杨春雪介绍道，Rena 览财将提供每日速读、公司一页纸、观察清单等功能，用户可以通过个性化播客获取与自身关注方向相关的市场信息，针对财报数据、公司业务变"
+  },
+  {
+   "title": "华硕 ROG 龙鳞 2 Ace Mini 鼠标开售：799~899 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/869.htm",
+   "published": "2026-12-22T10:00:09+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 鼠标新品龙鳞 2 ACE Mini (Harpe 2 Ace Mini) 即将于今晚 20:00 发售。 该型号由华硕与《无畏契约》世界冠军选手 Max \"Demon1\" Mazanov 共同打造， 采用面向抓握与指握用户的紧凑型半对称模具 ，常规四色首发价 799 元、\"Demon1\" 联名款则是 899 元。 天猫 ROG 龙鳞 2 ACE Mini 鼠标 799 元起 直达链接 龙鳞 2 Ace Mini 三维 118.2 × 61.3 × 40.2 (mm)，质量 47g； 配备 ROG AimPoint Pr"
+  },
+  {
+   "title": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/866.htm",
+   "published": "2026-12-22T09:59:18+00:00",
+   "age_hours": 3.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据《财经》杂志报道，追觅至少从 11 月（上月）起就在接触京东，不过交易方案复杂，因此花了一段时间谈判。有追觅人士透露， 此前京东以折扣价回收了追觅在国内的库存，包括扫地机和洗地机在内的智能清洁家电 。 目前，在京东商城购买的追觅洗地机价格低至 799 元，此前追觅洗地机价格大多超过千元。该人士称， 京东已经支付回收这批库存的资金 。 IT之家获悉，追觅主营业务市场主要在海外。追觅称，其海外收入占比近 80%，截至今年 7 月，追觅扫地机器人、洗地机、吸尘器三大智能清洁"
+  },
+  {
+   "title": "韩国运营商 LG U+ 推出 MOONO Phone 3 儿童专用手机，基于三星 Galaxy A17 LTE 打造",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/817.htm",
+   "published": "2026-12-22T09:30:18+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，韩国运营商 LG U+ 宣布将于 12 月 23 日在当地推出儿童专用智能手机 MOONO Phone 3。该机基于三星 Galaxy A17 LTE 手机打造，提供儿童位置查询、手机使用管理、AI 疑似有害图片提醒及教育内容服务，售价 35.2 万韩元 （IT之家注：现汇率约合 1,760 元人民币） 。 据介绍，该机采用 LG U+ 自有角色 MOONO 专属主题，主打 Kiwi Guard 儿童守护服务，家长通过配套应用能够查看孩子的当前位置和移动路线，还可将学校、补习班等常去地点设置为安全区域，在孩子到达或离开相关区域时接收提醒。 此外，当 AI 在孩"
+  },
+  {
+   "title": "京东集团宣布向追觅科技注资",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/808.htm",
+   "published": "2026-12-22T09:11:53+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示， 追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响 。此次注资系京东在完成尽调后作出。 京东在声明中称， 追觅在高速数字马达、智能算法及仿生机械结构等领域已沉淀一批自主专利 。第三方数据显示，追觅海外营收占比近八成，业务覆盖 120 多个国家，海外线下网点超 1 万家，扫地机器人等产品全球市占率居前。 京东将调用海外仓、跨境履约及供应链数字化能力介入协同 。 IT之家附公告原文如下： 京东集团关于助力追觅"
+  },
+  {
+   "title": "黄仁勋复职英伟达 CEO 后首次接受专访：我对自己犯下的错误感到惭愧",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/806.htm",
+   "published": "2026-12-22T08:59:15+00:00",
+   "age_hours": 4.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，美国科技、AI 领域播客 No PriorsPod 今日放出了黄仁勋专访的前瞻预告， 这是黄仁勋复职英伟达 CEO 后首次接受专访 ，完整版节目将在当地时间 12 月 22 日上线。 IT之家注意到， 黄仁勋这次依旧是穿夹克出场 ，没有穿皮衣。他在视频中表示：“我深感谦卑。我曾在个人生活中犯下严重错误，我对妻子不忠， 我对自己的出轨行为感到羞愧 ，我伤害了妻子、家人，伤害了这个世界上我最爱的人。” “考虑到英伟达所处的地位， 我犯下错误的影响远超个人范畴 。结果是我伤害了公司、员工，伤害了那么多与我一起辛勤付出、共同建立这家公司的人。我还伤害了美国公众，那些一"
+  },
+  {
+   "title": "自变量发布新一代通用服务机器人“椰仔”：搭载旗舰具身模型，覆盖多元场景",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/802.htm",
+   "published": "2026-12-22T08:47:59+00:00",
+   "age_hours": 4.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，今日，自变量机器人（X Square Robot）发布了新一代通用服务机器人“椰仔”（XCOCOBOT）。 该产品采用轮式双臂构型，面向酒店、康养机构、文旅场馆及服务式公寓等商用生活服务场景，是自变量首款原生搭载其具身基础模型 WALL-B 的服务型机器人。 据公开信息，自变量机器人 2023 年底在深圳创立，公司在 2026 年内连续完成 B 轮至 C 轮多轮融资，投资方包括字节跳动、小米、阿里云、美团、红杉中国等，估值突破 200 亿元。 WALL-B 模型于 2026 年 4 月首次公开，采用世界统一模型（WUM）架构，在同一神经网络中联合训练视觉、语言"
+  },
+  {
+   "title": "华硕 a 豆智能豆叮 AI 玩偶上架：内置雷达感知系统，接入两款大模型，499 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/045/801.htm",
+   "published": "2026-12-22T08:46:08+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 22 日消息，华硕现已在京东上架 a 豆智能豆叮 AI 玩偶，该产品号称是一款“主动交互型 AI 毛绒机器人”，面向 16 岁及以上人群， 定价为 499 元 。 京东 华硕 a 豆智能豆叮 AI 玩偶 499 元 直达链接 该产品整体造型尺寸为 143 x 136 x 140mm，重量约 230g。其内置雷达感知系统，可实现人体靠近主动问候；其“额头”“双手”“双脚”提供五点触摸 / 六轴动作感知，可识别拿起、放下和轻摇动作，实现多感官反馈。 该产品接入阿里云端大模型与 Minimax 语音模型，购买起可获赠价值 199 元的 365 天无限精力值。产品内置 3200mA"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55:48+00:00",
+   "age_hours": 15.1,
+   "score": 6.5,
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
+  {
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "published": "2026-12-21T21:31:09+00:00",
+   "age_hours": 15.5,
+   "score": 6.5,
+   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "2026-12-21T20:14:47+00:00",
+   "age_hours": 16.8,
+   "score": 6.5,
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+  }
+ ]
+}

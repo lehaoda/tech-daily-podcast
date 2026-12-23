@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-23",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-23T13:01:05.436520+00:00",
+ "failed_feeds": [
+  "Hacker News (frontpage): fetch error: URLError: <urlopen error [Errno 54] Connection reset by peer>"
+ ],
+ "candidates": [
+  {
+   "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519067.html",
+   "published": "2026-12-23T10:32:35+00:00",
+   "age_hours": 2.5,
+   "score": 7.5,
+   "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "OpenAI Blog",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00+00:00",
+   "age_hours": 18.0,
+   "score": 7.5,
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+   "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/518946.html",
+   "published": "2026-12-23T04:53:46+00:00",
+   "age_hours": 8.1,
+   "score": 7.0,
+   "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
+  },
+  {
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "published": "2026-12-23T12:30:00+00:00",
+   "age_hours": 0.5,
+   "score": 6.5,
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid"
+  },
+  {
+   "title": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/560.htm",
+   "published": "2026-12-23T12:23:02+00:00",
+   "age_hours": 0.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，商汤科技今日正式发布轻量级开源全模态决策与定位模型商汤日日新 SenseNova Decision 4B。 据介绍，SenseNova Decision 模型更专注于信息理解、判断和决策，能够根据输入的文本、图像等信息，快速输出判断结果、分类选项、目标位置或操作指令，核心特点是： 快、准、便宜。 快： 毫秒级响应，直接输出决策结果，减少冗长的文本生成过程。 准： 具备较强的语义理解和判断能力，支持开放语义分类、目标检测等任务。 便宜： 4B 轻量级模型，支持消费级显卡本地部署，API 调用成本低。 在 Decision Index 0.4.1 中， Sense"
+  },
+  {
+   "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/558.htm",
+   "published": "2026-12-23T12:09:08+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据 CNBC 报道，英伟达在 2026 年大幅强化了其投资策略，不仅为人工智能基础设施项目提供财务担保，还在 2026 年投入了至少 700 亿美元 （IT之家注：现汇率约合 4,698.68 亿元人民币） ，主要投向处于 AI 热潮中的企业。这一系列举措巩固了英伟达作为行业芯片供应商及核心融资引擎的地位， 使其获得了“AI 央行”的称号 。 Dealroom 数据显示，2026 年英伟达参与了 148 轮企业融资，较 2025 年的 97 轮大幅增长。根据英伟达 12 月 9 日提交的文件（Form 10-Q），在 2027 财年前九个月（2026 年 1 "
+  },
+  {
+   "title": "Ars Technica's top video games of 2026",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+   "published": "2026-12-23T12:00:48+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Wait, were there games released this year that weren't GTA VI ?"
+  },
+  {
+   "title": "No human in the loop",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "published": "2026-12-23T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y"
+  },
+  {
+   "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/557.htm",
+   "published": "2026-12-23T11:58:44+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，技嘉宣布将推出搭载 AMD 下一代 Ryzen AI 处理器的 AORUS Master 游戏笔记本电脑，并计划于 2027 年 1 月 5 日通过线上活动正式展示这款新品。 据 VideoCardz 等科技媒体此前报道，AMD 下一代 Ryzen AI 500 系列预计采用 Zen 6 架构，代号 Medusa Point。不过，AMD 尚未正式公布该系列的零售型号及完整规格。 在此之前，一款疑似 Medusa Point 的 22 核心 44 线程的 ES 处理器已经现身 Geekbench。该处理器在 Geekbench 6 中取得单核 3105 分、多"
+  },
+  {
+   "title": "为苹果芯片 Mac 适配 Linux：开源项目 Aurora Silicon 测试版发布，支持 M1-M6",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/553.htm",
+   "published": "2026-12-23T11:49:24+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据外媒 Phoronix 昨天报道，为 Apple Silicon Mac 移植 Linux 的项目 Aurora Silicon 现已迎来 Beta 测试版本， 可为 M1-M6 芯片的苹果 Mac 计算机带来 Linux 原生支持 。 作为参考，Linux 内核主线仅对苹果 M1、M2 芯片提供较为完善的支持，开源社区较为知名的项目 Asahi Linux 适配到 M3，而 Aurora Silicon 在 AI 编程的帮助下，已初步实现 M5、M6 的支持。 该项目采用自行开发的 Vulkan 和 OpenGL 图形驱动，支持运行 x86 架构应用程序，"
+  },
+  {
+   "title": "This $99 phone has a vibe-codable OS",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "published": "2026-12-23T10:39:56+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi"
+  },
+  {
+   "title": "SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/455.htm",
+   "published": "2026-12-23T10:17:10+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据《纽约时报》今日报道，SpaceX 计划 2027 年采购价值约 2,500 亿美元 （IT之家注：现汇率约合 1.68 万亿元人民币） 的英伟达 AI 芯片。 知情人士称，这笔采购规模约相当于英伟达预计的 7,000 亿美元 （现汇率约合 4.7 万亿元人民币） 年度销售额的三分之一，显示 SpaceX 对英伟达 AI 芯片的依赖程度。 《纽约时报》指出，SpaceX 的人工智能业务高度依赖英伟达芯片，这些芯片主要用于建设和扩充 AI 数据中心。据知情人士透露，该公司旗下 AI 部门近期更名为 SpaceX Super Intelligence，其数据中心"
+  },
+  {
+   "title": "我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/453.htm",
+   "published": "2026-12-23T10:10:57+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，今天，中国互联网络信息中心发布第 58 次《中国互联网络发展状况统计报告》。今年以来，我国人工智能产业延续高速增长态势， 重点行业的人工智能整体渗透率突破 80% 。 截至 2026 年 10 月，我国累计有 1245 款生成式人工智能服务完成备案 ，955 款生成式人工智能应用或功能完成登记。报告显示，截至 2026 年 9 月，我国生成式人工智能用户规模达 7.11 亿人，较 2025 年 12 月增长 1.09 亿人， 生成式人工智能普及率达 50.6% 。 IT之家从《报告》获悉，2026 年 1—9 月，我国网络消费规模稳步扩大，“人工智能 + 消费"
+  },
+  {
+   "title": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/446.htm",
+   "published": "2026-12-23T09:48:10+00:00",
+   "age_hours": 3.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。 这一版本除日常的优化游戏和其它应用表现外，还单独 修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题 。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。 2026.12.1 驱动完整更新内容如下： 骁龙 X 系列平台 游戏稳定性 / 质量改进： 《丧尸围城 4》 《饥荒》 《艾诺提亚：失落之歌》 《精灵与萤火意志》 《星球大战：亡命之徒》 应用稳定性与性能优化： XBOX 应用程序 "
+  },
+  {
+   "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/442.htm",
+   "published": "2026-12-23T09:43:25+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型， 官方将其定义为原生全双工全模态智能体 ，计划当天稍晚开放线上体验，后续开源。 据介绍，该模型采用混合专家架构（IT之家注：MoE）， 总参数量为 350 亿 ，推理时激活约 30 亿参数。该模型在上一代能边看、边听、边说的基础上，加入实时推理和工具调用。模型可以将持续感知到的画面和声音，与用户此前给出的目标和限制结合起来，随场景变化更新上下文。 官方公布数据显示， MiniCPM-o 5.5 在实时交互评测 Omni-StreamingEval 中获得 75.1 分"
+  },
+  {
+   "title": "飞利浦 27M4N8800 显示器上市：26.5\" UHD 165Hz QD-OLED，4443 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/401.htm",
+   "published": "2026-12-23T09:22:43+00:00",
+   "age_hours": 3.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，Philips（飞利浦）现已在电商平台销售 Evnia 27M4N8800 显示器。其基于 26.5\" QD-OLED Penta Tandem 面板，支持 UHD (3840×2160) 165Hz，标价 4,443 元。 27M4N8800 获得 VESA DisplayHDR True Black 400 认证， HDR 峰值亮度 1000nit ；表面为抗刮擦 Black AGLR 雾面涂层；搭载人体位移和环境光变化四重自适应系统，支持 AI 战术视界显示优化功能。 该显示器 SDR (APL 100%) 亮度 250nits、HDR (APL 10%"
+  },
+  {
+   "title": "广州 2030 年智能算力目标 70~100 万 P：算力网实施方案储备项目超 70 个，总投资近千亿元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/372.htm",
+   "published": "2026-12-23T08:56:38+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据上海证券报，广州市今日举行《广州市人工智能发展促进条例》新闻发布会，会上披露广州算力网规划建设实施方案将印发实施，谋划储备项目超 70 个，总投资近 1000 亿元。 广州市人大常委会法工委副主任蒋晋介绍， 《促进条例》将自 2027 年 1 月 1 日起施行 ，通过应用场景需求清单、能力清单等“三张清单”推动场景与技术对接，每年由发展改革部门统一发布，明确开放范围、使用条件与申请流程。 广州市发展和改革委员会副主任杨晓艳表示， 广州提出到 2030 年全市智能算力规模达 70 至 100 万 P （IT之家注：P 为算力单位 PetaFLOPS 简称，即每"
+  },
+  {
+   "title": "驰为推出 Unibox AI495 Pro 迷你主机：锐龙 AI Max+ Pro 495 处理器，192GB 内存",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/366.htm",
+   "published": "2026-12-23T08:41:52+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，驰为现已在海外市场推出 UniBox AI495 Pro 迷你主机，定价 6,999 美元 （IT之家注：现汇率约合 46,980 元人民币） 。该产品采用 AMD Gorgon Halo 平台，配备 192GB 内存和 2TB SSD。 ▲ UniBox AI495 Pro 据介绍， 这款迷你主机搭载 AMD 锐龙 AI Max+ Pro 495 处理器 ， 搭配 192GB LPDDR5X-8533 统一内存 。至高可将 160GB 内存划分给 Radeon 8065S 集显，可运行参数量为 3000 亿-3200 亿的大语言模型。 同时，这款迷你主机配备"
+  },
+  {
+   "title": "Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/365.htm",
+   "published": "2026-12-23T08:38:28+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，据路透社 12 月 22 日报道，印度竞争委员会（CCI）正审查 Meta 涉嫌滥用市场支配地位一事，争议焦点是该公司禁止第三方 AI 智能体通过 WhatsApp 向用户提供服务。 印度非营利组织 Together We Fight Society 于 12 月 19 日向 CCI 提交了一份机密文件，指控 Meta 利用 WhatsApp 的市场优势限制竞争，并申请监管机构在调查期间发布临时命令，解除对第三方 AI 智能体的封禁。 这场争议涉及 WhatsApp 这一重要用户入口。个人 AI 智能体与传统聊天机器人不同，能够代表用户执行任务，例如购物、预订"
+  },
+  {
+   "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/046/362.htm",
+   "published": "2026-12-23T08:30:08+00:00",
+   "age_hours": 4.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争、同等保护、共同发展，对适宜以市场化方式组织实施、符合市场准入制度规定的国家重大项目，完善鼓励支持与规范监管并重的长效机制，拓展参与空间，规范参与程序，在依法依规、一视同仁、自主自愿的前提下， 引导符合条件的民营企业参与国家重大项目建设 ，"
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "published": "2026-12-22T21:13:30+00:00",
+   "age_hours": 15.8,
+   "score": 6.5,
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "published": "2026-12-22T20:43:51+00:00",
+   "age_hours": 16.3,
+   "score": 6.5,
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "published": "2026-12-22T15:45:15+00:00",
+   "age_hours": 21.3,
+   "score": 6.5,
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "published": "2026-12-22T15:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 6.5,
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "published": "2026-12-22T13:33:18+00:00",
+   "age_hours": 23.5,
+   "score": 6.5,
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+  }
+ ]
+}

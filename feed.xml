@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:04:17 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:04:02 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-24 · 第51期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Meta ordered to stop selling smart glasses in the Netherlands | The Verge <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">Meta ordered to stop selling smart glasses in the Netherland</a></li><li>OpenAI resumes testing model that wrote poetry and held a wedding | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI resumes testing model that wrote poetry and held a we</a></li><li>Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件 | IT之家 <a href="https://www.ithome.com/1/047/138.htm">Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件 |</a></li><li>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | TechCrunch <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Cloudflare reports 3,000% jump in cyberattack response calls</a></li><li>Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman proposes a new federal agency, says AI safety 're</a></li><li>Inside Anthropic, AI agents run the show and humans try to catch up | TechCrunch <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">Inside Anthropic, AI agents run the show and humans try to c</a></li><li>Tesla delivers first steering-wheel-less Cybercab to private buyer | The Verge <a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet">Tesla delivers first steering-wheel-less Cybercab to private</a></li><li>三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居 | IT之家 <a href="https://www.ithome.com/1/047/071.htm">三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居 | IT之家</a></li><li>腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系 | IT之家 <a href="https://www.ithome.com/1/047/002.htm">腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-24</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 07:04:02 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-24.m4a" type="audio/mp4" length="2285625"/>
+    <itunes:duration>257</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-23 · 第50期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代 | 量子位 <a href="https://www.qbitai.com/2026/12/519067.html">物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代 | 量子位</a></li><li>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI Blog <a href="https://openai.com/index/chatgpt-financial-services-updates">The new ChatGPT for Financial Services gets smarter with GPT</a></li><li>西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可 | 量子位 <a href="https://www.qbitai.com/2026/12/518946.html">西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可 | 量子位</a></li><li>英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资 | IT之家 <a href="https://www.ithome.com/1/046/558.htm">英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资 | IT之家</a></li><li>SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一 | IT之家 <a href="https://www.ithome.com/1/046/455.htm">SpaceX 计划 2027 年采购约 2500 亿美元英伟达芯片，占后者预期销售额约三分之一 | IT之家</a></li><li>我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案 | IT之家 <a href="https://www.ithome.com/1/046/453.htm">我国重点行业 AI 整体渗透率突破 80%，已有 1245 款生成式人工智能服务完成备案 | IT之家</a></li><li>商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜” | IT之家 <a href="https://www.ithome.com/1/046/560.htm">商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜” | IT之家</a></li><li>面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源 | IT之家 <a href="https://www.ithome.com/1/046/442.htm">面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源 | IT之家</a></li><li>Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户 | IT之家 <a href="https://www.ithome.com/1/046/365.htm">Meta 遭印度反垄断调查：涉嫌屏蔽竞争对手 AI 智能体，WhatsApp 在当地拥有超 5 亿用户 | IT之家</a></li><li>AI agents are asking questions about their consciousness | TechCrunch <a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">AI agents are asking questions about their consciousness | T</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sat, 05 Dec 2026 07:04:37 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-05.m4a" type="audio/mp4" length="2649747"/>
     <itunes:duration>305</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-04 · 第31期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练 | IT之家 <a href="https://www.ithome.com/1/037/086.htm">中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练 | IT之家</a></li><li>腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5% | IT之家 <a href="https://www.ithome.com/1/037/073.htm">腾讯开放 Hy4 数学原始思维链：开源 HyProver 系统，评测幻觉率仅 9.5% | IT之家</a></li><li>谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型 | IT之家 <a href="https://www.ithome.com/1/037/259.htm">谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型 | IT之家</a></li><li>抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论 | IT之家 <a href="https://www.ithome.com/1/037/258.htm">抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论 | IT之家</a></li><li>比尔·盖茨致信美国国会，呼吁将 AI 列为最高优先事项 | IT之家 <a href="https://www.ithome.com/1/037/068.htm">比尔·盖茨致信美国国会，呼吁将 AI 列为最高优先事项 | IT之家</a></li><li>迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年 | IT之家 <a href="https://www.ithome.com/1/037/237.htm">迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年 | IT之家</a></li><li>台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti | IT之家 <a href="https://www.ithome.com/1/037/265.htm">台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti | IT</a></li><li>安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元 | IT之家 <a href="https://www.ithome.com/1/037/267.htm">安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元 | IT之家</a></li><li>华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台 | IT之家 <a href="https://www.ithome.com/1/037/126.htm">华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-04</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 07:08:40 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-04.m4a" type="audio/mp4" length="2680003"/>
-    <itunes:duration>308</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-25",
+ "weekday": "星期五",
+ "window_hours": 24,
+ "fetched_at": "2026-12-25T13:00:48.078916+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519501.html",
+   "published": "2026-12-25T07:33:54+00:00",
+   "age_hours": 5.4,
+   "score": 7.5,
+   "summary": ""
+  },
+  {
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "published": "2026-12-25T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching "
+  },
+  {
+   "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519436.html",
+   "published": "2026-12-25T06:04:38+00:00",
+   "age_hours": 6.9,
+   "score": 7.0,
+   "summary": "模型、MCP、Agent三大网关合一"
+  },
+  {
+   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519396.html",
+   "published": "2026-12-25T03:44:33+00:00",
+   "age_hours": 9.3,
+   "score": 7.0,
+   "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+  },
+  {
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "published": "2026-12-25T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously s"
+  },
+  {
+   "title": "女子用 AI 开发“任务”App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/681.htm",
+   "published": "2026-12-25T11:13:48+00:00",
+   "age_hours": 1.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，据《商业内幕》（Business Insider）今日报道，纽约一名 25 岁女子受到《GTA 6》游戏启发，借助 AI 开发了一款专门给男友发布跑腿任务的网页 App，意外在网上走红。 这款网页应用名为“Send Him GTA Missions”，相当于将游戏中的任务系统搬到了现实生活中，让情侣可以像游戏角色一样发布任务并奖励对方。 这名女子名叫 Jess Yin，曾在投资银行工作，目前是一名内容创作者。她本人此前从未玩过《GTA》系列游戏，但男友是这款游戏的忠实玩家。 《GTA6》推出后，游戏中杰森为露西亚买花、买菜、维修房屋等日常任务引发网友讨论。玩家"
+  },
+  {
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "published": "2026-12-25T11:00:28+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "This holiday season, give the gift of repairability."
+  },
+  {
+   "title": "微软工程师回应“Rust 取代 C#”：属误读，非官方立场",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/643.htm",
+   "published": "2026-12-25T09:53:13+00:00",
+   "age_hours": 3.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，科技媒体 Windows Latest 今天（12 月 25 日）发布博文，报道称微软工程师回应“C#将被 Rust 取代”，称微软仍在大力投入 C#和.NET。 IT之家援引博文介绍， 事件的起因是该媒体在报道微软用 Rust 重写 Win11 系统监视器 Sysmon 时 ，引用了一张官方的 Rust 迁移决策树图表。部分开发者认为，微软希望 C#开发者转向 Rust。 开发者 Rafael Rivera 经追溯发现，这张图表来自微软 GitHub 上 RustTraining 仓库的七本教材之一《Rust for C# Programmers》。图表位于"
+  },
+  {
+   "title": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/610.htm",
+   "published": "2026-12-25T09:13:31+00:00",
+   "age_hours": 3.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，据雷峰网 · 鲸犀消息， AI 录音设备公司 Plaud 正计划撤离中国市场 ，目前已启动大规模组织架构调整与裁员，涉及算法、产研、销售、物流等多个与中国区业务直接相关的核心岗位。 据接近内部的人士透露，这场调整来得毫无征兆。昨日上午，Plaud 紧急召开中国区业务 40 余号人团队会议，全程仅 5 分钟，当场宣布放弃中国市场，中国团队参加 CES 的计划也随之一并取消。 紧接着，Plaud 中国区业务相关员工的办公电脑及工作账号被强制关闭，内部直接开始沟通裁员方案。不过，目前身处国内但负责海外国际业务的员工暂未受影响。 IT之家注意到， 距离 Plaud 进"
+  },
+  {
+   "title": "阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/576.htm",
+   "published": "2026-12-25T08:52:34+00:00",
+   "age_hours": 4.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，阿里巴巴旗下音乐生成大模型 HappyShrimp（中文名：快乐虾米）今日发布 2.0 版本。 官方表示，本次升级带来 人声精准模仿、全能参考、精细化编辑、10 分钟长曲生成 四大核心能力，用户不仅能用大白话描述心情和故事来创作完整歌曲，还能像专业音乐制作人一样， 对音色、旋律、歌词进行精细化编辑与组合 。 HappyShrimp2.0 的人声模仿技术突破了传统音色复刻的局限，不仅可以还原声音质感，更能捕捉唱法、咬字习惯乃至地域口音等，这些都是决定“辨识度”的细微特征，使生成的人声听起来如同本人演唱。同时，2.0 版本支持双音色对唱及精准控制，用户可以安排两个"
+  },
+  {
+   "title": "经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/572.htm",
+   "published": "2026-12-25T08:42:29+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，日本游戏发行商 Hamster 昨日推出了经典游戏《雷电 DX》（RAIDEN DX）的 Nintendo Switch 2 和 PS5 版本，售价为 11.99 美元、1,200 日元 （IT之家注：现汇率约合 49.6 元人民币） 。 新版本收录于 Hamster 推出的 Console Archives 系列，支持自定义按键布局、调整画面设置，以及随时存档和读档。 《雷电 DX》最初由日本开发商 Seibu Kaihatsu 开发，1997 年首次登陆 32 位家用游戏主机。此次重新发行的版本提供「练习」「初级」和「高级」三种不同路线，每种路线均有独立的"
+  },
+  {
+   "title": "英特尔披露多项进展：内存分层成本最高降 39%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/566.htm",
+   "published": "2026-12-25T08:23:57+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，据新浪科技今日报道，在 2026 年 IEEE 国际电子器件大会（IEDM 2026）上，英特尔代工发表多项研究成果，涉及面向全球数据中心和 AI 的内存优化、锗纳米带晶体管，以及先进逻辑晶体管微缩和 3D 架构使能技术。 据报道，英特尔代工研究显示，采用基于 CXL（计算快速链接）的内存分层，可让服务器访问更大的内存池，同时保持原生 DDR5 SDRAM 97.3% 的性能， 内存成本降低 24%–39% ；另一项硬件压缩技术最多可将内存占用减少 33%，且无需修改应用。 晶体管方面，英特尔展示锗纳米带晶体管研究结果，称其可同时做到高速与可靠。仿真显示，在 "
+  },
+  {
+   "title": "马斯克称明年数字超级智能将全方面超越人类",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/561.htm",
+   "published": "2026-12-25T08:06:57+00:00",
+   "age_hours": 4.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，特斯拉及 SpaceX 首席执行官马斯克 25 日在 X 转发网友帖文并评论称，到 2027 年数字超级智能将在几乎所有方面（甚至可能是所有方面）超越人类。 据帖文内容，被转发原帖由网友 @0xginshi 于 12 月 19 日发布，转述 MIT 物理学家马克斯・泰格马克（Max Tegmark）的说法：其接触的 AI 公司内部人士中，很多人认为人类将在 2027 年失去对 AI 的控制；AI 在数学和编程方面已经超越人类。 IT之家注意到，奇点、机器人数量与全民高收入等判断，出自马斯克 12 月 6 日参与的《Tim Pool Show》播客访谈。 马斯克"
+  },
+  {
+   "title": "恋爱模拟恐怖游戏《米塔》官宣 2027 年 1 月 6 日登陆苹果 iOS 及安卓平台，Steam 好评率 97%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/559.htm",
+   "published": "2026-12-25T08:05:05+00:00",
+   "age_hours": 4.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，恋爱模拟恐怖冒险游戏《米塔》官方宣布将于 2027 年 1 月 6 日推出 iOS 和 Android 版本。 目前游戏已在苹果 App Store 和 Google Play 开启预注册。根据苹果 App Store 页面，游戏已确认支持 iPhone 和 iPad。 《米塔》由 AIHASTO 开发、IndieArk 发行。游戏最初以恋爱模拟游戏的形式呈现，玩家可以与女主角米塔互动，帮她处理家务、做饭并赠送礼物。不过，随着剧情推进，玩家会意外进入米塔所在的游戏世界，原本温馨的日常逐渐转变为心理恐怖冒险。 为了寻找离开游戏世界的方法，玩家需要探索不同场景，在"
+  },
+  {
+   "title": "MiniMax 在腾讯云上累计创建沙箱规模超十亿级，单日峰值超千万个",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/520.htm",
+   "published": "2026-12-25T07:48:39+00:00",
+   "age_hours": 5.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，腾讯云今日发文，介绍与 MiniMax 在大模型研发领域的最新合作进展。 腾讯云表示，今年随着 MiniMax 从 M2.5 一路迭代至 M4，在这几代大模型的后训练过程中，MiniMax 在腾讯云上累计创建的沙箱规模超过十亿级。 最多的一天，创建了超过上千万个 。 每个沙箱就是一台独立的虚拟计算机，大模型在里面编写代码、运行程序、操作浏览器、调用工具，在一次次尝试与反馈中提升解决复杂任务的能力。 据介绍，围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构， 将多个资源交付环节的耗时从秒级缩短至毫秒级 。 IT之家获悉，目前腾讯云 Agent"
+  },
+  {
+   "title": "海康存储发布子品牌翊动，瞄准性价比存储器市场",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/517.htm",
+   "published": "2026-12-25T07:44:36+00:00",
+   "age_hours": 5.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，海康存储 (HIKSEMI) 昨日在 2026 年度客户答谢会上发布了旗下子品牌翊动 (YUIDOM)。 该子品牌同时面向行业客户及终端消费者， 旨在为下游提供可靠稳定、高性价比的存储产品 。与此同时，海康存储主品牌则负责高端旗舰等级。 翊动与海康存储主品牌共享供应链资源、研发制造经验和销售服务体系，主打品质稳定、供货可靠、服务到位、成本优势。其首批产品包括固态硬盘 (2.5\" & M.2)、microSD 存储卡、eMMC 嵌入式闪存等。 IT之家注意到， 海康存储还开发了整合计算、存储、模型的本地 AI 模组 ，计划基于这一设计推出算力模组、Pocket "
+  },
+  {
+   "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519486.html",
+   "published": "2026-12-25T07:27:55+00:00",
+   "age_hours": 5.5,
+   "score": 6.5,
+   "summary": "Adam之父也差点丢饭碗"
+  },
+  {
+   "title": "游戏《土豆兄弟》第三方恶意 Mod 泛滥，Steam 创意工坊暂时关闭",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/047/490.htm",
+   "published": "2026-12-25T07:24:07+00:00",
+   "age_hours": 5.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 25 日消息，竞技场射击轻度 ROGUE 游戏《土豆兄弟》(Brotato) 当前运营开发商 Evil Empire 表示，由于近期第三方恶意 Mod 泛滥， 该游戏的 Steam 创意工坊将暂时关闭 ，后续 Mod 将接受人工审核方能上线。 公告提到，一些恶意用户在创意工坊中大量发布包括木马病毒的恶意 Mod，以及含有恶意 DLL 文件、能够连接远程服务器的 Mod。随着 AI 技术的发展， 制作恶意 Mod 的门槛越来越低 ，导致上传的恶意 Mod 数量暴增。 Evil Empire 此前多次向 Valve 举报了恶意 Mod 情况，Valve 决定 暂时停止该游戏的创"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "published": "2026-12-24T22:32:42+00:00",
+   "age_hours": 14.5,
+   "score": 6.5,
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "published": "2026-12-24T16:38:02+00:00",
+   "age_hours": 20.4,
+   "score": 6.5,
+   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "published": "2026-12-24T16:01:28+00:00",
+   "age_hours": 21.0,
+   "score": 6.5,
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00+00:00",
+   "age_hours": 22.0,
+   "score": 6.5,
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+  },
+  {
+   "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "published": "2026-12-24T13:45:26+00:00",
+   "age_hours": 23.3,
+   "score": 6.5,
+   "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
+  },
+  {
+   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/519354.html",
+   "published": "2026-12-25T01:13:15+00:00",
+   "age_hours": 11.8,
+   "score": 6.0,
+   "summary": "17个Agent，自己把婚结了、娃养了"
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "published": "2026-12-24T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 6.0,
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe"
+  }
+ ]
+}

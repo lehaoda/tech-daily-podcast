@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:04:02 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:05:08 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-25 · 第52期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员 | IT之家 <a href="https://www.ithome.com/1/047/610.htm">进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员 | IT之家</a></li><li>马斯克称明年数字超级智能将全方面超越人类 | IT之家 <a href="https://www.ithome.com/1/047/561.htm">马斯克称明年数字超级智能将全方面超越人类 | IT之家</a></li><li>阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合 | IT之家 <a href="https://www.ithome.com/1/047/576.htm">阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合 | IT之家</a></li><li>Rabbit R1 gets a 'rebirth' with OS3 software overhaul | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">Rabbit R1 gets a 'rebirth' with OS3 software overhaul | The </a></li><li>Popular to-do app Things now works with ChatGPT and Claude | TechCrunch <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude |</a></li><li>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 | 量子位 <a href="https://www.qbitai.com/2026/12/519501.html">腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 | 量子位</a></li><li>经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5 | IT之家 <a href="https://www.ithome.com/1/047/572.htm">经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5 | IT之家</a></li><li>女子用 AI 开发"任务"App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励 | IT之家 <a href="https://www.ithome.com/1/047/681.htm">女子用 AI 开发"任务"App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-25</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 07:05:08 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-25.m4a" type="audio/mp4" length="2368896"/>
+    <itunes:duration>269</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-24 · 第51期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>Meta ordered to stop selling smart glasses in the Netherlands | The Verge <a href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands">Meta ordered to stop selling smart glasses in the Netherland</a></li><li>OpenAI resumes testing model that wrote poetry and held a wedding | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI resumes testing model that wrote poetry and held a we</a></li><li>Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件 | IT之家 <a href="https://www.ithome.com/1/047/138.htm">Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件 |</a></li><li>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | TechCrunch <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Cloudflare reports 3,000% jump in cyberattack response calls</a></li><li>Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' | TechCrunch <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman proposes a new federal agency, says AI safety 're</a></li><li>Inside Anthropic, AI agents run the show and humans try to catch up | TechCrunch <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">Inside Anthropic, AI agents run the show and humans try to c</a></li><li>Tesla delivers first steering-wheel-less Cybercab to private buyer | The Verge <a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet">Tesla delivers first steering-wheel-less Cybercab to private</a></li><li>三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居 | IT之家 <a href="https://www.ithome.com/1/047/071.htm">三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居 | IT之家</a></li><li>腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系 | IT之家 <a href="https://www.ithome.com/1/047/002.htm">腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Sun, 06 Dec 2026 08:46:01 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-06.m4a" type="audio/mp4" length="2391700"/>
     <itunes:duration>272</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-05 · 第32期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 | IT之家 <a href="https://www.ithome.com/1/037/501.htm">OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证 | IT之家</a></li><li>首位破解苹果 iPhone 的传奇黑客乔治·霍兹自认编程能力不如 AI | IT之家 <a href="https://www.ithome.com/1/037/528.htm">首位破解苹果 iPhone 的传奇黑客乔治·霍兹自认编程能力不如 AI | IT之家</a></li><li>Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进 | IT之家 <a href="https://www.ithome.com/1/037/448.htm">Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖</a></li><li>Claude预训练loss曲线公开！烧掉的算力远低预期 | 量子位 <a href="https://www.qbitai.com/2026/12/515539.html">Claude预训练loss曲线公开！烧掉的算力远低预期 | 量子位</a></li><li>业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米 | IT之家 <a href="https://www.ithome.com/1/037/539.htm">业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米 | IT之家</a></li><li>英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架 | IT之家 <a href="https://www.ithome.com/1/037/449.htm">英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架 | IT之家</a></li><li>鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49% | IT之家 <a href="https://www.ithome.com/1/037/484.htm">鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49% | IT之家</a></li><li>消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷 | IT之家 <a href="https://www.ithome.com/1/037/537.htm">消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷 | IT之家</a></li><li>抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 | IT之家 <a href="https://www.ithome.com/1/037/527.htm">抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 | IT之家</a></li><li>国际首次：我国全无线脑机接口随"小鼠航天员"奔赴太空 | IT之家 <a href="https://www.ithome.com/1/037/521.htm">国际首次：我国全无线脑机接口随"小鼠航天员"奔赴太空 | IT之家</a></li><li>微软 Edge 浏览器计划下月上线"AI 维修师" | IT之家 <a href="https://www.ithome.com/1/037/445.htm">微软 Edge 浏览器计划下月上线"AI 维修师" | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-05</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 07:04:37 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-05.m4a" type="audio/mp4" length="2649747"/>
-    <itunes:duration>305</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

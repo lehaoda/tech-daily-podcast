@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:05:08 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:02:33 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-26 · 第53期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可 | IT之家 <a href="https://www.ithome.com/1/047/920.htm">22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可 | I</a></li><li>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 | IT之家 <a href="https://www.ithome.com/1/047/928.htm">多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使</a></li><li>韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最"吃香" | IT之家 <a href="https://www.ithome.com/1/047/892.htm">韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最"吃香" | IT之家</a></li><li>蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力 | IT之家 <a href="https://www.ithome.com/1/047/889.htm">蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力 | IT之家</a></li><li>四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片"天胜一号"点亮 | IT之家 <a href="https://www.ithome.com/1/047/902.htm">四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片"天胜一号"点亮 |</a></li><li>全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点 | IT之家 <a href="https://www.ithome.com/1/047/903.htm">全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点 | IT之家</a></li><li>谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ | IT之家 <a href="https://www.ithome.com/1/047/967.htm">谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ | IT之家</a></li><li>消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练 | IT之家 <a href="https://www.ithome.com/1/047/960.htm">消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练 | IT之家</a></li><li>AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞 | IT之家 <a href="https://www.ithome.com/1/047/888.htm">AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞 | IT之家</a></li><li>抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传 | IT之家 <a href="https://www.ithome.com/1/047/886.htm">抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-26</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 07:02:33 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-26.m4a" type="audio/mp4" length="2366776"/>
+    <itunes:duration>268</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-25 · 第52期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员 | IT之家 <a href="https://www.ithome.com/1/047/610.htm">进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员 | IT之家</a></li><li>马斯克称明年数字超级智能将全方面超越人类 | IT之家 <a href="https://www.ithome.com/1/047/561.htm">马斯克称明年数字超级智能将全方面超越人类 | IT之家</a></li><li>阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合 | IT之家 <a href="https://www.ithome.com/1/047/576.htm">阿里快乐虾米 HappyShrimp 2.0 音乐模型发布，可对音色、旋律、歌词进行精细化编辑与组合 | IT之家</a></li><li>Rabbit R1 gets a 'rebirth' with OS3 software overhaul | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">Rabbit R1 gets a 'rebirth' with OS3 software overhaul | The </a></li><li>Popular to-do app Things now works with ChatGPT and Claude | TechCrunch <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude |</a></li><li>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 | 量子位 <a href="https://www.qbitai.com/2026/12/519501.html">腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 | 量子位</a></li><li>经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5 | IT之家 <a href="https://www.ithome.com/1/047/572.htm">经典游戏《雷电 DX》时隔多年重返家用主机：登陆任天堂 Switch 2 及索尼 PS5 | IT之家</a></li><li>女子用 AI 开发"任务"App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励 | IT之家 <a href="https://www.ithome.com/1/047/681.htm">女子用 AI 开发"任务"App 意外走红：让男友像玩《GTA 6》一样做任务，支持地图选点、爱心奖励 | IT之家</a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Mon, 07 Dec 2026 07:04:41 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-07.m4a" type="audio/mp4" length="2329300"/>
     <itunes:duration>259</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-06 · 第33期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍 | IT之家 <a href="https://www.ithome.com/1/037/720.htm">马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍 | IT之家</a></li><li>公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题 | IT之家 <a href="https://www.ithome.com/1/037/692.htm">公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题 | IT之家</a></li><li>小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质 | IT之家 <a href="https://www.ithome.com/1/037/713.htm">小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质 | IT之家</a></li><li>滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地 | IT之家 <a href="https://www.ithome.com/1/037/704.htm">滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地 | IT之家</a></li><li>麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况 | IT之家 <a href="https://www.ithome.com/1/037/753.htm">麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况 | IT之家</a></li><li>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness | 量子位 <a href="https://www.qbitai.com/2026/12/515599.html">MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness | 量子位</a></li><li>Jensen Huang does not recall | TechCrunch <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">Jensen Huang does not recall | TechCrunch</a></li><li>谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 | IT之家 <a href="https://www.ithome.com/1/037/679.htm">谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度 | IT之家</a></li><li>第十六届中国航展明天开幕，太空人工智能系统航展首秀 | IT之家 <a href="https://www.ithome.com/1/037/697.htm">第十六届中国航展明天开幕，太空人工智能系统航展首秀 | IT之家</a></li><li>11000 阶：我国科研人员发布目前精度最高的“地球重力图” | IT之家 <a href="https://www.ithome.com/1/037/764.htm">11000 阶：我国科研人员发布目前精度最高的“地球重力图” | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-06</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 08:46:01 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-06.m4a" type="audio/mp4" length="2391700"/>
-    <itunes:duration>272</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

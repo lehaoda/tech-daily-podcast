@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:04:19 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:03:18 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-29 · 第56期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店 | IT之家 <a href="https://www.ithome.com/1/049/362.htm">腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店 | IT之</a></li><li>Anthropic removes Claude feature that silently scanned your devices | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic removes Claude feature that silently scanned your </a></li><li>马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 | IT之家 <a href="https://www.ithome.com/1/049/275.htm">马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 | IT之家</a></li><li>英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成 | IT之家 <a href="https://www.ithome.com/1/049/359.htm">英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成 | IT之家</a></li><li>摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 | IT之家 <a href="https://www.ithome.com/1/049/227.htm">摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 | IT之家</a></li><li>摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三 | IT之家 <a href="https://www.ithome.com/1/049/386.htm">摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全</a></li><li>2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 | IT之家 <a href="https://www.ithome.com/1/049/231.htm">2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 | IT之家</a></li><li>12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 | IT之家 <a href="https://www.ithome.com/1/049/229.htm">12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 | IT之</a></li><li>Megaspeed now faces criminal charges in Singapore | TechCrunch <a href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/">Megaspeed now faces criminal charges in Singapore | TechCrun</a></li><li>安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 | IT之家 <a href="https://www.ithome.com/1/049/253.htm">安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 | IT之家</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-29</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 07:03:18 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-29.m4a" type="audio/mp4" length="2730583"/>
+    <itunes:duration>306</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-28 · 第55期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答 | 量子位 <a href="https://www.qbitai.com/2026-12-28/519945.html">突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答 | 量子位</a></li><li>Google says it's adding guardrails to prevent Gemini from weakening cryptography | TechCrunch <a href="https://techcrunch.com/2026-12-27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">Google says it's adding guardrails to prevent Gemini from we</a></li><li>曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 | IT之家 <a href="https://www.ithome.com/1/048/713.htm">曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 | IT之家</a></li><li>德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停 | IT之家 <a href="https://www.ithome.com/1/048/531.htm">德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停 | IT之家</a></li><li>南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元 | IT之家 <a href="https://www.ithome.com/1/048/720.htm">南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元 | IT之家</a></li><li>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 | 量子位 <a href="https://www.qbitai.com/2026-12-28/519897.html">MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 | 量子位</a></li><li>调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显 | IT之家 <a href="https://www.ithome.com/1/048/722.htm">调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显 | IT之家</a></li><li>绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起 | IT之家 <a href="https://www.ithome.com/1/048/715.htm">绿联 iDX6011 NAS 私有云开售：酷睿 Ultra 5 125H、32/64GB 内存，12999 元起 | I</a></li><li>AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2 | IT之家 <a href="https://www.ithome.com/1/048/501.htm">AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2 </a></li></ul>]]></description>
@@ -210,16 +220,6 @@
     <pubDate>Thu, 10 Dec 2026 07:05:09 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-10.m4a" type="audio/mp4" length="2487518"/>
     <itunes:duration>278</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-09 · 第36期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>汽车行业再遇“芯片寒冬”：有分析称 2027 年新车均价将因此上升 300 美元 | IT之家 <a href="https://www.ithome.com/1/039/332.htm">汽车行业再遇“芯片寒冬”：有分析称 2027 年新车均价将因此上升 300 美元 | IT之家</a></li><li>Oof, tech really got expensive this year | The Verge <a href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes">Oof, tech really got expensive this year | The Verge</a></li><li>欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控” | IT之家 <a href="https://www.ithome.com/1/039/486.htm">欧盟拟立法限制 AI 读取员工脑数据，防范“职场脑力监控” | IT之家</a></li><li>微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦 | IT之家 <a href="https://www.ithome.com/1/039/455.htm">微软 AI 负责人苏莱曼：AI 无法真正感受到痛苦 | IT之家</a></li><li>浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕 | 量子位 <a href="https://www.qbitai.com/2026/12/516163.html">浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕 | 量子位</a></li><li>信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 | 量子位 <a href="https://www.qbitai.com/2026/12/516148.html">信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 | 量子位</a></li><li>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio | 量子位 <a href="https://www.qbitai.com/2026/12/516116.html">昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio | 量子位</a></li><li>小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常 | IT之家 <a href="https://www.ithome.com/1/039/502.htm">小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常 | IT之家</a></li><li>Fusion startup Realta clears a key heat threshold on the road to a power plant | TechCrunch <a href="https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/">Fusion startup Realta clears a key heat threshold on the roa</a></li><li>华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述 | IT之家 <a href="https://www.ithome.com/1/039/493.htm">华为鸿蒙阅读 App 重发 3.1.58.300 版本，更新日志去除短剧栏目上线描述 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-09</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 07:04:31 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-09.m4a" type="audio/mp4" length="2448435"/>
-    <itunes:duration>275</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>
   </channel>

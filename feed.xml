@@ -5,7 +5,7 @@
     <description>每天 5 分钟的科技与 AI 新闻节目「乐见未来」:主播 Adam 和你聊大模型发布、芯片硬件、大厂动态、融资监管与科学突破。新闻选自 OpenAI 官方博客、量子位、IT之家、TechCrunch、The Verge 等正规媒体,每集描述附原始来源链接。每天早上 7 点更新。</description>
     <link>https://lehaoda.github.io/tech-daily-podcast</link>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:03:18 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:04:09 -0600</lastBuildDate>
     <image>
       <url>https://lehaoda.github.io/tech-daily-podcast/cover.png</url>
       <title>乐见未来</title>
@@ -22,6 +22,16 @@
     </itunes:owner>
     <itunes:category text="Technology"/><itunes:category text="IT &amp; Software"/>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  <item>
+    <title>乐见未来 2026-12-30 · 第57期</title>
+    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>国产GPU高光时刻：这片晶圆，纯国产的！ | 量子位 <a href="https://www.qbitai.com/2026/12/520127.html">国产GPU高光时刻：这片晶圆，纯国产的！ | 量子位</a></li><li>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 | 量子位 <a href="https://www.qbitai.com/2026/12/520099.html">小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 | 量子位</a></li><li>雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2 | IT之家 <a href="https://www.ithome.com/1/049/986.htm">雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2 | IT之家</a></li><li>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一 | 量子位 <a href="https://www.qbitai.com/2026/12/520085.html">阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一 | 量子位</a></li><li>Nvidia funded an explosion of AI companies — now it might leave them hanging | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">Nvidia funded an explosion of AI companies — now it might le</a></li><li>字节跳动否认 Seedance 年化收入接近 45 亿美元 | IT之家 <a href="https://www.ithome.com/1/050/001.htm">字节跳动否认 Seedance 年化收入接近 45 亿美元 | IT之家</a></li><li>OpenAI 董事长布雷特：AI 将取代一线电销岗位 | IT之家 <a href="https://www.ithome.com/1/049/999.htm">OpenAI 董事长布雷特：AI 将取代一线电销岗位 | IT之家</a></li><li>Google pulls yet another Pixel AI feature that it hyped at launch | The Verge <a href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature">Google pulls yet another Pixel AI feature that it hyped at l</a></li><li>元点机器人达成全球首个5000台消费级人形机器人量产交付 | 量子位 <a href="https://www.qbitai.com/2026/12/520116.html">元点机器人达成全球首个5000台消费级人形机器人量产交付 | 量子位</a></li></ul>]]></description>
+    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-30</link>
+    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 07:04:09 -0600</pubDate>
+    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-30.m4a" type="audio/mp4" length="2325005"/>
+    <itunes:duration>260</itunes:duration>
+    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
+  </item>
   <item>
     <title>乐见未来 2026-12-29 · 第56期</title>
     <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店 | IT之家 <a href="https://www.ithome.com/1/049/362.htm">腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店 | IT之</a></li><li>Anthropic removes Claude feature that silently scanned your devices | The Verge <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic removes Claude feature that silently scanned your </a></li><li>马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 | IT之家 <a href="https://www.ithome.com/1/049/275.htm">马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 | IT之家</a></li><li>英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成 | IT之家 <a href="https://www.ithome.com/1/049/359.htm">英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成 | IT之家</a></li><li>摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 | IT之家 <a href="https://www.ithome.com/1/049/227.htm">摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 | IT之家</a></li><li>摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三 | IT之家 <a href="https://www.ithome.com/1/049/386.htm">摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全</a></li><li>2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 | IT之家 <a href="https://www.ithome.com/1/049/231.htm">2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 | IT之家</a></li><li>12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 | IT之家 <a href="https://www.ithome.com/1/049/229.htm">12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 | IT之</a></li><li>Megaspeed now faces criminal charges in Singapore | TechCrunch <a href="https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/">Megaspeed now faces criminal charges in Singapore | TechCrun</a></li><li>安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 | IT之家 <a href="https://www.ithome.com/1/049/253.htm">安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 | IT之家</a></li></ul>]]></description>
@@ -209,16 +219,6 @@
     <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-11</guid>
     <pubDate>Fri, 11 Dec 2026 07:03:47 -0600</pubDate>
     <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-11.m4a" type="audio/mp4" length="2452525"/>
-    <itunes:duration>278</itunes:duration>
-    <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
-  </item>
-  <item>
-    <title>乐见未来 2026-12-10 · 第37期</title>
-    <description><![CDATA[<p>本期报道的原始来源:</p><ul><li>DeepSeek 被曝正寻求 2500 亿美元 IPO 估值:计划春节前递交上市申请,2027 年冲刺科创板 | IT之家 <a href="https://www.ithome.com/1/040/041.htm">DeepSeek 被曝正寻求 2500 亿美元 IPO 估值:计划春节前递交上市申请,2027 年冲刺科创板 | IT之</a></li><li>2799 元小米 AI 眼镜 Pro 发布:1/2.76″大底传感器、支持 4K 全场景录制 | IT之家 <a href="https://www.ithome.com/1/040/115.htm">2799 元小米 AI 眼镜 Pro 发布:1/2.76″大底传感器、支持 4K 全场景录制 | IT之家</a></li><li>雷军晒小米 AI 眼镜 Pro 智能识别能力:提供金融级虹膜支付,支付宝确认支持 AI 付功能 | IT之家 <a href="https://www.ithome.com/1/040/023.htm">雷军晒小米 AI 眼镜 Pro 智能识别能力:提供金融级虹膜支付,支付宝确认支持 AI 付功能 | IT之家</a></li><li>消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型,能用国产芯片推理 | IT之家 <a href="https://www.ithome.com/1/040/134.htm">消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型,能用国产芯片推理 | IT之家</a></li><li>苹果发布最后通牒:证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥 | IT之家 <a href="https://www.ithome.com/1/040/114.htm">苹果发布最后通牒:证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥 | IT之家</a></li><li>通义千问发布 Qwen-SVG:用纯 SVG 代码统一生成图像、视频、文字与音频 | IT之家 <a href="https://www.ithome.com/1/040/101.htm">通义千问发布 Qwen-SVG:用纯 SVG 代码统一生成图像、视频、文字与音频 | IT之家</a></li><li>游戏延迟最高降低 74%,英伟达 Reflex 2 新技术可"提前展示"下一帧 | IT之家 <a href="https://www.ithome.com/1/040/138.htm">游戏延迟最高降低 74%,英伟达 Reflex 2 新技术可"提前展示"下一帧 | IT之家</a></li><li>CDPR 确认 AI 工具可提升开发效率,《赛博朋克 2077》暂时不会有新 DLC | IT之家 <a href="https://www.ithome.com/1/040/057.htm">CDPR 确认 AI 工具可提升开发效率,《赛博朋克 2077》暂时不会有新 DLC | IT之家</a></li><li>Sensor Tower:苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用 | IT之家 <a href="https://www.ithome.com/1/040/036.htm">Sensor Tower:苹果 App Store 商店 2027 年预计将迎来近 300 万款新应用 | IT之家</a></li></ul>]]></description>
-    <link>https://lehaoda.github.io/tech-daily-podcast/#2026-12-10</link>
-    <guid isPermaLink="true">https://lehaoda.github.io/tech-daily-podcast/#2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 07:05:09 -0600</pubDate>
-    <enclosure url="https://podcast.lehaoda.com/episodes/2026-12-10.m4a" type="audio/mp4" length="2487518"/>
     <itunes:duration>278</itunes:duration>
     <itunes:image href="https://lehaoda.github.io/tech-daily-podcast/cover.png"/>
   </item>

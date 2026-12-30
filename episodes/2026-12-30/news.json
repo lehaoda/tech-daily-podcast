@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-30",
+ "weekday": "星期三",
+ "window_hours": 24,
+ "fetched_at": "2026-12-30T13:01:21.916471+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520127.html",
+   "published": "2026-12-30T11:51:56+00:00",
+   "age_hours": 1.2,
+   "score": 7.5,
+   "summary": "10余款新品齐发，开发者突破100万"
+  },
+  {
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520099.html",
+   "published": "2026-12-30T07:52:09+00:00",
+   "age_hours": 5.2,
+   "score": 7.5,
+   "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型"
+  },
+  {
+   "title": "Job titles of the future: Neural implant trainer",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "published": "2026-12-30T10:00:00+00:00",
+   "age_hours": 3.0,
+   "score": 7.0,
+   "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c"
+  },
+  {
+   "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520088.html",
+   "published": "2026-12-30T06:13:28+00:00",
+   "age_hours": 6.8,
+   "score": 7.0,
+   "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单"
+  },
+  {
+   "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520085.html",
+   "published": "2026-12-30T06:06:28+00:00",
+   "age_hours": 6.9,
+   "score": 7.0,
+   "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
+  },
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc"
+  },
+  {
+   "title": "雷神预告 ZERO Air 15 轻薄游戏本赛车版，CES 2027 展出",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/020.htm",
+   "published": "2026-12-30T12:55:33+00:00",
+   "age_hours": 0.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，雷神 (THUNDEROBOT) 今日宣布将在 CES 2027 展出 全新 ZERO Air 15 轻薄游戏本的赛车版 。其 A 面以白色为基调，红黑两色点缀塑造出醒目的车道图案。 2026 款 ZERO Air 15 搭载英特尔酷睿 Ultra 3x6H \"Panther Lake 4844\" 处理器、NVIDIA（英伟达）GeForce RTX 5060 / 5070 笔记本电脑 GPU。其采用镁合金材质、均热板散热， 在 1.54kg 的机身内支持 160W 性能释放 。 IT之家注意到， 雷神此前展出过赛道版的 ZERO Air 16 ，那款产品 A"
+  },
+  {
+   "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/019.htm",
+   "published": "2026-12-30T12:53:14+00:00",
+   "age_hours": 0.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Grok Imagine 将打造一部完整的《奥德赛》AI 改编作品，但如今距离他自定的年底期限仅剩约一天，外界纷纷质疑这部作品究竟身在何处。 随着年底期限日益临近，不少 X 平台用户开始频频催更马斯克。有用户留言称“时间不多了”，也有人直接发问：“有进展了吗？”甚至还有部分网友配上了 2020 年 CNBC 的一篇报道截图 —— 当时马斯克称自己“高度自信”，SpaceX 将在“约六年后”把人类送上火星。 Grok Imagine 已于 10 月"
+  },
+  {
+   "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/017.htm",
+   "published": "2026-12-30T12:47:40+00:00",
+   "age_hours": 0.2,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。 1X CEO 贝恩特 · 伯尔尼希（Bernt Børnich）当地时间 12 月 29 日发布年终公开信，宣布公司已于本月启动首批交付，产品仍处于早期阶段，暂时只向有限用户开放。 1X NEO 此前以 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 的价格开放预订，消费者也可以选择每月支付 499 美元 （现汇率约合 3,334 元人民币） 订阅使用。 根据 1X 公布的信息，产品开放预订后的前 5 天内，预"
+  },
+  {
+   "title": "Frore 发布 AirJet Mini G3 固态主动散热芯片，解热能力提升 1/3",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/015.htm",
+   "published": "2026-12-30T12:41:28+00:00",
+   "age_hours": 0.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，Frore Systems 当地时间今日发布其第三代 AirJet Mini 全固态 MEMS 主动风冷散热芯片以及 AirJet PAK 5C-G3 散热模块。 AirJet Mini G3 在相同尺寸、质量、功耗、噪声下 将总散热能力从二代的 7.5W 提升至 10W ，同时 背压从 1,750 Pa 增至 2,000 Pa ，这意味其在相同安装环境下支持更高性能释放，为无风扇紧凑型系统带来更优秀的持续表现。 AirJet Mini G3 G2 尺寸 27×41.5×2.75 (mm) 质量 7 g 总解热能力 10 W 7.5 W 最大功耗 1.2 W "
+  },
+  {
+   "title": "联想 AI 主机 P7 正式版开售：80GB 内存、至高可运行 125B MoE 大模型，19999 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/011.htm",
+   "published": "2026-12-30T12:20:23+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，联想 AI 主机 P7（正式版）现已开售，搭载 80GB 内存 + 1TB SSD， 售价 19999 元 。 联想 AI 主机 P7 采用此芯 P1 SoC（12 核 Arm v9.2 CPU、45TOPS）+ 后摩 M50 dNPU（160 TOPS INT8）的异构 AI 计算架构，实现 INT4/INT8 混合精度量化推理，基准测试精度达到 BF16 全精度的 98.3%，Decode 速度平均约 15~50 Token/s。 联想 AI 主机 P7 配备 80GB 内存（此芯 P1 侧 32GB + 后摩 M50 侧 48GB）与 1TB PCIe "
+  },
+  {
+   "title": "全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/009.htm",
+   "published": "2026-12-30T12:06:30+00:00",
+   "age_hours": 0.9,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。 京东 海信 UX 首款 RGB-MiniLED 显示器 32 英寸 玲珑真彩背光 AI 画质芯片 黑曜屏 4K160Hz 双模电竞 游戏显示屏 9999 元 直达链接 据介绍，海信 UX 是全球首款 RGB-Mini LED 显示器，搭载玲珑真彩背光系统，拥有 6912 个玲珑控色分区、2000nits 真彩高亮度；支持 4K 160Hz 和 FHD 320Hz 双模切换。 其采用红、绿、蓝三色独立 Mini LED 背光方案，配合定制穹顶透镜与首创 RGB"
+  },
+  {
+   "title": "The year AI hacked it all",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "published": "2026-12-30T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d"
+  },
+  {
+   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+   "published": "2026-12-30T12:00:04+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "One court after another rejects claim that sports event contracts aren't gambling."
+  },
+  {
+   "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/001.htm",
+   "published": "2026-12-30T11:28:01+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据第一财经今日报道，针对旗下视频生成模型 Seedance 年化收入（ARR）接近 45 亿美元 （IT之家注：现汇率约合 300.7 亿元人民币） 的消息，字节跳动方面回应称， 相关信息完全错误，与实际差距较大 。 字节跳动同时表示，近期获得的国产算力没有用于 Seedance 的推理，Seedance 推理主要由老旧型号芯片完成。 晚点 LatePost 今日报道称，Seedance 的 ARR 在今年下半年一度接近 45 亿美元 （现汇率约合 300.7 亿元人民币） ，达到今年 6 月的两倍多，但目前已有所回落。火山引擎相关负责人当时已表示，上述 AR"
+  },
+  {
+   "title": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/999.htm",
+   "published": "2026-12-30T11:16:50+00:00",
+   "age_hours": 1.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）北京时间 12 月 30 日报道，OpenAI 董事长兼初创公司 Sierra 联合创始人布雷特・泰勒（Bret Taylor）表示，企业未来可以保留核心销售团队，同时将与潜在客户的首次对话交由 AI 处理，这可能会消除对一线销售开发（SDR）人员的需求。 在当地时间周日（12 月 27 日）发布的《大卫・森拉》（David Senra）播客节目中，泰勒描绘了由 AI 接管大量外呼拨号工作的未来。泰勒创立的 Sierra 专注于为客服及其他商业场景开发对话式 AI 智能体。 他说道：“如果让 AI 来做这件事，"
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "published": "2026-12-30T11:00:48+00:00",
+   "age_hours": 2.0,
+   "score": 6.5,
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3"
+  },
+  {
+   "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/986.htm",
+   "published": "2026-12-30T10:52:56+00:00",
+   "age_hours": 2.1,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息， 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。 IT之家注意到，小米创办人、董事长兼 CEO 雷军刚刚发文宣布， 小米计划于近期全面开源 Xiaomi-Robotics-2 模型 。他表示，这将进一步推动通用机器人从“能演示”走向“真干活”。 小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2。 这是国内首个实现开放场景“开箱即用”的具身模型 ：一个模型、一套权重，在训练中未见过的环境里，实测完成 200+ 开放任务 0 样本泛化，覆盖柔性物体操作、铰链机构"
+  },
+  {
+   "title": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/982.htm",
+   "published": "2026-12-30T10:37:09+00:00",
+   "age_hours": 2.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，国产显卡厂商摩尔线程昨日宣布推出了新一代旗舰游戏显卡 MTT S180。IT之家注意到，up 主 @偑貓lonely 今日放出了他在摩尔线程发布会后的体验区对展示机进行跑分的视频。 视频显示，该显卡在 3DMark Speedway 基准测试中取得 3461 分，平均帧率为 34.62 FPS，成绩大致介于英伟达 GeForce RTX 4060 Ti 8GB 和 RTX 5060 8GB 之间。 规格方面，MTT S180 采用双芯粒 GPU 设计，基于摩尔线程“花港”架构，配备 96GB 显存，显存位宽为 768-bit（带宽 920GB/s），拥有 57"
+  },
+  {
+   "title": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/981.htm",
+   "published": "2026-12-30T10:21:30+00:00",
+   "age_hours": 2.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，负责荣耀存量产品维护与升级的 @荣耀小芳哥 今日公布了荣耀 MagicOS 2027 年 1 月升级内容， 将于明年 1 月上旬起逐步推送 。 IT之家附升级内容如下： 丝滑流畅 优化了以下场景的并行响应动画： 应用返回桌面过程中，可下拉调出搜索或通控中心。 打开桌面文件夹过程中，可滑动翻页。 打开应用过程中，可侧滑返回上一级页面。 桌面卡片 新增支持部分系统卡片尺寸调节功能，长按桌面卡片，可通过拖拽或点击按钮进行不同尺寸切换，灵活调整桌面布局。 新增系统健康和电池卡片，快速查看系统综合健康状态与电池状态。 系统颜色自定义 支持统一更换控制中心及高频应用内高亮"
+  },
+  {
+   "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/979.htm",
+   "published": "2026-12-30T10:13:19+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下， 他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统 。 从博主分享的照片来看，他手中的华为 Mate 40 Pro 用上的是鸿蒙 HarmonyOS 7.0.0.107 SP8 版本，设备型号能正常显示为 HUAWEI Mate 40 Pro。同时画面还显示，沉浸光感等特性也可以正常触发。 据IT之家了解，华为 Mate 40 Pro 手机于 2020 年 10 月 22 日在海外发布，出厂预置 EMUI 11 操作系统，搭载 5 纳米 5G SoC 麒麟 9000 旗舰芯片（也提"
+  },
+  {
+   "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2026/12/520116.html",
+   "published": "2026-12-30T10:13:28+00:00",
+   "age_hours": 2.8,
+   "score": 6.5,
+   "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
+  },
+  {
+   "title": "京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/951.htm",
+   "published": "2026-12-30T09:45:31+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，国家发展改革委、财政部昨日发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，明确 2027 年消费品以旧换新将重点支持新能源汽车、家庭安全节能适老化改造、家庭清洁机器人购置等领域， 手机、平板等数码产品不再列入全国统一补贴范围 。 政策发布后，电商平台陆续调整补贴商品。IT之家注意到，在京东“国家补贴”功能页面， 部分地区上线了国补倒计时“这次真没了” ；部分地区只能看到大家电和智能家居补贴领取入口，没有看到手机入口；还有部分地区仍有国补手机产品推荐。 另外，小米通讯技术有限公司产品行销总监马志宇也在今天发文表示， 27 年国补尘埃落定，"
+  },
+  {
+   "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/920.htm",
+   "published": "2026-12-30T09:32:12+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文称，小米与徕卡持续深度合作，除了直出光学味儿，AI 影像大模型也是发力方向。 传奇一瞬的用户口碑很好， 听说其它头部手机厂商也在研究类似的方案了 。 IT之家注：“徕卡一瞬”是小米与徕卡合作开发的一项专属摄影模式，随小米 17 Ultra 徕卡版推出。 今年 9 月， “传奇一瞬”功能由小米 18 Pro 系列手机首发 ，基于数百万张相机作品训练的端到端影像大模型，号称成像质感媲美专业相机， 随后在 12 月首次下放到小米 18 标准版中 。 据小米介绍，“传奇一瞬”支持相机级景深虚化，通过大模型算法，还原真实光学层次感，以最接近光"
+  },
+  {
+   "title": "机械革命暗示 CES 2027 新品搭载 44 线程 AMD \"Medusa Point\" 处理器",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/049/916.htm",
+   "published": "2026-12-30T09:31:01+00:00",
+   "age_hours": 3.5,
+   "score": 6.5,
+   "summary": "IT之家 12 月 30 日消息，机械革命 (Mechrevo) 今日再度发布 CES 2027 展前预告：蛇发女妖手捧 44 个芯片组成的矩阵。 结合芯片制造商的产品规划来看， 这里暗示的应该是 22 核心 44 线程的 AMD 旗舰 \"Medusa Point\" 处理器 。 该处理器预计被称为 AMD 锐龙 AI 9 590HX，由 4× Zen6 + 4× Zen6c + 2× Zen6 LP 的 N3P 工艺主芯片和外挂的一颗 N2P 工艺 12 核心 Zen 6 CCD 组成，此外其主芯片集成 8CU 新架构核显。 考虑到其庞大的核心数量， 此处理器不太可能用于一般核显本 。机械革命"
+  }
+ ]
+}

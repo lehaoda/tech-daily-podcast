@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-31",
+ "weekday": "星期四",
+ "window_hours": 24,
+ "fetched_at": "2026-12-31T13:01:22.220337+00:00",
+ "failed_feeds": [
+  "量子位: fetch error: URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>"
+ ],
+ "candidates": [
+  {
+   "title": "2026: a year in art on The Verge",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "published": "2026-12-31T13:00:00+00:00",
+   "age_hours": 0.0,
+   "score": 6.5,
+   "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjo"
+  },
+  {
+   "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/635.htm",
+   "published": "2026-12-31T12:19:14+00:00",
+   "age_hours": 0.7,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，在引发数周猜测之后，美国国家安全局（NSA）联合美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、网络安全和基础设施安全局（CISA）以及国家标准与技术研究院（NIST）于当地时间 2026 年 12 月 30 日发布后续联合声明，正式点名需要优先加速迁移至后量子密码（PQC）的 4 类脆弱加密算法。 这 4 类被要求加速淘汰的算法分别为： DSA（数字签名算法） 已弃用的 Diffie-Hellman 群（例如 IKE 群 22、23 与 24） 基于配对的椭圆曲线密码学（Elliptic Curve Pairing-based crypt"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "published": "2026-12-31T12:00:00+00:00",
+   "age_hours": 1.0,
+   "score": 6.5,
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans "
+  },
+  {
+   "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/619.htm",
+   "published": "2026-12-31T11:45:58+00:00",
+   "age_hours": 1.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，埃隆・马斯克（Elon Musk）表示 SpaceX 和特斯拉“开展了大量研究工作”，但明确反对将员工划分为“研究员”与“工程师”两类。这番表态随即在 X 平台引发了他与 AI 领域泰斗、图灵奖得主杨立昆（Yann LeCun）之间的一场长篇论战。 当地时间 12 月 30 日（周三）清晨，马斯克在 X 平台发文称：“ 我所反对的，是任何会建立‘领主与农民’阶层结构的制度，例如把公司划分为研究员和工程师。 ”他认为，员工应当去解决真正制约进展的瓶颈问题 —— 有时这需要探索新想法，但大多数时候属于“让它真正落地运转”的问题。 这场争论最早始于本周一（12 月 "
+  },
+  {
+   "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/618.htm",
+   "published": "2026-12-31T11:39:34+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。 根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 Flash 和 Gemini 3.6 Flash，标准档输入价格将从每百万词元 0.75 美元涨至 1.50 美元，输出价格（含思考）从 3.75 美元涨至 7.50 美元，涨幅均为 100%。 IT之家注：这次调整并非谷歌临时宣布涨价，相关模型早在上线时就已经标注了 2027 年 1 月 1 日起恢复标准价格。随着期限临近，这项此前写在定价页面中的安排开始受到开发"
+  },
+  {
+   "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/600.htm",
+   "published": "2026-12-31T11:26:00+00:00",
+   "age_hours": 1.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。 单联瑜举例称，为了确认空调室内机外壳有没有毛边、缺口或变形，小米让 12 颗高清摄像头从各个角度拍摄，再由 AI 逐一筛查。即使坏点只有 1 个像素大小，也能被检测出来。 据介绍，这套做法并不是孤立的抽检，而是武汉智能工厂整体质检体系的一部分：工厂已部署 12 万个数据采集点和 130 多套 AI 视觉检测设备，关键工序实现 100% 在线全检。 据武汉市经信局此前披露，该工厂平均每 2.7"
+  },
+  {
+   "title": "微星推出 18\" 大屏游戏本 Katana 18 HX A14W，14 代酷睿 HX + 至高 5070",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/593.htm",
+   "published": "2026-12-31T10:44:45+00:00",
+   "age_hours": 2.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，微星 (MSI) 近期推出了 18\" 大屏游戏笔记本电脑 Katana 18 HX (A14W)。 其基于英特尔酷睿处理器 HX 系列（第 14 代），搭配英伟达 GeForce RTX 5050 / 5060 / 5070 笔记本电脑 GPU，独显显存规格均为 8GB GDDR7。 IT之家了解到，Katana 18 HX (A14W) 支持 180W 性能释放 ，内置 80Whr 电池， 质量 2.55kg ；可选 1920×1200 144Hz 或 2560×1600 240Hz 100%DCI-P3 规格的 IPS 屏幕。 这一机型部分配置支持 DDR"
+  },
+  {
+   "title": "储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/528.htm",
+   "published": "2026-12-31T09:44:18+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，亿纬锂能今日发布 2026 年全年业绩预告报告： 归母净利润 ：60.36 ~64.50 亿元，同比预增 46%~56% 扣非净利润 ：43.34~49.53 亿元，同比预增 40%~60% AI 解读 本次亿纬锂能 2026 年年度业绩预告实现归母净利润 60.36 亿元，同比增长 46%，整体盈利水平符合锂电池行业头部企业预期，盈利能力延续高增态势。 公司主营业务与业绩亮点 亿纬锂能是全球具备竞争力的全场景锂电池平台企业，业务覆盖消费电池、动力电池、储能电池等全领域，锂原电池销售额连续多年位居全球前列，储能电池出货量位居全球第二。 2026 年全年归母净利"
+  },
+  {
+   "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/524.htm",
+   "published": "2026-12-31T09:41:30+00:00",
+   "age_hours": 3.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。 他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。据介绍，OpenAI 在 12 月几周内接连上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 和 GPT-Ada，“确实有些操之过急”，OpenAI“本应更加透明”，似乎是在暗讽 Anthropic。 据称，他在宣布“年内最后一次重置"
+  },
+  {
+   "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/412.htm",
+   "published": "2026-12-31T08:40:58+00:00",
+   "age_hours": 4.3,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。 还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。 案例一：68 岁阿姨每天花四五个小时刷短剧 68 岁的徐姨几年前从北方来到南方，帮忙照看孙辈。随着孙辈长大，电视被占用，她转向手机，看短剧的时间从每天一两个小时增至四五个小时。 她曾向儿子展示一条 AI 短剧的宣传视频，暗示“婆婆被儿媳欺负”。儿子解释这是 AI 生成的，她却半信半疑。 案例二：父亲把女儿当成剧中的“心机女”，女婿是图谋房车的“假想敌” 博主张静（化名）的父亲退"
+  },
+  {
+   "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/405.htm",
+   "published": "2026-12-31T08:38:14+00:00",
+   "age_hours": 4.4,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。 AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。 过去 20 年里，智能手机不断整合相机、音乐播放器、GPS 导航仪、游戏机乃至电视等独立设备的功能。如今，随着 iPhone 即将迈入第三个十年，智能手机市场趋于饱和，这一趋势正在发生逆转。 AI 技术为有意挑战苹果和谷歌移动市场主导地位的"
+  },
+  {
+   "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/401.htm",
+   "published": "2026-12-31T08:23:21+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。 阿莫迪透露，过去几个月里，Anthropic 已将部分最优秀的模型能力研发人员调往安全部门，并已取得显著进展。公司计划于明年 1 月进一步加大对安全工作的投入。 他还证实， Anthropic 成功抵御了本周发生的网络攻击，但他坦言，其中也存在相当大的运气成分。 此次表态源于阿莫迪对美国作家凯尔西"
+  },
+  {
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "published": "2026-12-30T17:05:00+00:00",
+   "age_hours": 19.9,
+   "score": 6.5,
+   "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27:00+00:00",
+   "age_hours": 21.6,
+   "score": 6.5,
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  {
+   "title": "投票：手机、电脑、多数家电退出 2027 年“国补”，你还考虑换新吗？",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/230.htm",
+   "published": "2026-12-31T05:14:24+00:00",
+   "age_hours": 7.8,
+   "score": 6.0,
+   "summary": "IT之家 12 月 31 日消息，2027 年“国补”政策落地，据新闻联播解读， 2027 年，冰箱、电视、手机等品类不再进入补贴范围 。 2027 年“国补”实施后，你还考虑换新手机、电脑、冰箱、电视等非“国补”产品吗？ document.write(\" \"); document.getElementById(\"vote2412\").innerHTML = voteStr; 2027 年“国补”政策精准落到了安全、适老和智能刚需上。 比如厨房里的燃气安防配件、一级能效燃气灶具和热水器，卫生间的节水器具，还有给老人加装的扶手、淋浴椅等适老化改造；甚至是家庭清洁机器人（扫地、擦窗机器人）全都纳入"
+  },
+  {
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "published": "2026-12-30T15:23:46+00:00",
+   "age_hours": 21.6,
+   "score": 6.0,
+   "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s"
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "published": "2026-12-30T14:28:47+00:00",
+   "age_hours": 22.5,
+   "score": 6.0,
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent"
+  },
+  {
+   "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+   "published": "2026-12-30T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 6.0,
+   "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much som"
+  },
+  {
+   "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "source": "Hacker News (frontpage)",
+   "link": "https://news.ycombinator.com/item?id=51130664",
+   "published": "2026-12-31T09:58:59+00:00",
+   "age_hours": 3.0,
+   "score": 5.5,
+   "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 T"
+  },
+  {
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "source": "Hacker News (frontpage)",
+   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "published": "2026-12-31T09:16:33+00:00",
+   "age_hours": 3.7,
+   "score": 5.5,
+   "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 247 # Comments: 219"
+  },
+  {
+   "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/465.htm",
+   "published": "2026-12-31T09:05:04+00:00",
+   "age_hours": 3.9,
+   "score": 5.5,
+   "summary": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。 在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。 这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗大量时间。 外卖骑手朱正春：42 栋走到 17 栋，甚至 5 栋， 来回差不多"
+  },
+  {
+   "title": "Claude Sift Beacon Evidence",
+   "source": "Hacker News (frontpage)",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T08:50:46+00:00",
+   "age_hours": 4.2,
+   "score": 5.5,
+   "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 544 # Comments: 201"
+  },
+  {
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "source": "Hacker News (frontpage)",
+   "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "published": "2026-12-31T08:00:01+00:00",
+   "age_hours": 5.0,
+   "score": 5.5,
+   "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 129 # Comments: 39"
+  },
+  {
+   "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+   "source": "爱范儿",
+   "link": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-31T00:13:44+00:00",
+   "age_hours": 12.8,
+   "score": 5.5,
+   "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "title": "Is Kalshi stacked against the little guy?",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "published": "2026-12-30T18:49:46+00:00",
+   "age_hours": 18.2,
+   "score": 5.5,
+   "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
+  }
+ ]
+}

@@ -42629,7 +42629,565 @@
    "source": "Hacker News (frontpage)",
    "published": "2026-12-30T22:47:32+00:00",
    "first_seen": "2026-12-31T13:01:22.220337+00:00"
+  },
+  "d350a52c9dfdd1894158fbc310884fda3b007f4b": {
+   "title": "Until breathing feels good",
+   "source": "MIT Technology Review",
+   "published": "2027-01-01T10:00:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "101b3eb95b74b5b8afad6551e8e1e65d9339ad9a": {
+   "title": "Meet the new tech laws of 2027",
+   "source": "The Verge",
+   "published": "2027-01-01T13:00:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "2c7104b42e01fd9a0e7bf1a23c273085b5e5a559": {
+   "title": "What to expect at CES 2027",
+   "source": "The Verge",
+   "published": "2027-01-01T13:00:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "807c4ddfd49d09102908bce3b118f4a2d715ae34": {
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "source": "Ars Technica",
+   "published": "2027-01-01T12:00:59+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "b41842cbd30bf255c0aa270345b1c93d6cc8e596": {
+   "title": "MoDT 内存也板载：TOPC 推出 A-TS 主板，基于 AMD \"Strix Point\" 处理器",
+   "source": "IT之家",
+   "published": "2027-01-01T11:16:35+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "a2d006c06eb228cb8d216cf33f209d4c92cbbfce": {
+   "title": "原道首款耳夹式耳机 OriG Clip 日常价 259 元，1 月 6 日 20:00 开售",
+   "source": "IT之家",
+   "published": "2027-01-01T10:56:25+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "4bf75a1eb9579426a48725117f5ff114499beac9": {
+   "title": "华硕、ROG 预热 CES 2027 新品阵容，神秘三风扇显卡在列",
+   "source": "IT之家",
+   "published": "2027-01-01T10:27:19+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "15ff161a58f8298be0d7f593212169d033a2de97": {
+   "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+   "source": "IT之家",
+   "published": "2027-01-01T09:36:56+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ef4f7a6cd3741ec7ffd0a7725a0f3ddab923aef9": {
+   "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+   "source": "IT之家",
+   "published": "2027-01-01T09:10:45+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "6b9a4765bfa4ed996a031c3b5afca59e514190dd": {
+   "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+   "source": "IT之家",
+   "published": "2027-01-01T09:04:14+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "a349d42f78761deafbe3c4c31fcc7c194ffc1e31": {
+   "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+   "source": "IT之家",
+   "published": "2027-01-01T08:24:14+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "10e60eb85bb4dca6ce743210cf1585e563be260d": {
+   "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+   "source": "IT之家",
+   "published": "2027-01-01T08:18:33+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "6cbecbb3fb0aad5353fa2fd42584077668ddea77": {
+   "title": "微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”",
+   "source": "IT之家",
+   "published": "2027-01-01T08:03:51+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "49e1ebabb3b492f51cfe666bd91ee847797e0a45": {
+   "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+   "source": "IT之家",
+   "published": "2027-01-01T07:44:40+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "20d029c510f1d9f4aba7d2c401b3f7ad04836a6b": {
+   "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+   "source": "IT之家",
+   "published": "2027-01-01T07:16:07+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "1242978fb731316d4a12796d59c4e9ef4937b0e5": {
+   "title": "The government squeezes in one more startup stake before 2027",
+   "source": "TechCrunch",
+   "published": "2027-01-01T00:27:13+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "139d29b56878cc1ce6cf08d361f3822f9062d1d7": {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch",
+   "published": "2026-12-31T18:30:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "0ae29c72cb67f7329c2555f5ba223c1e251488d1": {
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "source": "TechCrunch",
+   "published": "2026-12-31T18:13:23+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "9461e13b4b97f6f0953804f80917a168aa420490": {
+   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+   "source": "TechCrunch",
+   "published": "2026-12-31T16:10:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "b3d8bb4e7d4e2e32e28fb0a2d1ffd4a91cdacfb0": {
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "source": "TechCrunch",
+   "published": "2026-12-31T16:00:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "8f891c41fee5b9731d4072789279c2fb741120fd": {
+   "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+   "source": "IT之家",
+   "published": "2027-01-01T06:37:05+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "4d93998bc87ff914391f779100975b6547180f2d": {
+   "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+   "source": "IT之家",
+   "published": "2027-01-01T06:36:54+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "b210ea801e1dab33fb919264df607a4eebcf952a": {
+   "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+   "source": "IT之家",
+   "published": "2027-01-01T06:32:41+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "22c5fa1a35536fd7c36854e9868aa222df7ecdaa": {
+   "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+   "source": "IT之家",
+   "published": "2027-01-01T06:02:44+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "7a6ffece6a9449d86dec4cb233608983448a91e3": {
+   "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+   "source": "IT之家",
+   "published": "2027-01-01T05:19:47+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ea1f235db1904d3e38fc321771dc73b77659524b": {
+   "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+   "source": "IT之家",
+   "published": "2027-01-01T04:57:46+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "a1863a2d87a9af56f2e38910af572c88ef1ccfc0": {
+   "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+   "source": "IT之家",
+   "published": "2027-01-01T04:15:45+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "900b27338dd9f19a8c35234e942efd75a11d1c9c": {
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "source": "The Verge",
+   "published": "2026-12-31T19:24:54+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "d0ef10e72a2d4eaca203826f35b1553ec7e55097": {
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T12:02:37+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "031f0a812884b7853618889ea70e3c7d4f8ded51": {
+   "title": "（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理",
+   "source": "IT之家",
+   "published": "2027-01-01T11:24:59+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "b71159ba1c924f604a9a5a44d8bd6470f94fbf9c": {
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T07:21:10+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "c48b9bc3f17819477d524e3607555d01303b3943": {
+   "title": "AI is coming up with math that even experts find strange",
+   "source": "TechCrunch",
+   "published": "2026-12-31T19:27:58+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "9cba96eb7d9398fd3366c7a6b8ab169e65070c03": {
+   "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+   "source": "IT之家",
+   "published": "2027-01-01T05:17:07+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "68789f9f9dc644ca65cc47d64b16b9ecf9f86d10": {
+   "title": "Squid reveal a different evolutionary route to complex nervous systems",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T21:37:17+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ba40d5841b75a6b3d298fe7580998f04e7a1b4db": {
+   "title": "Grok 5",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T20:43:39+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "e36a8b7646f97d3d033127ff3b4c78ce9ee235b1": {
+   "title": "Humans will walk on the Moon again before HS2 is finished",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T19:26:24+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "1a1eec3b077273e089a67bb9959498c5a5d7240a": {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T18:35:42+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ba401ff87d94a1309d4321e4440774cfe007741a": {
+   "title": "演员徐娇吐槽“电影票买错场次不给改签，哪怕是后天的票”，网友直呼“霸王条款”引发共鸣",
+   "source": "IT之家",
+   "published": "2027-01-01T12:25:55+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "f2bb6d6b5aabd73428cdf77cf6da487d7c19e201": {
+   "title": "2026 年零新增：苹果 CarPlay Ultra 上线 19 个月仍仅限阿斯顿・马丁",
+   "source": "IT之家",
+   "published": "2027-01-01T12:23:17+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "186b877d03fc56a821493cb1d4a9493dac8427d3": {
+   "title": "小米 SU7“霞光紫”退场，新色“薰衣草紫”改用珠光漆并限时免费",
+   "source": "IT之家",
+   "published": "2027-01-01T11:51:45+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "110036340de5d67f7a5b4ecc9eff7e38d663473d": {
+   "title": "启境汽车 12 月交付 3128 台：均价超 26.8 万元，GX7 中高配占比超九成",
+   "source": "IT之家",
+   "published": "2027-01-01T11:21:28+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "f1acbefe19b89093b02b82373c6e8b35fd99ad0c": {
+   "title": "蔚来李斌发全员信：2026 年营收增速超交付量增速、2027 是关键之年，乐道“全新战略车型”为中大型 SUV 定档 Q2",
+   "source": "IT之家",
+   "published": "2027-01-01T10:29:52+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "9040cbc1e1b942b80d01b09fd5d13ae15151a5e0": {
+   "title": "笔记本续航还多 30 分钟：英特尔智能防啸叫专利曝光，遏制电流滋滋声",
+   "source": "IT之家",
+   "published": "2027-01-01T09:50:52+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "804ad4c1c5f431387ddac0e1bff5231328281961": {
+   "title": "17 岁高龄苹果 iPhone 3G 被改造成服务器，成功撑起一个完整网站",
+   "source": "IT之家",
+   "published": "2027-01-01T09:36:15+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "da78efc7bd9ef0b74ebd9b3a393c147326fbef10": {
+   "title": "比亚迪方程豹首款跑车 Formula X 量产版谍照曝光，今年上市",
+   "source": "IT之家",
+   "published": "2027-01-01T09:34:06+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "caf0479330f89db819e9a725d3a745f853b4c883": {
+   "title": "禁止中国相关机动车进入美国市场，中国机电商会坚决反对美《2026 年网联汽车安全法案》签署成法",
+   "source": "IT之家",
+   "published": "2027-01-01T09:22:27+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "13e810dbd991e9156a222bfb3515303ad95245da": {
+   "title": "全球冠军：比亚迪汽车 2026 年销售超 460 万辆创历史新高，海外年销量首次突破 180 万辆同比增长 76.5%",
+   "source": "IT之家",
+   "published": "2027-01-01T09:17:28+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ee3ad61958b680eabc80e992e7515a5a872c6808": {
+   "title": "小岛秀夫发布 2027 新年愿景：《OD》进入实机整合阶段，《死亡搁浅》衍生电影推进中",
+   "source": "IT之家",
+   "published": "2027-01-01T08:51:54+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "78cb117eb33adacc7b87cde0be4e678de15feb07": {
+   "title": "乐道 L60 全系改配 85kWh 大电池：CLTC 续航 740km 租电 13.58 万元起，2027 年将推全新战略车型",
+   "source": "IT之家",
+   "published": "2027-01-01T08:38:36+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "70ebd19d02f53e38d481ea1117593443b479bd08": {
+   "title": "重回 40 万辆：广汽昊铂埃安 2026 年终端销量同比增 24.75%，连续十个月正增长",
+   "source": "IT之家",
+   "published": "2027-01-01T08:30:07+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "8a4e272b55241fe4c4473b4e37f0f9f912b30880": {
+   "title": "岚图汽车 2026 年累计交付 14.5 万辆，30 万以上车型占比 64%",
+   "source": "IT之家",
+   "published": "2027-01-01T08:23:17+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "807d0d62691831502dce85f519a58b0fd4406d91": {
+   "title": "蔚来乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+   "source": "IT之家",
+   "published": "2027-01-01T08:07:02+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "97413d1776232aa30a9b1f0181c3d24b73c33736": {
+   "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
+   "source": "IT之家",
+   "published": "2027-01-01T07:46:02+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "4b5f1351c68aed0403bfe061854933c622cab8e3": {
+   "title": "苹果 iPhone 18 标准版曝光：后摄药丸改独立凸起，取消双色背板",
+   "source": "IT之家",
+   "published": "2027-01-01T07:41:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "e4ff80ed5bcc21bd6e29f98393951b696ee8b350": {
+   "title": "“年入 500 万以内都是穷人”：7 万元“金字塔尖”直播课未达预期，学员跨省讨钱",
+   "source": "IT之家",
+   "published": "2027-01-01T07:15:47+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "10c5f426678c5c921f47ef6644765a993301af89": {
+   "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+   "source": "IT之家",
+   "published": "2027-01-01T07:14:57+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "4f78a02b57f9c4aa06f9e134f3004be5dea41926": {
+   "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+   "source": "爱范儿",
+   "published": "2026-12-31T23:50:41+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "076b8a8d33595012c5cb80bcfb9b93397544562b": {
+   "title": "鸿蒙智行：2026 年问界 M9 累计交付超 8 万台",
+   "source": "IT之家",
+   "published": "2027-01-01T06:56:25+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "2517746c9ebfbfb2ca4e4f367a4e2a4e42926501": {
+   "title": "2027 元旦当日票房突破 1 亿，《沙丘 3》《复联 5》电影领跑",
+   "source": "IT之家",
+   "published": "2027-01-01T06:52:59+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "1482402d616f62f3185409d86d2cfb16c04aba18": {
+   "title": "刷新纪录！我国完成万米级浮空风电试验验证，把发电站“搬到”天上",
+   "source": "IT之家",
+   "published": "2027-01-01T06:08:43+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "84d825f2956c7d9c9e1438e22847f3825983a930": {
+   "title": "前 R 星技术总监：3D 时代三部曲的成功，让《GTA 4》开发几乎没压力",
+   "source": "IT之家",
+   "published": "2027-01-01T05:56:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "eb04d9267ed8508a25a2da786282246ed545aac9": {
+   "title": "中汽协会：坚决反对美 2026 年网联汽车安全法案成法",
+   "source": "IT之家",
+   "published": "2027-01-01T05:45:42+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "aeb41241e4b943b3a9bf41e4b2b4175e625e0853": {
+   "title": "马斯克 SpaceX 晒 2026 成绩：人类首次“双回收”、火箭复用 37 次创纪录、平均约 2.7 天发射一次",
+   "source": "IT之家",
+   "published": "2027-01-01T05:42:05+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "289a02caf4bddcdb68bd2e9664fcf5ee9b9505f1": {
+   "title": "商务部：坚决反对美 2026 年网联汽车安全法案，将适时公布反制措施",
+   "source": "IT之家",
+   "published": "2027-01-01T05:24:25+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "cfcdca3a0c63dc12544bb607ac43ac9f0db6a51d": {
+   "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
+   "source": "IT之家",
+   "published": "2027-01-01T04:59:15+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "d9eed0be14364274a541973b27476b6264467721": {
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T22:33:02+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "1dc4fa6e8227e6e0a00403be24881d37529311e8": {
+   "title": "Ask HN: Good alternatives to Claude?",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T22:05:00+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "515e77485c4749db10e5bb21c631081391f644b9": {
+   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "source": "Ars Technica",
+   "published": "2026-12-31T13:00:55+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "60a01cc54b16ee3e79e23e1a72896590825fe962": {
+   "title": "Show HN: I built a local-first typesetting studio, Manicule",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T11:50:41+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "7f6d782978accba6beb0150e620cd81c5a60bbe6": {
+   "title": "海外销量同比翻番：阿维塔 12 月交付新车 7277 辆，2026 全年约 79726 辆同比下滑 35%",
+   "source": "IT之家",
+   "published": "2027-01-01T11:08:46+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "46280947823bbcc4b1f190f8c1d6ebd42529a9e0": {
+   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T10:46:35+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ddf1674707f0dd5fdf90220f1a7ea2983352fd9d": {
+   "title": "中国车企首个出口突破 200 万辆：奇瑞集团 2026 年销量首超 300 万辆，新能源汽车首破百万",
+   "source": "IT之家",
+   "published": "2027-01-01T10:20:45+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "5b80738698ef53b5a41c9f1a9080f5058ef305c3": {
+   "title": "打响公版大战：“推理女王”阿加莎《无人生还》《东方快车谋杀案》等作品今日起进入中国大陆公版领域，40 余家出版机构争相入局",
+   "source": "IT之家",
+   "published": "2027-01-01T10:04:05+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "1d9c1f8c6f192e8aa1af9cd2f6c854a7fb1c14ae": {
+   "title": "五菱星光 M 七座插混 MPV 官宣，本月中旬预售",
+   "source": "IT之家",
+   "published": "2027-01-01T09:59:59+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "4fdb85c4be575ac54c264ee913e82d7a1ddf1e2e": {
+   "title": "海外出口暴涨 157%：吉利汽车集团 2026 年销量 312 万辆创历史新高，2027 年目标 350 万辆",
+   "source": "IT之家",
+   "published": "2027-01-01T09:36:47+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "471eb2dc8907db367669d5f47d522b53ea29c801": {
+   "title": "直达“中国北极”漠河：李斌宣布蔚来 2027 年要新建 1000 座换电站，东北一年新建站超过去八年一半",
+   "source": "IT之家",
+   "published": "2027-01-01T08:21:50+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "b412d7d9ec9066f1f0279658242a2267fa92df49": {
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T08:13:18+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "419bca0a8fb23057ab791e8fca06fae48071fb1b": {
+   "title": "去除“TOYOTA”：丰田 GR 高性能品牌在华更名为 GAZOO Racing，回归 2007 年原点",
+   "source": "IT之家",
+   "published": "2027-01-01T06:58:20+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "ce4d3d5b5f9a21d527e7c046562e82ce45318b3e": {
+   "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+   "source": "爱范儿",
+   "published": "2027-01-01T00:35:20+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "9dfe9cb926dfc2fe3dcc218accecfe0ae38cbffe": {
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T05:54:22+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "c2af624385b67cbb05362ca83cadbb71d016fd9a": {
+   "title": "上汽通用五菱 2026 年全球销量超 157 万台，海外年销大涨 56%",
+   "source": "IT之家",
+   "published": "2027-01-01T05:26:51+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "d9e9e78755e8912b7c0a93c8888cd7e513dfffa3": {
+   "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
+   "source": "IT之家",
+   "published": "2027-01-01T05:09:25+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "9f67c1e1fbc1ed0594a9f24f1bce7395c1c64135": {
+   "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
+   "source": "IT之家",
+   "published": "2027-01-01T04:55:56+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "6914e34481fe792236f0741bacb752d2c41c47ea": {
+   "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
+   "source": "IT之家",
+   "published": "2027-01-01T04:51:37+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "117558f360a556c4c0f8e1b861f5a6f8b0bbfbcb": {
+   "title": "The Joy of Kintsugi",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T04:28:53+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "a8bd05ad7ff31b7935f27987385466f8e2ef823a": {
+   "title": "避免旅客因熟睡错过通知耽误行程，铁路 12306 新增候补购票“接受夜间兑现和通知”自主选项等 4 项功能",
+   "source": "IT之家",
+   "published": "2027-01-01T04:17:45+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "330a1f14a2aa7d9b4c7d01ad8b2a0dc8161b7147": {
+   "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、吉利 312 万辆、奇瑞 302 万辆（实时更新）",
+   "source": "IT之家",
+   "published": "2027-01-01T01:32:06+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "7c2ec04979774f437ccc8d3f9f0207516589b666": {
+   "title": "Keeping SSH keys off my laptop",
+   "source": "Hacker News (frontpage)",
+   "published": "2027-01-01T01:13:03+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "7f8f77b5f31617fc2b01fc546c1efd49a89f5a34": {
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T19:19:02+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "02227b09540d177a16363c0d381796780800521d": {
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T19:00:02+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "53c314e0c8235565e95043b4ff1b71003747da7e": {
+   "title": "Bliss lies on the other side of boredom",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T18:36:08+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "802900543ee40284e0bd49d51ba7b1eca5cd1a70": {
+   "title": "Home Assistant, beyond the light switch",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T14:51:14+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
+  },
+  "69fc120977827ead12fca542f32d98ffb5e1ece0": {
+   "title": "Open Problems in History",
+   "source": "Hacker News (frontpage)",
+   "published": "2026-12-31T22:28:34+00:00",
+   "first_seen": "2027-01-01T13:00:52.402343+00:00"
   }
  },
- "updated": "2026-12-31T13:01:22.220337+00:00"
+ "updated": "2027-01-01T13:00:52.402343+00:00"
 }

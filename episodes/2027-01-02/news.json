@@ -1,0 +1,234 @@
+{
+ "date": "2027-01-02",
+ "weekday": "星期六",
+ "window_hours": 24,
+ "fetched_at": "2027-01-02T13:00:52.748994+00:00",
+ "failed_feeds": [],
+ "candidates": [
+  {
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "source": "量子位",
+   "link": "https://www.qbitai.com/2027/01/520632.html",
+   "published": "2027-01-01T14:33:22+00:00",
+   "age_hours": 22.5,
+   "score": 7.0,
+   "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型"
+  },
+  {
+   "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/990.htm",
+   "published": "2027-01-02T11:51:51+00:00",
+   "age_hours": 1.2,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，据 OPPO 官方客服文档，截至 1 月 2 日，相机“灵感构图”功能的适配名单有 3 款机型在列： OPPO Find X10 、 OPPO Find X10 Pro Max 与 一加 16 。 适配计划方面，官方列出的后续机型为 OPPO Find X9、Find X9 Pro、Find X9s Pro、Find X9 Ultra（含卫星版与哈苏大地探索版），以及一加 15、一加 15T。 Reno 系列、A 系列、K 系列在官方机型表中均为空，如有更新以官方消息和版本更新动态为准。截至发稿，官方未公布上述机型的推送时间。 灵感构图是 ColorOS 17 引"
+  },
+  {
+   "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/989.htm",
+   "published": "2027-01-02T11:36:01+00:00",
+   "age_hours": 1.4,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，据 Windows Latest 今日报道，微软面向约 6 万名员工推出的自愿离职计划迎来收尾，2026 年 12 月 31 日是接受该方案的员工在微软工作的最后一天。 而就在三周前，微软副董事长兼总裁布拉德 · 史密斯（Brad Smith）曾公开表示，不喜欢 AI 带来的新工作方式的员工可以另谋出路。 根据微软 2026 年 12 月 8 日年度股东大会实录，史密斯在被问及 AI 如何改变工作性质及其对劳动力市场的影响时表示，这是他走到哪里都会遇到的问题，微软的员工也不例外。 “工作岗位在变，微软的岗位也在变。我们希望员工知道公司要往哪里走、持何种立场。从某种"
+  },
+  {
+   "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/981.htm",
+   "published": "2027-01-02T10:09:17+00:00",
+   "age_hours": 2.9,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像， 以及超越 iPhone Duo 的无痕技术 。 博主还透露，目前 OPPO 和荣耀都在测试软件层面的 UI 适配和 AI 交互。 IT之家注意到，博主 @数码闲聊站 去年底（2026 年 12 月 24 日）曾爆料，OPPO 阔折叠新机代号为“云雀”， 目前已开始试产 ，该机电池典型值 7000mAh±（额定双电芯 4560+2210=6770mAh）。 此外，OPPO 阔折叠拥有 2nm AI 旗"
+  },
+  {
+   "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/973.htm",
+   "published": "2027-01-02T09:06:44+00:00",
+   "age_hours": 3.9,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前， 可能需要先通过年龄核验 。 需要说明的是，18 岁以上才能使用 Claude 并非新规，其消费者服务条款与帮助文档长期如此。 此次新增的是注册环节的强制核验 ，且目前只覆盖网页端与桌面端新建的账号。 IT之家从文档获悉，核验有两个触发场景：一是上述三州的新建账号在注册时；二是系统监测到疑似未满 18 岁的使用行"
+  },
+  {
+   "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/968.htm",
+   "published": "2027-01-02T08:27:36+00:00",
+   "age_hours": 4.6,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。 斯威尼表示，Grok 5 比谷歌 Gemini 4 Neon 速度略快，而可靠性则高出不少，同样擅长简明扼要地解释高层次推理过程，而非罗列大量事实和公式。就目前的体验而言，其智能水"
+  },
+  {
+   "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/961.htm",
+   "published": "2027-01-02T07:38:05+00:00",
+   "age_hours": 5.4,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可能性，联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）被视为最有可能的接班人。 一位风险投资人向《金融时报》表示：“萨姆不受信任。如果公司想要重建信任，就需要一张新面孔。”另一位与 OpenAI 管理层关系密切的投资人则认为，公司现阶段需要创始人亲自担当重任。 与此同时，OpenAI 的亏损仍在扩大。The Information 在 2026 "
+  },
+  {
+   "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/956.htm",
+   "published": "2027-01-02T07:20:01+00:00",
+   "age_hours": 5.7,
+   "score": 6.5,
+   "summary": "IT之家 1 月 2 日消息，当地时间 1 日，据外媒 TechRadar 报道，美国手机集群硬件供应商 Cellhasher 近日展示了一台 疑似由 80 部回收谷歌 Pixel 手机组装而成的机架式设备 。据悉，连里面用哪款手机，都是谷歌亲自指定的。 Cellhasher 在 X 平台晒出了一张机架托盘内密密麻麻排满手机主板的照片。整套设备拥有 640 个线程、640GB 内存、10.24TB 存储空间，外加 80 个 AI 张量处理单元（TPU） 。 手机数量不得而知，从 80 个 TPU 来看，托盘里预计装了 80 部手机， 平均每部拥有 8GB 内存和 128GB 存储空间 。 Ce"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published": "2027-01-01T18:00:00+00:00",
+   "age_hours": 19.0,
+   "score": 6.5,
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+  },
+  {
+   "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/954.htm",
+   "published": "2027-01-02T06:55:41+00:00",
+   "age_hours": 6.1,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户 解锁 GPU 中被屏蔽的核心 。继成功“开核”英伟达 RTX 40 系列和 GTX 1650 显卡之后，有玩家利用该工具再下一城，证明 RTX 2070 Super 仍有不小的性能潜力可挖。 2026 年 12 月 31 日，GitHub 用户 jmas1023-boop 宣布成功让一张索泰 RTX 2070 Super 用上了满血版 TU104 芯片 ，CUDA 核心数量从 2560 个增至 3072 个，一口气多出 512 个， 恰好追平了定位更高的 RTX 2080 Super 。"
+  },
+  {
+   "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/952.htm",
+   "published": "2027-01-02T06:50:03+00:00",
+   "age_hours": 6.2,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认， 部分用户的录音、转写文字和 AI 摘要被未授权方访问 ，受影响人数尚未公布。 据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权活动；随后，公司启动调查、切断访问、通报执法部门，并聘请独立网络安全团队介入。 2026 年 12 月 31 日，该公司确认部分客户工作区的文件受此次事件影响，同日开始分批向用户发送邮件通知。 ▲ Plaud Note Pro 官方称，根据迄今的调查，部分客户的录音、转写文字和 AI"
+  },
+  {
+   "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/949.htm",
+   "published": "2027-01-02T06:26:02+00:00",
+   "age_hours": 6.6,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，FydeOS 于 2026 年（去年）12 月 28 日在官网发文，宣布在 v23.2 版本中重点调整了浏览器与操作系统之间的架构关系，实现浏览器和 fyDroid Android 子系统独立于操作系统升级。 用户无需等待新版本操作系统发布，即可单独获取浏览器功能更新 。 在 AI 技术快速发展当下，如今大量黑客 利用恶意网页脚本试图入侵用户端 ，传统浏览器随系统大版本更新已难以跟上如今网络攻防节奏，FydeOS 此次将浏览器与操作系统解耦，使浏览器能够独立获取功能与安全更新，减少安全修复对完整系统版本发布周期的依赖，有助于缩短漏洞修复与更新推送之间的时间差。 I"
+  },
+  {
+   "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/945.htm",
+   "published": "2027-01-02T05:49:30+00:00",
+   "age_hours": 7.2,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。 马斯克还给出了 Optimus 的具体性能数据，平均约每 55 毫秒执行一次动作，视觉处理延迟约为 110 毫秒"
+  },
+  {
+   "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/943.htm",
+   "published": "2027-01-02T05:23:02+00:00",
+   "age_hours": 7.6,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。 据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。 具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试版本在后台使用谷歌技术，依靠 Gemini 3 Flash 模型处理相关任务，目前尚不知道苹果是否会在最终版本中转用自家模"
+  },
+  {
+   "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/936.htm",
+   "published": "2027-01-02T04:53:11+00:00",
+   "age_hours": 8.1,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称 用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序 。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X 。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗音频事件识别能力。 这款 AI 设备集成 4.7\" 触控屏、摄像头，可通过配套支架扩展 RJ-45 等 I/O 接口。其"
+  },
+  {
+   "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/935.htm",
+   "published": "2027-01-02T04:40:45+00:00",
+   "age_hours": 8.3,
+   "score": 6.0,
+   "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。 ▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机制造 。 阿达尼集团此前承诺斥资 1,000 亿美元 （IT之家注：现汇率约合 6,679.5 亿元人民币） ，到 2035 年建成 总容量达 5GW 的绿电数据中心 。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符"
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published": "2027-01-01T21:08:31+00:00",
+   "age_hours": 15.9,
+   "score": 6.0,
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of"
+  },
+  {
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "published": "2027-01-01T18:03:32+00:00",
+   "age_hours": 19.0,
+   "score": 6.0,
+   "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]"
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published": "2027-01-01T16:56:47+00:00",
+   "age_hours": 20.1,
+   "score": 6.0,
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B"
+  },
+  {
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "published": "2027-01-01T14:11:07+00:00",
+   "age_hours": 22.8,
+   "score": 6.0,
+   "summary": "\"I had a vision. I saw gods, wars, and the dark side.\""
+  },
+  {
+   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+   "published": "2027-01-01T14:00:00+00:00",
+   "age_hours": 23.0,
+   "score": 6.0,
+   "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is "
+  },
+  {
+   "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+   "source": "Hacker News (frontpage)",
+   "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+   "published": "2027-01-02T11:48:35+00:00",
+   "age_hours": 1.2,
+   "score": 5.5,
+   "summary": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/ Comments URL: https://news.ycombinator.com/item?id=51159069 Points: 17 # Comments: 7"
+  },
+  {
+   "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/986.htm",
+   "published": "2027-01-02T11:22:09+00:00",
+   "age_hours": 1.6,
+   "score": 5.5,
+   "summary": "IT之家 1 月 2 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）当地时间 1 月 1 日在 Instagram 上宣布，他与丈夫奥利弗 · 马尔赫林（Oliver Mulherin）迎来了第三个孩子，是一名男孩。 奥尔特曼还晒出了一家五口的合照，并配文称：“我们的第三个小宝贝上周出生了，正好赶上圣诞节和全家人一起看《小鬼当家》！他的哥哥和姐姐都非常兴奋。感觉自己无比幸运。” 照片中，奥尔特曼和丈夫穿着印有红色汽车图案的同款睡衣，一家五口坐在客厅沙发上看电视。奥尔特曼怀中抱着刚出生不久的小儿子，另外两个孩子则依偎在丈夫身旁。 IT之家查询公开报道获悉，奥尔特曼曾明"
+  },
+  {
+   "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/976.htm",
+   "published": "2027-01-02T09:38:37+00:00",
+   "age_hours": 3.4,
+   "score": 5.5,
+   "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 1 月 2 日报道，欧盟委员会执行副主席、科技事务负责人亨娜 · 维尔库宁（Henna Virkkunen）表示，欧盟计划修订版权法，以增强出版商、音乐人及其他权利人 在作品被用于 AI 模型训练时的议价能力 ，从而确保相关权利人及创作者获得公平报酬。 维尔库宁指出，大多数权利人都非常愿意分享其内容， 但前提是必须获得公平报酬 ，以确保无人能够在未给予报酬的情况下利用他人作品开展商业活动。 IT之家注意到，2026 年 9 月 29 日，欧盟委员会启动了一项关于版权问题的专项咨询，旨在评估是否需要采取额外措施，以应对人工智能及其他技术发展带"
+  },
+  {
+   "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+   "source": "IT之家",
+   "link": "https://www.ithome.com/1/050/969.htm",
+   "published": "2027-01-02T08:54:48+00:00",
+   "age_hours": 4.1,
+   "score": 5.5,
+   "summary": "IT之家 1 月 2 日消息，据 PC Gamer 网站 2026 年 12 月 31 日报道，游戏 UI 数据库 Game UI Database 2.0 的创建者 Edd Coates 指控，有人抓取其站点数月， 用 AI 改动截图后 ，以同名上线了另一个数据库“OpenGame Game UI Database”。 Coates 称自己是在 12 月 24 日发现此事的，12 月 29 日在 Bluesky 发帖说明。他的站点 2020 年 12 月起运营，12 月 5 日刚过六周年，目前收录 2,050 款游戏、81,021 张界面截图，并持有“最大电子游戏界面收藏”的吉尼斯世界纪录。"
+  }
+ ]
+}
